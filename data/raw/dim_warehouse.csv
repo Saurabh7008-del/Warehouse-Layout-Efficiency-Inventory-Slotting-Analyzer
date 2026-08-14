@@ -1,0 +1,6 @@
+warehouse_id,warehouse_name,warehouse_type,city,total_capacity
+1,Central Distribution Hub,Distribution Center,Chicago,500000
+2,North Regional Warehouse,Regional Warehouse,Minneapolis,250000
+3,South Fulfillment Center,Fulfillment Center,Dallas,300000
+4,East Coast Depot,Regional Warehouse,Newark,200000
+5,West Coast Facility,Fulfillment Center,Sacramento,280000

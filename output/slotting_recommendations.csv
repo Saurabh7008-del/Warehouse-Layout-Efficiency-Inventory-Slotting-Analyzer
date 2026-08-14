@@ -1,0 +1,2001 @@
+product_id,product_name,current_location,current_zone,abc_class,velocity_class,current_distance,recommended_zone,recommended_distance,slotting_score,estimated_travel_reduction,recommendation
+1,Accessories-ELE-0001,3633.0,A,A,Fast,26.6,A,24.9,10.8,3.4,Keep - optimally placed
+2,Decor-HOM-0002,4583.0,A,B,Fast,19.4,A,24.9,5.7,0.0,Keep - optimally placed
+3,Tools-AUT-0003,91.0,A,C,Slow,25.8,C,110.3,7.4,0.0,Keep - low impact if moved
+4,FitnessGear-SPO-0004,4307.0,B,A,Fast,73.5,A,24.9,33.5,97.2,Relocate to Zone A - high priority
+5,Skincare-HEA-0005,689.0,A,C,Slow,34.7,C,110.3,11.7,0.0,Keep - low impact if moved
+6,Camping-SPO-0006,413.0,D,B,Medium,182.4,B,60.3,83.3,244.2,Relocate to Zone B - high priority
+7,Organizers-OFF-0007,,,C,Medium,,B,60.3,,,Keep - low impact if moved
+8,BoardGames-TOY-0008,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+9,Printers-OFF-0009,1530.0,D,B,Medium,216.2,B,60.3,99.9,311.8,Relocate to Zone B - high priority
+10,Organizers-OFF-0010,3081.0,B,C,Fast,46.3,A,24.9,17.6,42.8,Relocate to Zone A - high priority
+11,Puzzles-TOY-0011,1552.0,C,B,Slow,131.1,C,110.3,58.4,41.6,Keep - optimally placed
+12,PersonalCare-HEA-0012,2442.0,A,C,Slow,25.5,C,110.3,7.5,0.0,Keep - low impact if moved
+13,Pants-APP-0013,888.0,D,C,Slow,155.9,C,110.3,69.7,91.2,Relocate to Zone C - high priority
+14,Camping-SPO-0014,4097.0,B,B,Medium,60.5,B,60.3,25.2,0.4,Keep - optimally placed
+15,Cycling-SPO-0015,2644.0,B,B,Fast,49.8,A,24.9,21.0,49.8,Relocate to Zone A - high priority
+16,PersonalCare-HEA-0016,4754.0,D,C,Slow,179.1,C,110.3,80.7,137.6,Relocate to Zone C - high priority
+17,ActionFigures-TOY-0017,3099.0,C,C,Slow,89.8,C,110.3,38.2,0.0,Keep - optimally placed
+18,Organizers-OFF-0018,106.0,A,C,Slow,23.7,C,110.3,6.9,0.0,Keep - low impact if moved
+19,Cookware-HOM-0019,529.0,C,B,Medium,97.7,B,60.3,42.6,74.8,Relocate to Zone B - high priority
+20,Electronics-AUT-0020,62.0,D,C,Medium,157.9,B,60.3,71.3,195.2,Relocate to Zone B - high priority
+21,Stationery-OFF-0021,4961.0,C,B,Medium,88.3,B,60.3,38.6,56.0,Relocate to Zone B - high priority
+22,Jackets-APP-0022,4799.0,C,A,Fast,86.4,A,24.9,44.9,123.0,Relocate to Zone A - high priority
+23,PersonalCare-HEA-0023,992.0,C,C,Medium,86.6,B,60.3,36.9,52.6,Relocate to Zone B - high priority
+24,OutdoorToys-TOY-0024,601.0,B,C,Fast,44.1,A,24.9,16.9,38.4,Relocate to Zone A - high priority
+25,CarCare-AUT-0025,660.0,C,B,Fast,130.0,A,24.9,58.4,210.2,Relocate to Zone A - high priority
+26,Decor-HOM-0026,4997.0,D,B,Medium,180.7,B,60.3,82.4,240.8,Relocate to Zone B - high priority
+27,FitnessGear-SPO-0027,2377.0,C,C,Slow,119.5,C,110.3,52.5,18.4,Keep - optimally placed
+28,Shirts-APP-0028,1298.0,A,B,Fast,29.0,A,24.9,9.9,8.2,Keep - optimally placed
+29,Jackets-APP-0029,532.0,A,B,Fast,20.3,A,24.9,5.6,0.0,Keep - optimally placed
+30,CarCare-AUT-0030,2566.0,D,C,Medium,141.8,B,60.3,64.0,163.0,Relocate to Zone B - high priority
+31,PersonalCare-HEA-0031,4669.0,D,C,Slow,165.0,C,110.3,74.0,109.4,Relocate to Zone C - high priority
+32,SmallAppliances-HOM-0032,30.0,A,C,Medium,29.9,B,60.3,10.0,0.0,Keep - low impact if moved
+33,Printers-OFF-0033,2053.0,D,A,Medium,219.1,B,60.3,97.4,317.6,Relocate to Zone B - high priority
+34,Organizers-OFF-0034,1985.0,D,A,Fast,164.6,A,24.9,77.1,279.4,Relocate to Zone A - high priority
+35,Cables-ELE-0035,1799.0,A,B,Fast,36.9,A,24.9,14.0,24.0,Keep - optimally placed
+36,Decor-HOM-0036,2423.0,B,B,Fast,61.0,A,24.9,25.3,72.2,Relocate to Zone A - high priority
+37,PaperProducts-OFF-0037,342.0,D,C,Slow,161.6,C,110.3,72.4,102.6,Relocate to Zone C - high priority
+38,Jackets-APP-0038,4080.0,B,C,Fast,61.7,A,24.9,25.2,73.6,Relocate to Zone A - high priority
+39,Skincare-HEA-0039,,,C,Medium,,B,60.3,,,Keep - low impact if moved
+40,Printers-OFF-0040,3857.0,B,B,Fast,55.6,A,24.9,23.6,61.4,Relocate to Zone A - high priority
+41,PersonalCare-HEA-0041,4591.0,C,C,Slow,130.7,C,110.3,57.7,40.8,Keep - optimally placed
+42,Tools-AUT-0042,1238.0,C,B,Medium,89.9,B,60.3,39.6,59.2,Relocate to Zone B - high priority
+43,Accessories-AUT-0043,2918.0,A,B,Fast,28.0,A,24.9,10.9,6.2,Keep - optimally placed
+44,Printers-OFF-0044,815.0,A,A,Fast,23.8,A,24.9,9.5,0.0,Keep - optimally placed
+45,Skincare-HEA-0045,1966.0,A,B,Fast,12.7,A,24.9,2.6,0.0,Keep - optimally placed
+46,Footwear-APP-0046,3535.0,C,C,Medium,104.7,B,60.3,46.0,88.8,Relocate to Zone B - high priority
+47,Storage-HOM-0047,720.0,A,B,Fast,18.9,A,24.9,4.9,0.0,Keep - optimally placed
+48,Accessories-ELE-0048,1466.0,A,C,Slow,18.7,C,110.3,4.2,0.0,Keep - low impact if moved
+49,Supplements-HEA-0049,2604.0,D,C,Slow,157.8,C,110.3,70.6,95.0,Relocate to Zone C - high priority
+50,Printers-OFF-0050,690.0,C,C,Slow,115.3,C,110.3,50.2,10.0,Keep - optimally placed
+51,Grooming-HEA-0051,3552.0,A,C,Slow,15.1,C,110.3,2.4,0.0,Keep - low impact if moved
+52,Supplements-HEA-0052,1070.0,B,A,Fast,54.3,A,24.9,26.4,58.8,Relocate to Zone A - high priority
+53,Printers-OFF-0053,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+54,BoardGames-TOY-0054,3779.0,D,B,Slow,150.4,C,110.3,68.1,80.2,Relocate to Zone C - high priority
+55,Organizers-OFF-0055,2360.0,D,C,Slow,183.0,C,110.3,82.7,145.4,Relocate to Zone C - high priority
+56,SmallAppliances-HOM-0056,2255.0,B,A,Medium,67.6,B,60.3,38.7,14.6,Keep - optimally placed
+57,Pants-APP-0057,3825.0,D,C,Slow,190.5,C,110.3,86.7,160.4,Relocate to Zone C - high priority
+58,Electronics-AUT-0058,4866.0,A,C,Fast,20.2,A,24.9,5.1,0.0,Keep - optimally placed
+59,Jackets-APP-0059,4888.0,D,C,Slow,211.7,C,110.3,96.6,202.8,Relocate to Zone C - high priority
+60,CarCare-AUT-0060,3921.0,C,B,Fast,99.2,A,24.9,44.4,148.6,Relocate to Zone A - high priority
+61,Shirts-APP-0061,3833.0,D,C,Slow,210.9,C,110.3,96.1,201.2,Relocate to Zone C - high priority
+62,Pants-APP-0062,374.0,D,B,Medium,154.4,B,60.3,70.8,188.2,Relocate to Zone B - high priority
+63,Jackets-APP-0063,2413.0,B,B,Fast,49.5,A,24.9,19.7,49.2,Relocate to Zone A - high priority
+64,Accessories-AUT-0064,3374.0,D,C,Slow,212.6,C,110.3,96.8,204.6,Relocate to Zone C - high priority
+65,ActionFigures-TOY-0065,4226.0,D,C,Slow,170.7,C,110.3,76.8,120.8,Relocate to Zone C - high priority
+66,Footwear-APP-0066,1212.0,A,B,Medium,12.4,B,60.3,2.5,0.0,Keep - low impact if moved
+67,Organizers-OFF-0067,2654.0,D,C,Medium,146.1,B,60.3,65.4,171.6,Relocate to Zone B - high priority
+68,Organizers-OFF-0068,174.0,A,A,Fast,16.9,A,24.9,6.1,0.0,Keep - optimally placed
+69,Shirts-APP-0069,1662.0,C,C,Slow,86.7,C,110.3,36.6,0.0,Keep - optimally placed
+70,Jackets-APP-0070,1542.0,D,B,Medium,207.5,B,60.3,95.0,294.4,Relocate to Zone B - high priority
+71,Storage-HOM-0071,3830.0,B,B,Fast,60.4,A,24.9,25.4,71.0,Relocate to Zone A - high priority
+72,Skincare-HEA-0072,588.0,C,B,Medium,81.4,B,60.3,35.1,42.2,Relocate to Zone B - high priority
+73,Storage-HOM-0073,3359.0,A,C,Slow,10.6,C,110.3,0.4,0.0,Keep - low impact if moved
+74,Camping-SPO-0074,3420.0,A,A,Fast,19.8,A,24.9,7.5,0.0,Keep - optimally placed
+75,Organizers-OFF-0075,2313.0,B,B,Medium,73.8,B,60.3,31.8,27.0,Keep - optimally placed
+76,OutdoorToys-TOY-0076,1621.0,A,C,Slow,18.9,C,110.3,4.8,0.0,Keep - low impact if moved
+77,Jackets-APP-0077,1361.0,A,B,Fast,39.4,A,24.9,15.1,29.0,Keep - optimally placed
+78,OutdoorToys-TOY-0078,1461.0,B,C,Fast,72.2,A,24.9,30.2,94.6,Relocate to Zone A - high priority
+79,Skincare-HEA-0079,31.0,B,A,Fast,62.9,A,24.9,31.0,76.0,Relocate to Zone A - high priority
+80,ActionFigures-TOY-0080,4352.0,B,A,Fast,53.9,A,24.9,24.3,58.0,Relocate to Zone A - high priority
+81,PaperProducts-OFF-0081,2585.0,C,C,Slow,123.7,C,110.3,54.5,26.8,Keep - optimally placed
+82,BoardGames-TOY-0082,134.0,A,C,Slow,13.1,C,110.3,1.6,0.0,Keep - low impact if moved
+83,TeamSports-SPO-0083,620.0,B,A,Medium,79.7,B,60.3,46.6,38.8,Keep - optimally placed
+84,Tools-AUT-0084,3390.0,A,C,Slow,27.2,C,110.3,8.3,0.0,Keep - low impact if moved
+85,Storage-HOM-0085,537.0,A,A,Fast,13.2,A,24.9,8.3,0.0,Keep - optimally placed
+86,TeamSports-SPO-0086,1130.0,B,B,Fast,49.6,A,24.9,19.4,49.4,Relocate to Zone A - high priority
+87,Chargers-ELE-0087,4237.0,A,C,Slow,13.7,C,110.3,1.7,0.0,Keep - low impact if moved
+88,ActionFigures-TOY-0088,4741.0,A,C,Slow,29.6,C,110.3,9.5,0.0,Keep - low impact if moved
+89,Tools-AUT-0089,197.0,D,C,Medium,214.1,B,60.3,98.0,307.6,Relocate to Zone B - high priority
+90,Decor-HOM-0090,1780.0,A,B,Fast,10.6,A,24.9,2.0,0.0,Keep - optimally placed
+91,Electronics-AUT-0091,4489.0,A,C,Slow,33.9,C,110.3,11.6,0.0,Keep - low impact if moved
+92,Stationery-OFF-0092,4528.0,A,C,Medium,23.4,B,60.3,6.5,0.0,Keep - low impact if moved
+93,Storage-HOM-0093,3953.0,A,A,Fast,35.0,A,24.9,16.0,20.2,Keep - optimally placed
+94,Camping-SPO-0094,4832.0,D,C,Slow,194.7,C,110.3,88.2,168.8,Relocate to Zone C - high priority
+95,CarCare-AUT-0095,545.0,C,C,Slow,82.9,C,110.3,35.5,0.0,Keep - optimally placed
+96,Footwear-APP-0096,2861.0,A,C,Fast,39.0,A,24.9,14.2,28.2,Keep - optimally placed
+97,Grooming-HEA-0097,994.0,C,C,Slow,113.4,C,110.3,49.4,6.2,Keep - optimally placed
+98,Cycling-SPO-0098,1870.0,D,C,Medium,213.1,B,60.3,97.2,305.6,Relocate to Zone B - high priority
+99,TeamSports-SPO-0099,1331.0,A,C,Slow,13.0,C,110.3,1.6,0.0,Keep - low impact if moved
+100,BoardGames-TOY-0100,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+101,CarCare-AUT-0101,1631.0,C,C,Medium,139.0,B,60.3,61.9,157.4,Relocate to Zone B - high priority
+102,OutdoorToys-TOY-0102,4701.0,D,B,Fast,151.9,A,24.9,68.7,254.0,Relocate to Zone A - high priority
+103,Shirts-APP-0103,4436.0,B,B,Medium,58.1,B,60.3,24.1,0.0,Keep - optimally placed
+104,Supplements-HEA-0104,3337.0,D,C,Fast,178.7,A,24.9,81.1,307.6,Relocate to Zone A - high priority
+105,Tools-AUT-0105,231.0,C,C,Slow,98.1,C,110.3,42.4,0.0,Keep - optimally placed
+106,PaperProducts-OFF-0106,4082.0,C,C,Slow,114.4,C,110.3,49.9,8.2,Keep - optimally placed
+107,Skincare-HEA-0107,4416.0,A,C,Slow,15.0,C,110.3,2.3,0.0,Keep - low impact if moved
+108,ActionFigures-TOY-0108,3951.0,B,C,Fast,45.1,A,24.9,17.1,40.4,Relocate to Zone A - high priority
+109,Stationery-OFF-0109,1520.0,B,A,Fast,42.8,A,24.9,20.1,35.8,Relocate to Zone A - high priority
+110,SmallAppliances-HOM-0110,690.0,C,C,Slow,115.3,C,110.3,50.3,10.0,Keep - optimally placed
+111,Tools-AUT-0111,1333.0,C,C,Slow,103.5,C,110.3,45.3,0.0,Keep - optimally placed
+112,Cycling-SPO-0112,4149.0,C,B,Medium,114.6,B,60.3,51.1,108.6,Relocate to Zone B - high priority
+113,Decor-HOM-0113,3960.0,D,B,Slow,186.0,C,110.3,85.3,151.4,Relocate to Zone C - high priority
+114,Pants-APP-0114,1917.0,B,A,Fast,61.4,A,24.9,31.9,73.0,Relocate to Zone A - high priority
+115,Chargers-ELE-0115,3594.0,D,C,Slow,184.7,C,110.3,83.6,148.8,Relocate to Zone C - high priority
+116,ActionFigures-TOY-0116,969.0,D,C,Slow,218.2,C,110.3,99.4,215.8,Relocate to Zone C - high priority
+117,Stationery-OFF-0117,4431.0,D,C,Slow,161.0,C,110.3,72.5,101.4,Relocate to Zone C - high priority
+118,Footwear-APP-0118,2818.0,D,C,Medium,167.8,B,60.3,75.4,215.0,Relocate to Zone B - high priority
+119,Printers-OFF-0119,2794.0,C,C,Medium,103.6,B,60.3,45.2,86.6,Relocate to Zone B - high priority
+120,Decor-HOM-0120,3911.0,D,A,Fast,196.2,A,24.9,92.2,342.6,Relocate to Zone A - high priority
+121,Headphones-ELE-0121,4814.0,D,B,Medium,142.7,B,60.3,64.5,164.8,Relocate to Zone B - high priority
+122,OutdoorToys-TOY-0122,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+123,Skincare-HEA-0123,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+124,FitnessGear-SPO-0124,2479.0,D,A,Fast,187.1,A,24.9,88.5,324.4,Relocate to Zone A - high priority
+125,Supplements-HEA-0125,2145.0,D,C,Medium,143.2,B,60.3,64.1,165.8,Relocate to Zone B - high priority
+126,Organizers-OFF-0126,1322.0,C,A,Medium,121.1,B,60.3,57.9,121.6,Relocate to Zone B - high priority
+127,TeamSports-SPO-0127,4867.0,C,B,Medium,87.3,B,60.3,38.3,54.0,Relocate to Zone B - high priority
+128,OutdoorToys-TOY-0128,1219.0,B,A,Fast,59.9,A,24.9,49.9,70.0,Relocate to Zone A - high priority
+129,CarCare-AUT-0129,3362.0,A,A,Fast,26.6,A,24.9,11.1,3.4,Keep - optimally placed
+130,CarCare-AUT-0130,574.0,C,C,Medium,95.6,B,60.3,41.4,70.6,Relocate to Zone B - high priority
+131,Decor-HOM-0131,3798.0,C,B,Slow,95.5,C,110.3,42.6,0.0,Keep - optimally placed
+132,Stationery-OFF-0132,1251.0,C,C,Fast,91.0,A,24.9,39.2,132.2,Relocate to Zone A - high priority
+133,Supplements-HEA-0133,4124.0,D,C,Slow,194.0,C,110.3,88.0,167.4,Relocate to Zone C - high priority
+134,Cookware-HOM-0134,3528.0,D,C,Slow,199.2,C,110.3,90.6,177.8,Relocate to Zone C - high priority
+135,Electronics-AUT-0135,4571.0,C,C,Slow,91.9,C,110.3,39.2,0.0,Keep - optimally placed
+136,Cycling-SPO-0136,2236.0,C,C,Slow,87.0,C,110.3,36.7,0.0,Keep - optimally placed
+137,Cookware-HOM-0137,501.0,C,C,Medium,120.4,B,60.3,52.7,120.2,Relocate to Zone B - high priority
+138,BoardGames-TOY-0138,4420.0,C,C,Medium,110.0,B,60.3,48.5,99.4,Relocate to Zone B - high priority
+139,Electronics-AUT-0139,2292.0,A,A,Fast,17.6,A,24.9,9.7,0.0,Keep - optimally placed
+140,Puzzles-TOY-0140,4769.0,D,B,Slow,214.0,C,110.3,98.2,207.4,Relocate to Zone C - high priority
+141,OutdoorToys-TOY-0141,4287.0,C,C,Slow,98.9,C,110.3,42.7,0.0,Keep - optimally placed
+142,ActionFigures-TOY-0142,3910.0,D,C,Slow,184.3,C,110.3,83.3,148.0,Relocate to Zone C - high priority
+143,OutdoorToys-TOY-0143,2578.0,D,C,Slow,212.3,C,110.3,96.8,204.0,Relocate to Zone C - high priority
+144,Storage-HOM-0144,663.0,D,B,Slow,191.0,C,110.3,87.1,161.4,Relocate to Zone C - high priority
+145,SmallAppliances-HOM-0145,336.0,D,B,Medium,152.3,B,60.3,70.0,184.0,Relocate to Zone B - high priority
+146,Jackets-APP-0146,3807.0,C,C,Medium,85.2,B,60.3,36.2,49.8,Relocate to Zone B - high priority
+147,Tools-AUT-0147,4007.0,B,C,Fast,47.4,A,24.9,18.5,45.0,Relocate to Zone A - high priority
+148,Jackets-APP-0148,3124.0,C,B,Fast,114.0,A,24.9,50.5,178.2,Relocate to Zone A - high priority
+149,Organizers-OFF-0149,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+150,Decor-HOM-0150,2142.0,A,C,Slow,13.2,C,110.3,1.8,0.0,Keep - low impact if moved
+151,Tools-AUT-0151,1673.0,B,B,Medium,79.9,B,60.3,34.6,39.2,Keep - optimally placed
+152,Skincare-HEA-0152,1158.0,D,B,Medium,178.6,B,60.3,81.6,236.6,Relocate to Zone B - high priority
+153,Accessories-AUT-0153,1643.0,C,C,Slow,93.5,C,110.3,39.8,0.0,Keep - optimally placed
+154,SmallAppliances-HOM-0154,2403.0,C,C,Slow,138.0,C,110.3,61.2,55.4,Keep - optimally placed
+155,Puzzles-TOY-0155,502.0,A,B,Medium,18.2,B,60.3,4.8,0.0,Keep - low impact if moved
+156,Decor-HOM-0156,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+157,Footwear-APP-0157,3625.0,A,B,Fast,20.3,A,24.9,6.5,0.0,Keep - optimally placed
+158,TeamSports-SPO-0158,2274.0,A,C,Medium,37.4,B,60.3,12.9,0.0,Keep - low impact if moved
+159,Cookware-HOM-0159,3101.0,D,C,Slow,168.5,C,110.3,75.8,116.4,Relocate to Zone C - high priority
+160,OutdoorToys-TOY-0160,1601.0,C,C,Slow,94.1,C,110.3,40.2,0.0,Keep - optimally placed
+161,Accessories-AUT-0161,1706.0,D,A,Fast,186.8,A,24.9,88.5,323.8,Relocate to Zone A - high priority
+162,Accessories-ELE-0162,3655.0,B,B,Fast,69.2,A,24.9,29.9,88.6,Relocate to Zone A - high priority
+163,Organizers-OFF-0163,172.0,C,A,Fast,101.7,A,24.9,47.2,153.6,Relocate to Zone A - high priority
+164,Shirts-APP-0164,1670.0,A,C,Medium,26.5,B,60.3,8.0,0.0,Keep - low impact if moved
+165,TeamSports-SPO-0165,2292.0,A,B,Fast,17.6,A,24.9,5.6,0.0,Keep - optimally placed
+166,OutdoorToys-TOY-0166,2700.0,B,B,Fast,52.2,A,24.9,22.7,54.6,Relocate to Zone A - high priority
+167,Headphones-ELE-0167,52.0,D,C,Slow,207.4,C,110.3,94.4,194.2,Relocate to Zone C - high priority
+168,Cookware-HOM-0168,3219.0,B,A,Fast,63.6,A,24.9,56.1,77.4,Relocate to Zone A - high priority
+169,Grooming-HEA-0169,4014.0,A,B,Fast,16.1,A,24.9,5.7,0.0,Keep - optimally placed
+170,CarCare-AUT-0170,4516.0,B,A,Fast,73.1,A,24.9,40.8,96.4,Relocate to Zone A - high priority
+171,Supplements-HEA-0171,2869.0,B,A,Fast,74.7,A,24.9,34.0,99.6,Relocate to Zone A - high priority
+172,Jackets-APP-0172,3567.0,D,B,Medium,163.6,B,60.3,74.9,206.6,Relocate to Zone B - high priority
+173,Decor-HOM-0173,4573.0,A,A,Medium,12.4,B,60.3,7.8,0.0,Keep - low impact if moved
+174,Stationery-OFF-0174,3179.0,A,C,Fast,15.5,A,24.9,3.2,0.0,Keep - optimally placed
+175,Jackets-APP-0175,4003.0,D,B,Medium,142.7,B,60.3,65.0,164.8,Relocate to Zone B - high priority
+176,Cables-ELE-0176,2124.0,D,C,Slow,214.8,C,110.3,98.0,209.0,Relocate to Zone C - high priority
+177,PersonalCare-HEA-0177,3345.0,D,B,Medium,196.8,B,60.3,90.4,273.0,Relocate to Zone B - high priority
+178,ActionFigures-TOY-0178,1752.0,C,B,Fast,95.9,A,24.9,42.4,142.0,Relocate to Zone A - high priority
+179,TeamSports-SPO-0179,550.0,A,B,Fast,17.4,A,24.9,4.7,0.0,Keep - optimally placed
+180,FitnessGear-SPO-0180,2044.0,B,B,Fast,59.6,A,24.9,25.8,69.4,Relocate to Zone A - high priority
+181,Stationery-OFF-0181,1407.0,B,C,Fast,75.3,A,24.9,31.6,100.8,Relocate to Zone A - high priority
+182,Cycling-SPO-0182,426.0,C,C,Slow,112.3,C,110.3,49.2,4.0,Keep - optimally placed
+183,FitnessGear-SPO-0183,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+184,Puzzles-TOY-0184,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+185,Organizers-OFF-0185,635.0,B,B,Fast,73.8,A,24.9,31.4,97.8,Relocate to Zone A - high priority
+186,Grooming-HEA-0186,1733.0,D,C,Medium,179.1,B,60.3,81.6,237.6,Relocate to Zone B - high priority
+187,Headphones-ELE-0187,2601.0,C,C,Slow,131.2,C,110.3,57.9,41.8,Keep - optimally placed
+188,Pants-APP-0188,3823.0,A,C,Slow,39.8,C,110.3,14.2,0.0,Keep - low impact if moved
+189,Skincare-HEA-0189,4917.0,A,C,Slow,15.2,C,110.3,2.7,0.0,Keep - low impact if moved
+190,Shirts-APP-0190,1155.0,B,B,Medium,66.4,B,60.3,27.9,12.2,Keep - optimally placed
+191,Printers-OFF-0191,4808.0,C,B,Medium,84.9,B,60.3,36.3,49.2,Relocate to Zone B - high priority
+192,PersonalCare-HEA-0192,4255.0,D,C,Slow,167.4,C,110.3,75.3,114.2,Relocate to Zone C - high priority
+193,Cookware-HOM-0193,4881.0,C,B,Slow,108.6,C,110.3,48.7,0.0,Keep - optimally placed
+194,Organizers-OFF-0194,1449.0,A,C,Slow,32.9,C,110.3,11.0,0.0,Keep - low impact if moved
+195,Stationery-OFF-0195,2891.0,B,B,Medium,71.0,B,60.3,30.0,21.4,Keep - optimally placed
+196,Printers-OFF-0196,1345.0,C,C,Slow,135.0,C,110.3,59.8,49.4,Keep - optimally placed
+197,Organizers-OFF-0197,3648.0,A,A,Fast,35.6,A,24.9,72.0,21.4,Keep - optimally placed
+198,FitnessGear-SPO-0198,606.0,C,C,Slow,133.5,C,110.3,58.9,46.4,Keep - optimally placed
+199,TeamSports-SPO-0199,4636.0,B,B,Medium,65.2,B,60.3,27.6,9.8,Keep - optimally placed
+200,PersonalCare-HEA-0200,558.0,D,C,Fast,213.4,A,24.9,98.1,377.0,Relocate to Zone A - high priority
+201,Headphones-ELE-0201,3020.0,D,C,Slow,149.0,C,110.3,66.4,77.4,Relocate to Zone C - high priority
+202,Organizers-OFF-0202,,,C,Medium,,B,60.3,,,Keep - low impact if moved
+203,Pants-APP-0203,4022.0,D,C,Slow,170.2,C,110.3,76.7,119.8,Relocate to Zone C - high priority
+204,SmallAppliances-HOM-0204,4345.0,A,B,Fast,38.3,A,24.9,15.1,26.8,Keep - optimally placed
+205,TeamSports-SPO-0205,1097.0,A,C,Slow,38.7,C,110.3,13.6,0.0,Keep - low impact if moved
+206,Tools-AUT-0206,156.0,B,B,Fast,62.2,A,24.9,26.0,74.6,Relocate to Zone A - high priority
+207,Shirts-APP-0207,1368.0,B,B,Fast,76.3,A,24.9,32.5,102.8,Relocate to Zone A - high priority
+208,TeamSports-SPO-0208,1714.0,D,C,Slow,156.5,C,110.3,70.1,92.4,Relocate to Zone C - high priority
+209,Tools-AUT-0209,546.0,A,C,Slow,28.2,C,110.3,8.6,0.0,Keep - low impact if moved
+210,Skincare-HEA-0210,1351.0,A,A,Fast,39.0,A,24.9,17.7,28.2,Keep - optimally placed
+211,Accessories-ELE-0211,1428.0,D,C,Slow,162.9,C,110.3,73.2,105.2,Relocate to Zone C - high priority
+212,Decor-HOM-0212,4227.0,C,C,Slow,129.3,C,110.3,57.0,38.0,Keep - optimally placed
+213,Cycling-SPO-0213,1060.0,D,B,Medium,211.5,B,60.3,97.5,302.4,Relocate to Zone B - high priority
+214,Accessories-AUT-0214,3524.0,C,C,Slow,119.8,C,110.3,52.5,19.0,Keep - optimally placed
+215,Tools-AUT-0215,2018.0,A,C,Medium,34.4,B,60.3,12.0,0.0,Keep - low impact if moved
+216,Cookware-HOM-0216,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+217,Decor-HOM-0217,3937.0,A,A,Fast,36.9,A,24.9,38.3,24.0,Keep - optimally placed
+218,Grooming-HEA-0218,3148.0,D,C,Medium,157.9,B,60.3,70.9,195.2,Relocate to Zone B - high priority
+219,Pants-APP-0219,3722.0,D,A,Fast,208.8,A,24.9,5.1,367.8,Relocate to Zone A - high priority
+220,Accessories-AUT-0220,4017.0,A,C,Slow,18.5,C,110.3,4.5,0.0,Keep - low impact if moved
+221,TeamSports-SPO-0221,2377.0,C,C,Medium,119.5,B,60.3,52.4,118.4,Relocate to Zone B - high priority
+222,Decor-HOM-0222,4857.0,A,A,Medium,30.6,B,60.3,14.3,0.0,Keep - low impact if moved
+223,Supplements-HEA-0223,3374.0,D,C,Slow,212.6,C,110.3,96.9,204.6,Relocate to Zone C - high priority
+224,CarCare-AUT-0224,1630.0,C,C,Medium,137.8,B,60.3,61.4,155.0,Relocate to Zone B - high priority
+225,Stationery-OFF-0225,4360.0,C,C,Slow,92.5,C,110.3,39.3,0.0,Keep - optimally placed
+226,Accessories-AUT-0226,939.0,B,A,Fast,50.6,A,24.9,26.3,51.4,Relocate to Zone A - high priority
+227,OutdoorToys-TOY-0227,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+228,SmallAppliances-HOM-0228,3077.0,C,B,Fast,117.1,A,24.9,52.9,184.4,Relocate to Zone A - high priority
+229,Cookware-HOM-0229,4556.0,D,C,Medium,166.4,B,60.3,75.1,212.2,Relocate to Zone B - high priority
+230,Camping-SPO-0230,1921.0,D,C,Slow,142.4,C,110.3,63.2,64.2,Relocate to Zone C - high priority
+231,ActionFigures-TOY-0231,488.0,C,C,Slow,85.1,C,110.3,35.8,0.0,Keep - optimally placed
+232,Stationery-OFF-0232,3482.0,B,A,Fast,42.7,A,24.9,20.7,35.6,Relocate to Zone A - high priority
+233,Cookware-HOM-0233,4283.0,D,B,Medium,210.1,B,60.3,97.0,299.6,Relocate to Zone B - high priority
+234,FitnessGear-SPO-0234,3017.0,C,B,Fast,133.9,A,24.9,60.0,218.0,Relocate to Zone A - high priority
+235,Cycling-SPO-0235,985.0,A,C,Fast,27.2,A,24.9,8.4,4.6,Keep - optimally placed
+236,Tools-AUT-0236,4849.0,C,C,Slow,87.8,C,110.3,37.4,0.0,Keep - optimally placed
+237,Skincare-HEA-0237,476.0,C,B,Fast,98.0,A,24.9,43.0,146.2,Relocate to Zone A - high priority
+238,OutdoorToys-TOY-0238,1279.0,D,B,Medium,167.3,B,60.3,75.7,214.0,Relocate to Zone B - high priority
+239,Storage-HOM-0239,3264.0,A,B,Fast,16.2,A,24.9,4.0,0.0,Keep - optimally placed
+240,Headphones-ELE-0240,4858.0,C,C,Slow,122.5,C,110.3,53.9,24.4,Keep - optimally placed
+241,Accessories-ELE-0241,3636.0,D,A,Fast,205.0,A,24.9,89.5,360.2,Relocate to Zone A - high priority
+242,Jackets-APP-0242,3560.0,D,C,Slow,177.6,C,110.3,80.0,134.6,Relocate to Zone C - high priority
+243,Cables-ELE-0243,,,C,Medium,,B,60.3,,,Keep - low impact if moved
+244,Cables-ELE-0244,2706.0,A,A,Fast,11.1,A,24.9,4.5,0.0,Keep - optimally placed
+245,FitnessGear-SPO-0245,939.0,B,B,Medium,50.6,B,60.3,20.2,0.0,Keep - optimally placed
+246,TeamSports-SPO-0246,3367.0,C,C,Medium,117.3,B,60.3,51.3,114.0,Relocate to Zone B - high priority
+247,Skincare-HEA-0247,4390.0,C,B,Fast,105.6,A,24.9,47.6,161.4,Relocate to Zone A - high priority
+248,ActionFigures-TOY-0248,3682.0,D,C,Medium,219.5,B,60.3,99.5,318.4,Relocate to Zone B - high priority
+249,Cookware-HOM-0249,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+250,ActionFigures-TOY-0250,739.0,A,B,Medium,24.2,B,60.3,7.6,0.0,Keep - low impact if moved
+251,OutdoorToys-TOY-0251,2449.0,C,C,Slow,120.5,C,110.3,52.9,20.4,Keep - optimally placed
+252,SmallAppliances-HOM-0252,527.0,C,C,Medium,119.7,B,60.3,52.5,118.8,Relocate to Zone B - high priority
+253,Accessories-AUT-0253,4205.0,D,C,Slow,174.4,C,110.3,78.6,128.2,Relocate to Zone C - high priority
+254,Tools-AUT-0254,632.0,C,C,Medium,126.1,B,60.3,55.7,131.6,Relocate to Zone B - high priority
+255,TeamSports-SPO-0255,4681.0,C,C,Slow,105.8,C,110.3,45.7,0.0,Keep - optimally placed
+256,Tools-AUT-0256,1926.0,A,A,Fast,22.8,A,24.9,9.1,0.0,Keep - optimally placed
+257,Cookware-HOM-0257,1935.0,D,C,Slow,152.2,C,110.3,68.4,83.8,Relocate to Zone C - high priority
+258,FitnessGear-SPO-0258,4851.0,C,C,Slow,102.6,C,110.3,44.4,0.0,Keep - optimally placed
+259,Puzzles-TOY-0259,1728.0,A,B,Fast,25.7,A,24.9,8.4,1.6,Keep - optimally placed
+260,BoardGames-TOY-0260,2294.0,C,B,Medium,137.1,B,60.3,62.6,153.6,Relocate to Zone B - high priority
+261,Chargers-ELE-0261,1109.0,B,B,Fast,76.7,A,24.9,32.8,103.6,Relocate to Zone A - high priority
+262,Decor-HOM-0262,2824.0,D,C,Medium,196.2,B,60.3,89.2,271.8,Relocate to Zone B - high priority
+263,Tools-AUT-0263,279.0,D,C,Medium,170.6,B,60.3,76.7,220.6,Relocate to Zone B - high priority
+264,Chargers-ELE-0264,3580.0,A,A,Medium,21.7,B,60.3,7.9,0.0,Keep - low impact if moved
+265,Pants-APP-0265,275.0,C,C,Slow,106.7,C,110.3,46.3,0.0,Keep - optimally placed
+266,Skincare-HEA-0266,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+267,Skincare-HEA-0267,4660.0,D,B,Slow,198.0,C,110.3,90.7,175.4,Relocate to Zone C - high priority
+268,ActionFigures-TOY-0268,1724.0,C,C,Slow,104.4,C,110.3,45.0,0.0,Keep - optimally placed
+269,Puzzles-TOY-0269,4640.0,A,A,Fast,27.3,A,24.9,31.3,4.8,Keep - optimally placed
+270,SmallAppliances-HOM-0270,4932.0,A,A,Fast,31.9,A,24.9,13.2,14.0,Keep - optimally placed
+271,Puzzles-TOY-0271,1961.0,C,B,Medium,100.7,B,60.3,44.3,80.8,Relocate to Zone B - high priority
+272,Cycling-SPO-0272,2549.0,D,B,Fast,141.6,A,24.9,65.0,233.4,Relocate to Zone A - high priority
+273,Supplements-HEA-0273,3966.0,C,C,Fast,82.9,A,24.9,35.4,116.0,Relocate to Zone A - high priority
+274,Tools-AUT-0274,727.0,B,B,Fast,46.8,A,24.9,18.8,43.8,Relocate to Zone A - high priority
+275,Camping-SPO-0275,771.0,C,B,Slow,85.5,C,110.3,36.9,0.0,Keep - optimally placed
+276,Skincare-HEA-0276,4322.0,D,C,Slow,152.8,C,110.3,68.1,85.0,Relocate to Zone C - high priority
+277,Footwear-APP-0277,2331.0,B,A,Fast,72.9,A,24.9,37.0,96.0,Relocate to Zone A - high priority
+278,Camping-SPO-0278,528.0,A,A,Fast,23.0,A,24.9,8.3,0.0,Keep - optimally placed
+279,Headphones-ELE-0279,2204.0,A,A,Fast,32.3,A,24.9,17.1,14.8,Keep - optimally placed
+280,Cycling-SPO-0280,4646.0,C,B,Fast,93.0,A,24.9,41.2,136.2,Relocate to Zone A - high priority
+281,CarCare-AUT-0281,3148.0,D,C,Medium,157.9,B,60.3,70.9,195.2,Relocate to Zone B - high priority
+282,Jackets-APP-0282,1515.0,C,C,Slow,95.6,C,110.3,40.9,0.0,Keep - optimally placed
+283,PaperProducts-OFF-0283,2942.0,C,C,Slow,106.6,C,110.3,46.1,0.0,Keep - optimally placed
+284,CarCare-AUT-0284,3484.0,D,C,Slow,194.1,C,110.3,87.9,167.6,Relocate to Zone C - high priority
+285,CarCare-AUT-0285,3794.0,D,C,Medium,197.0,B,60.3,89.5,273.4,Relocate to Zone B - high priority
+286,Printers-OFF-0286,747.0,C,C,Medium,131.2,B,60.3,58.6,141.8,Relocate to Zone B - high priority
+287,CarCare-AUT-0287,870.0,C,B,Fast,118.6,A,24.9,52.7,187.4,Relocate to Zone A - high priority
+288,Accessories-ELE-0288,1200.0,A,C,Slow,24.6,C,110.3,7.2,0.0,Keep - low impact if moved
+289,PaperProducts-OFF-0289,1454.0,B,C,Fast,46.7,A,24.9,18.3,43.6,Relocate to Zone A - high priority
+290,BoardGames-TOY-0290,4614.0,A,C,Slow,17.0,C,110.3,3.6,0.0,Keep - low impact if moved
+291,Camping-SPO-0291,4855.0,D,B,Slow,151.3,C,110.3,68.6,82.0,Relocate to Zone C - high priority
+292,Shirts-APP-0292,519.0,A,A,Fast,35.9,A,24.9,29.0,22.0,Keep - optimally placed
+293,Grooming-HEA-0293,898.0,B,B,Medium,65.3,B,60.3,27.3,10.0,Keep - optimally placed
+294,Headphones-ELE-0294,324.0,D,C,Slow,204.4,C,110.3,92.9,188.2,Relocate to Zone C - high priority
+295,Stationery-OFF-0295,4726.0,D,C,Medium,209.3,B,60.3,95.7,298.0,Relocate to Zone B - high priority
+296,Camping-SPO-0296,4761.0,D,B,Medium,174.7,B,60.3,79.9,228.8,Relocate to Zone B - high priority
+297,Skincare-HEA-0297,4269.0,A,C,Fast,20.1,A,24.9,5.3,0.0,Keep - optimally placed
+298,Grooming-HEA-0298,1986.0,B,A,Medium,73.1,B,60.3,36.0,25.6,Keep - optimally placed
+299,Camping-SPO-0299,175.0,C,C,Slow,97.7,C,110.3,41.9,0.0,Keep - optimally placed
+300,Cookware-HOM-0300,1637.0,D,C,Slow,155.6,C,110.3,69.7,90.6,Relocate to Zone C - high priority
+301,Decor-HOM-0301,739.0,A,C,Slow,24.2,C,110.3,6.9,0.0,Keep - low impact if moved
+302,Puzzles-TOY-0302,1330.0,A,B,Slow,39.7,C,110.3,15.5,0.0,Keep - low impact if moved
+303,Footwear-APP-0303,2938.0,C,C,Medium,93.8,B,60.3,40.5,67.0,Relocate to Zone B - high priority
+304,Puzzles-TOY-0304,3618.0,A,C,Slow,12.1,C,110.3,0.9,0.0,Keep - low impact if moved
+305,ActionFigures-TOY-0305,3713.0,C,C,Slow,126.2,C,110.3,55.6,31.8,Keep - optimally placed
+306,Chargers-ELE-0306,4653.0,B,C,Fast,52.5,A,24.9,20.7,55.2,Relocate to Zone A - high priority
+307,PaperProducts-OFF-0307,2680.0,A,A,Fast,13.9,A,24.9,41.0,0.0,Keep - optimally placed
+308,PaperProducts-OFF-0308,3138.0,D,C,Slow,196.5,C,110.3,89.5,172.4,Relocate to Zone C - high priority
+309,Camping-SPO-0309,3016.0,D,C,Slow,204.8,C,110.3,93.1,189.0,Relocate to Zone C - high priority
+310,Organizers-OFF-0310,3160.0,D,C,Slow,178.6,C,110.3,81.2,136.6,Relocate to Zone C - high priority
+311,Puzzles-TOY-0311,4972.0,D,C,Slow,146.9,C,110.3,65.4,73.2,Relocate to Zone C - high priority
+312,Pants-APP-0312,4877.0,A,C,Fast,30.6,A,24.9,10.4,11.4,Keep - optimally placed
+313,SmallAppliances-HOM-0313,3492.0,A,C,Fast,32.5,A,24.9,11.1,15.2,Keep - optimally placed
+314,Cycling-SPO-0314,787.0,B,B,Fast,68.6,A,24.9,29.1,87.4,Relocate to Zone A - high priority
+315,CarCare-AUT-0315,4067.0,B,A,Fast,48.8,A,24.9,22.6,47.8,Relocate to Zone A - high priority
+316,Accessories-ELE-0316,2031.0,C,C,Medium,117.0,B,60.3,51.3,113.4,Relocate to Zone B - high priority
+317,FitnessGear-SPO-0317,4158.0,C,B,Fast,129.9,A,24.9,59.5,210.0,Relocate to Zone A - high priority
+318,Puzzles-TOY-0318,4987.0,B,A,Medium,65.3,B,60.3,32.1,10.0,Keep - optimally placed
+319,Printers-OFF-0319,2933.0,C,C,Medium,93.9,B,60.3,40.3,67.2,Relocate to Zone B - high priority
+320,Footwear-APP-0320,4786.0,D,C,Slow,207.8,C,110.3,94.6,195.0,Relocate to Zone C - high priority
+321,ActionFigures-TOY-0321,824.0,D,B,Fast,174.1,A,24.9,80.5,298.4,Relocate to Zone A - high priority
+322,Accessories-ELE-0322,3207.0,A,B,Fast,33.4,A,24.9,12.5,17.0,Keep - optimally placed
+323,TeamSports-SPO-0323,3274.0,C,C,Slow,87.5,C,110.3,37.0,0.0,Keep - optimally placed
+324,Stationery-OFF-0324,2673.0,D,C,Slow,185.3,C,110.3,84.2,150.0,Relocate to Zone C - high priority
+325,FitnessGear-SPO-0325,4674.0,B,B,Medium,47.2,B,60.3,18.4,0.0,Keep - optimally placed
+326,Cables-ELE-0326,,,C,Medium,,B,60.3,,,Keep - low impact if moved
+327,OutdoorToys-TOY-0327,4248.0,C,B,Slow,102.4,C,110.3,45.0,0.0,Keep - optimally placed
+328,Organizers-OFF-0328,546.0,A,B,Medium,28.2,B,60.3,9.6,0.0,Keep - low impact if moved
+329,Storage-HOM-0329,2914.0,A,A,Fast,17.4,A,24.9,6.2,0.0,Keep - optimally placed
+330,Skincare-HEA-0330,1296.0,D,C,Medium,213.0,B,60.3,97.6,305.4,Relocate to Zone B - high priority
+331,Headphones-ELE-0331,980.0,C,C,Slow,127.0,C,110.3,56.7,33.4,Keep - optimally placed
+332,Storage-HOM-0332,3804.0,D,B,Medium,172.7,B,60.3,78.5,224.8,Relocate to Zone B - high priority
+333,Cookware-HOM-0333,2133.0,C,C,Slow,86.2,C,110.3,36.5,0.0,Keep - optimally placed
+334,Organizers-OFF-0334,2438.0,B,B,Fast,44.3,A,24.9,18.1,38.8,Relocate to Zone A - high priority
+335,Camping-SPO-0335,2330.0,C,B,Fast,111.6,A,24.9,49.5,173.4,Relocate to Zone A - high priority
+336,Puzzles-TOY-0336,222.0,C,B,Fast,134.7,A,24.9,61.7,219.6,Relocate to Zone A - high priority
+337,FitnessGear-SPO-0337,1321.0,C,B,Medium,98.8,B,60.3,43.9,77.0,Relocate to Zone B - high priority
+338,Jackets-APP-0338,3709.0,A,B,Fast,26.9,A,24.9,8.7,4.0,Keep - optimally placed
+339,Accessories-ELE-0339,4065.0,C,C,Slow,91.7,C,110.3,38.9,0.0,Keep - optimally placed
+340,Accessories-ELE-0340,1770.0,B,A,Fast,72.0,A,24.9,34.2,94.2,Relocate to Zone A - high priority
+341,Puzzles-TOY-0341,468.0,D,C,Slow,190.1,C,110.3,86.3,159.6,Relocate to Zone C - high priority
+342,Accessories-AUT-0342,1392.0,C,A,Fast,83.3,A,24.9,44.2,116.8,Relocate to Zone A - high priority
+343,Printers-OFF-0343,926.0,D,C,Medium,148.1,B,60.3,66.2,175.6,Relocate to Zone B - high priority
+344,Printers-OFF-0344,3540.0,D,C,Slow,199.8,C,110.3,90.8,179.0,Relocate to Zone C - high priority
+345,Footwear-APP-0345,1872.0,A,A,Fast,21.2,A,24.9,7.9,0.0,Keep - optimally placed
+346,Jackets-APP-0346,1554.0,A,B,Fast,16.5,A,24.9,4.9,0.0,Keep - optimally placed
+347,SmallAppliances-HOM-0347,3383.0,C,B,Medium,86.3,B,60.3,37.8,52.0,Relocate to Zone B - high priority
+348,Tools-AUT-0348,2933.0,C,C,Slow,93.9,C,110.3,40.1,0.0,Keep - optimally placed
+349,Grooming-HEA-0349,2069.0,B,A,Fast,61.5,A,24.9,28.0,73.2,Relocate to Zone A - high priority
+350,Accessories-AUT-0350,3146.0,A,B,Fast,13.3,A,24.9,2.1,0.0,Keep - optimally placed
+351,Tools-AUT-0351,4974.0,A,C,Fast,14.7,A,24.9,2.3,0.0,Keep - optimally placed
+352,Shirts-APP-0352,3153.0,A,A,Fast,27.2,A,24.9,11.9,4.6,Keep - optimally placed
+353,Tools-AUT-0353,4125.0,B,B,Medium,54.0,B,60.3,21.8,0.0,Keep - optimally placed
+354,TeamSports-SPO-0354,3954.0,C,C,Slow,123.5,C,110.3,54.2,26.4,Keep - optimally placed
+355,SmallAppliances-HOM-0355,287.0,D,C,Medium,174.9,B,60.3,79.8,229.2,Relocate to Zone B - high priority
+356,Grooming-HEA-0356,1578.0,B,B,Medium,50.4,B,60.3,20.0,0.0,Keep - optimally placed
+357,Footwear-APP-0357,2905.0,A,A,Medium,23.8,B,60.3,10.3,0.0,Keep - low impact if moved
+358,CarCare-AUT-0358,874.0,D,C,Slow,150.7,C,110.3,67.3,80.8,Relocate to Zone C - high priority
+359,Supplements-HEA-0359,4059.0,B,B,Medium,41.8,B,60.3,16.9,0.0,Keep - optimally placed
+360,Cycling-SPO-0360,4181.0,C,B,Fast,132.5,A,24.9,60.7,215.2,Relocate to Zone A - high priority
+361,CarCare-AUT-0361,3475.0,D,C,Medium,148.1,B,60.3,66.1,175.6,Relocate to Zone B - high priority
+362,Cycling-SPO-0362,1957.0,C,C,Slow,98.6,C,110.3,42.2,0.0,Keep - optimally placed
+363,Storage-HOM-0363,2514.0,A,B,Fast,19.5,A,24.9,5.0,0.0,Keep - optimally placed
+364,Decor-HOM-0364,712.0,D,B,Medium,173.0,B,60.3,80.0,225.4,Relocate to Zone B - high priority
+365,FitnessGear-SPO-0365,162.0,A,C,Fast,18.4,A,24.9,4.6,0.0,Keep - optimally placed
+366,Stationery-OFF-0366,4480.0,A,B,Fast,31.8,A,24.9,12.3,13.8,Keep - optimally placed
+367,OutdoorToys-TOY-0367,1780.0,A,B,Fast,10.6,A,24.9,0.9,0.0,Keep - optimally placed
+368,CarCare-AUT-0368,3492.0,A,B,Slow,32.5,C,110.3,11.6,0.0,Keep - low impact if moved
+369,Accessories-AUT-0369,100.0,A,C,Slow,17.2,C,110.3,3.3,0.0,Keep - low impact if moved
+370,SmallAppliances-HOM-0370,2004.0,D,C,Slow,201.5,C,110.3,91.5,182.4,Relocate to Zone C - high priority
+371,OutdoorToys-TOY-0371,165.0,A,B,Fast,27.4,A,24.9,9.5,5.0,Keep - optimally placed
+372,Cables-ELE-0372,3325.0,A,B,Fast,26.2,A,24.9,9.4,2.6,Keep - optimally placed
+373,PaperProducts-OFF-0373,4315.0,C,C,Medium,114.3,B,60.3,50.5,108.0,Relocate to Zone B - high priority
+374,Accessories-ELE-0374,4737.0,C,B,Slow,94.8,C,110.3,41.0,0.0,Keep - optimally placed
+375,Supplements-HEA-0375,823.0,D,B,Medium,153.5,B,60.3,69.3,186.4,Relocate to Zone B - high priority
+376,Supplements-HEA-0376,2803.0,D,C,Slow,216.6,C,110.3,98.7,212.6,Relocate to Zone C - high priority
+377,Supplements-HEA-0377,3390.0,A,B,Fast,27.2,A,24.9,9.4,4.6,Keep - optimally placed
+378,Pants-APP-0378,2347.0,C,C,Medium,122.2,B,60.3,53.9,123.8,Relocate to Zone B - high priority
+379,SmallAppliances-HOM-0379,1658.0,B,B,Medium,78.4,B,60.3,33.3,36.2,Keep - optimally placed
+380,Decor-HOM-0380,812.0,D,C,Slow,213.0,C,110.3,97.7,205.4,Relocate to Zone C - high priority
+381,TeamSports-SPO-0381,66.0,A,B,Slow,25.1,C,110.3,8.5,0.0,Keep - low impact if moved
+382,OutdoorToys-TOY-0382,1244.0,D,C,Slow,195.7,C,110.3,88.9,170.8,Relocate to Zone C - high priority
+383,SmallAppliances-HOM-0383,4732.0,D,C,Slow,203.6,C,110.3,92.9,186.6,Relocate to Zone C - high priority
+384,ActionFigures-TOY-0384,189.0,D,C,Slow,199.7,C,110.3,90.9,178.8,Relocate to Zone C - high priority
+385,PersonalCare-HEA-0385,1023.0,D,B,Fast,178.6,A,24.9,82.2,307.4,Relocate to Zone A - high priority
+386,Headphones-ELE-0386,287.0,D,C,Slow,174.9,C,110.3,79.3,129.2,Relocate to Zone C - high priority
+387,CarCare-AUT-0387,4926.0,A,C,Slow,11.2,C,110.3,0.6,0.0,Keep - low impact if moved
+388,Stationery-OFF-0388,4400.0,A,A,Fast,20.3,A,24.9,20.0,0.0,Keep - optimally placed
+389,Electronics-AUT-0389,3310.0,C,C,Medium,113.6,B,60.3,49.7,106.6,Relocate to Zone B - high priority
+390,Pants-APP-0390,3220.0,D,C,Slow,204.5,C,110.3,92.9,188.4,Relocate to Zone C - high priority
+391,BoardGames-TOY-0391,2777.0,B,B,Medium,66.8,B,60.3,28.0,13.0,Keep - optimally placed
+392,ActionFigures-TOY-0392,3184.0,D,B,Medium,148.4,B,60.3,67.9,176.2,Relocate to Zone B - high priority
+393,PaperProducts-OFF-0393,1009.0,C,C,Slow,117.9,C,110.3,52.2,15.2,Keep - optimally placed
+394,CarCare-AUT-0394,818.0,C,B,Slow,125.7,C,110.3,56.1,30.8,Keep - optimally placed
+395,Chargers-ELE-0395,1447.0,D,C,Medium,142.6,B,60.3,63.4,164.6,Relocate to Zone B - high priority
+396,Pants-APP-0396,1102.0,D,C,Slow,208.6,C,110.3,95.1,196.6,Relocate to Zone C - high priority
+397,BoardGames-TOY-0397,1183.0,A,C,Slow,19.6,C,110.3,4.5,0.0,Keep - low impact if moved
+398,Accessories-AUT-0398,2721.0,C,C,Slow,127.1,C,110.3,56.3,33.6,Keep - optimally placed
+399,Tools-AUT-0399,2004.0,D,C,Fast,201.5,A,24.9,92.4,353.2,Relocate to Zone A - high priority
+400,Camping-SPO-0400,3445.0,B,C,Fast,50.2,A,24.9,19.4,50.6,Relocate to Zone A - high priority
+401,SmallAppliances-HOM-0401,1685.0,C,B,Fast,82.3,A,24.9,35.1,114.8,Relocate to Zone A - high priority
+402,Cookware-HOM-0402,2103.0,D,C,Slow,199.1,C,110.3,90.9,177.6,Relocate to Zone C - high priority
+403,Cycling-SPO-0403,2003.0,D,C,Slow,148.7,C,110.3,66.4,76.8,Relocate to Zone C - high priority
+404,Headphones-ELE-0404,555.0,D,C,Slow,170.6,C,110.3,76.7,120.6,Relocate to Zone C - high priority
+405,BoardGames-TOY-0405,471.0,C,C,Medium,119.8,B,60.3,52.5,119.0,Relocate to Zone B - high priority
+406,Cycling-SPO-0406,1525.0,A,C,Slow,14.1,C,110.3,1.9,0.0,Keep - low impact if moved
+407,Accessories-AUT-0407,2780.0,C,B,Slow,118.1,C,110.3,52.4,15.6,Keep - optimally placed
+408,Puzzles-TOY-0408,4604.0,A,B,Fast,37.1,A,24.9,15.2,24.4,Keep - optimally placed
+409,Grooming-HEA-0409,4649.0,C,B,Slow,100.5,C,110.3,44.6,0.0,Keep - optimally placed
+410,BoardGames-TOY-0410,1495.0,D,B,Medium,195.5,B,60.3,89.3,270.4,Relocate to Zone B - high priority
+411,Headphones-ELE-0411,2473.0,D,C,Slow,145.7,C,110.3,65.0,70.8,Relocate to Zone C - high priority
+412,Shirts-APP-0412,1844.0,A,B,Medium,34.1,B,60.3,13.0,0.0,Keep - low impact if moved
+413,Printers-OFF-0413,1439.0,A,B,Fast,12.9,A,24.9,1.8,0.0,Keep - optimally placed
+414,PaperProducts-OFF-0414,3786.0,C,C,Medium,87.2,B,60.3,36.8,53.8,Relocate to Zone B - high priority
+415,CarCare-AUT-0415,4908.0,A,A,Medium,33.7,B,60.3,14.2,0.0,Keep - low impact if moved
+416,Cycling-SPO-0416,4136.0,C,C,Slow,96.5,C,110.3,41.3,0.0,Keep - optimally placed
+417,Storage-HOM-0417,3217.0,C,C,Fast,136.1,A,24.9,60.9,222.4,Relocate to Zone A - high priority
+418,FitnessGear-SPO-0418,4285.0,D,C,Fast,207.6,A,24.9,95.0,365.4,Relocate to Zone A - high priority
+419,Storage-HOM-0419,1973.0,A,B,Fast,21.6,A,24.9,7.7,0.0,Keep - optimally placed
+420,FitnessGear-SPO-0420,1026.0,B,A,Medium,41.2,B,60.3,18.6,0.0,Keep - optimally placed
+421,CarCare-AUT-0421,1361.0,A,A,Fast,39.4,A,24.9,18.7,29.0,Keep - optimally placed
+422,Camping-SPO-0422,2679.0,A,C,Fast,39.1,A,24.9,14.4,28.4,Keep - optimally placed
+423,OutdoorToys-TOY-0423,2459.0,B,B,Medium,56.9,B,60.3,23.2,0.0,Keep - optimally placed
+424,PaperProducts-OFF-0424,3864.0,C,C,Slow,137.2,C,110.3,60.8,53.8,Keep - optimally placed
+425,Tools-AUT-0425,4851.0,C,C,Fast,102.6,A,24.9,44.4,155.4,Relocate to Zone A - high priority
+426,Grooming-HEA-0426,1764.0,B,A,Medium,50.9,B,60.3,22.8,0.0,Keep - optimally placed
+427,Storage-HOM-0427,326.0,C,C,Slow,84.8,C,110.3,36.1,0.0,Keep - optimally placed
+428,Grooming-HEA-0428,2420.0,D,C,Slow,217.7,C,110.3,99.2,214.8,Relocate to Zone C - high priority
+429,Grooming-HEA-0429,3801.0,D,C,Slow,143.0,C,110.3,63.6,65.4,Relocate to Zone C - high priority
+430,Grooming-HEA-0430,1990.0,A,C,Medium,36.5,B,60.3,13.2,0.0,Keep - low impact if moved
+431,Organizers-OFF-0431,301.0,D,C,Slow,217.7,C,110.3,99.2,214.8,Relocate to Zone C - high priority
+432,Skincare-HEA-0432,4050.0,C,C,Slow,126.9,C,110.3,56.1,33.2,Keep - optimally placed
+433,BoardGames-TOY-0433,1149.0,C,C,Slow,86.6,C,110.3,36.7,0.0,Keep - optimally placed
+434,Cookware-HOM-0434,1141.0,C,C,Medium,111.0,B,60.3,48.5,101.4,Relocate to Zone B - high priority
+435,Jackets-APP-0435,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+436,Grooming-HEA-0436,2091.0,A,A,Fast,33.5,A,24.9,14.6,17.2,Keep - optimally placed
+437,Supplements-HEA-0437,4980.0,C,B,Medium,96.3,B,60.3,42.4,72.0,Relocate to Zone B - high priority
+438,Shirts-APP-0438,844.0,A,B,Fast,31.4,A,24.9,10.9,13.0,Keep - optimally placed
+439,Supplements-HEA-0439,3068.0,B,B,Fast,55.5,A,24.9,22.4,61.2,Relocate to Zone A - high priority
+440,Pants-APP-0440,3249.0,D,C,Slow,191.8,C,110.3,87.0,163.0,Relocate to Zone C - high priority
+441,Chargers-ELE-0441,3245.0,B,B,Fast,58.0,A,24.9,25.2,66.2,Relocate to Zone A - high priority
+442,Electronics-AUT-0442,2099.0,B,A,Medium,60.2,B,60.3,28.7,0.0,Keep - optimally placed
+443,Organizers-OFF-0443,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+444,Organizers-OFF-0444,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+445,Shirts-APP-0445,29.0,D,B,Medium,210.1,B,60.3,96.6,299.6,Relocate to Zone B - high priority
+446,FitnessGear-SPO-0446,2547.0,D,C,Slow,216.1,C,110.3,98.6,211.6,Relocate to Zone C - high priority
+447,Organizers-OFF-0447,3430.0,A,A,Fast,17.2,A,24.9,7.2,0.0,Keep - optimally placed
+448,Cookware-HOM-0448,4186.0,D,B,Medium,146.5,B,60.3,66.4,172.4,Relocate to Zone B - high priority
+449,PaperProducts-OFF-0449,2141.0,D,C,Slow,201.1,C,110.3,91.6,181.6,Relocate to Zone C - high priority
+450,PaperProducts-OFF-0450,1463.0,D,C,Medium,162.1,B,60.3,72.9,203.6,Relocate to Zone B - high priority
+451,Electronics-AUT-0451,4159.0,C,B,Fast,120.3,A,24.9,53.7,190.8,Relocate to Zone A - high priority
+452,Tools-AUT-0452,1509.0,D,C,Medium,154.5,B,60.3,69.0,188.4,Relocate to Zone B - high priority
+453,Cookware-HOM-0453,511.0,A,A,Fast,36.8,A,24.9,16.1,23.8,Keep - optimally placed
+454,Shirts-APP-0454,1957.0,C,C,Slow,98.6,C,110.3,42.2,0.0,Keep - optimally placed
+455,Puzzles-TOY-0455,689.0,A,A,Medium,34.7,B,60.3,24.2,0.0,Keep - low impact if moved
+456,Puzzles-TOY-0456,2577.0,C,C,Medium,131.6,B,60.3,58.1,142.6,Relocate to Zone B - high priority
+457,Jackets-APP-0457,2775.0,B,B,Fast,56.8,A,24.9,23.8,63.8,Relocate to Zone A - high priority
+458,SmallAppliances-HOM-0458,1611.0,D,C,Slow,151.8,C,110.3,67.7,83.0,Relocate to Zone C - high priority
+459,BoardGames-TOY-0459,271.0,B,C,Fast,73.2,A,24.9,30.3,96.6,Relocate to Zone A - high priority
+460,Accessories-AUT-0460,2040.0,C,B,Medium,120.8,B,60.3,53.8,121.0,Relocate to Zone B - high priority
+461,PaperProducts-OFF-0461,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+462,Skincare-HEA-0462,4178.0,D,C,Medium,212.8,B,60.3,97.5,305.0,Relocate to Zone B - high priority
+463,PaperProducts-OFF-0463,3297.0,C,C,Slow,121.7,C,110.3,53.4,22.8,Keep - optimally placed
+464,Shirts-APP-0464,23.0,D,C,Slow,161.9,C,110.3,72.9,103.2,Relocate to Zone C - high priority
+465,Supplements-HEA-0465,3587.0,D,C,Medium,144.2,B,60.3,64.5,167.8,Relocate to Zone B - high priority
+466,Chargers-ELE-0466,1866.0,B,B,Fast,44.6,A,24.9,18.4,39.4,Relocate to Zone A - high priority
+467,Shirts-APP-0467,2977.0,D,C,Slow,161.1,C,110.3,72.2,101.6,Relocate to Zone C - high priority
+468,SmallAppliances-HOM-0468,1245.0,D,C,Medium,198.7,B,60.3,90.1,276.8,Relocate to Zone B - high priority
+469,Grooming-HEA-0469,792.0,C,C,Slow,103.2,C,110.3,44.9,0.0,Keep - optimally placed
+470,Cables-ELE-0470,4183.0,A,A,Fast,34.9,A,24.9,14.8,20.0,Keep - optimally placed
+471,OutdoorToys-TOY-0471,2801.0,A,B,Fast,26.0,A,24.9,10.1,2.2,Keep - optimally placed
+472,Cables-ELE-0472,226.0,A,C,Medium,12.4,B,60.3,1.9,0.0,Keep - low impact if moved
+473,Accessories-AUT-0473,2753.0,A,A,Fast,12.2,A,24.9,4.2,0.0,Keep - optimally placed
+474,Storage-HOM-0474,4683.0,B,B,Fast,62.7,A,24.9,27.0,75.6,Relocate to Zone A - high priority
+475,Skincare-HEA-0475,1395.0,D,C,Slow,174.5,C,110.3,78.8,128.4,Relocate to Zone C - high priority
+476,TeamSports-SPO-0476,1177.0,C,C,Medium,117.0,B,60.3,51.1,113.4,Relocate to Zone B - high priority
+477,Jackets-APP-0477,1961.0,C,C,Slow,100.7,C,110.3,43.3,0.0,Keep - optimally placed
+478,Stationery-OFF-0478,4373.0,A,C,Slow,15.6,C,110.3,2.6,0.0,Keep - low impact if moved
+479,OutdoorToys-TOY-0479,4249.0,B,B,Medium,60.6,B,60.3,24.8,0.6,Keep - optimally placed
+480,Skincare-HEA-0480,971.0,D,B,Medium,153.9,B,60.3,69.5,187.2,Relocate to Zone B - high priority
+481,Electronics-AUT-0481,4774.0,C,B,Slow,100.6,C,110.3,44.2,0.0,Keep - optimally placed
+482,Shirts-APP-0482,3806.0,D,C,Slow,156.2,C,110.3,70.0,91.8,Relocate to Zone C - high priority
+483,Storage-HOM-0483,4247.0,C,B,Fast,98.9,A,24.9,44.1,148.0,Relocate to Zone A - high priority
+484,Tools-AUT-0484,1389.0,B,C,Fast,66.3,A,24.9,27.2,82.8,Relocate to Zone A - high priority
+485,PaperProducts-OFF-0485,2698.0,C,C,Medium,90.9,B,60.3,39.1,61.2,Relocate to Zone B - high priority
+486,Camping-SPO-0486,4196.0,A,A,Fast,17.9,A,24.9,49.8,0.0,Keep - optimally placed
+487,BoardGames-TOY-0487,581.0,A,C,Medium,17.7,B,60.3,3.7,0.0,Keep - low impact if moved
+488,Tools-AUT-0488,4508.0,C,C,Slow,97.9,C,110.3,42.3,0.0,Keep - optimally placed
+489,Cookware-HOM-0489,3114.0,C,B,Medium,83.2,B,60.3,36.1,45.8,Relocate to Zone B - high priority
+490,Jackets-APP-0490,4581.0,B,A,Medium,47.8,B,60.3,20.9,0.0,Keep - optimally placed
+491,Puzzles-TOY-0491,1244.0,D,C,Slow,195.7,C,110.3,88.7,170.8,Relocate to Zone C - high priority
+492,Accessories-ELE-0492,2506.0,D,B,Fast,178.5,A,24.9,81.8,307.2,Relocate to Zone A - high priority
+493,Storage-HOM-0493,4787.0,A,A,Fast,32.0,A,24.9,14.2,14.2,Keep - optimally placed
+494,Cookware-HOM-0494,4569.0,C,C,Slow,129.7,C,110.3,57.4,38.8,Keep - optimally placed
+495,Shirts-APP-0495,4869.0,D,C,Slow,151.8,C,110.3,67.9,83.0,Relocate to Zone C - high priority
+496,FitnessGear-SPO-0496,656.0,A,B,Fast,36.9,A,24.9,14.1,24.0,Keep - optimally placed
+497,Footwear-APP-0497,4641.0,C,C,Slow,89.8,C,110.3,38.2,0.0,Keep - optimally placed
+498,Electronics-AUT-0498,2416.0,C,C,Slow,122.2,C,110.3,53.9,23.8,Keep - optimally placed
+499,Footwear-APP-0499,758.0,C,A,Fast,113.2,A,24.9,53.0,176.6,Relocate to Zone A - high priority
+500,FitnessGear-SPO-0500,2902.0,B,B,Medium,67.9,B,60.3,28.4,15.2,Keep - optimally placed
+501,TeamSports-SPO-0501,2931.0,D,C,Slow,192.0,C,110.3,86.9,163.4,Relocate to Zone C - high priority
+502,Storage-HOM-0502,1213.0,C,C,Slow,99.1,C,110.3,42.8,0.0,Keep - optimally placed
+503,Accessories-ELE-0503,736.0,C,B,Slow,99.9,C,110.3,44.0,0.0,Keep - optimally placed
+504,Footwear-APP-0504,249.0,C,C,Slow,90.1,C,110.3,38.6,0.0,Keep - optimally placed
+505,Cables-ELE-0505,2833.0,B,B,Fast,43.8,A,24.9,16.9,37.8,Relocate to Zone A - high priority
+506,CarCare-AUT-0506,1126.0,D,B,Medium,159.8,B,60.3,73.2,199.0,Relocate to Zone B - high priority
+507,FitnessGear-SPO-0507,3824.0,A,C,Slow,20.7,C,110.3,5.6,0.0,Keep - low impact if moved
+508,FitnessGear-SPO-0508,2477.0,C,A,Fast,111.1,A,24.9,66.4,172.4,Relocate to Zone A - high priority
+509,Pants-APP-0509,3621.0,D,A,Fast,146.0,A,24.9,69.5,242.2,Relocate to Zone A - high priority
+510,Cookware-HOM-0510,2392.0,A,C,Medium,13.1,B,60.3,1.3,0.0,Keep - low impact if moved
+511,BoardGames-TOY-0511,865.0,D,C,Medium,179.1,B,60.3,81.0,237.6,Relocate to Zone B - high priority
+512,Jackets-APP-0512,65.0,D,C,Slow,199.7,C,110.3,90.8,178.8,Relocate to Zone C - high priority
+513,Cookware-HOM-0513,4068.0,C,C,Medium,117.4,B,60.3,51.3,114.2,Relocate to Zone B - high priority
+514,Stationery-OFF-0514,4627.0,C,C,Slow,85.0,C,110.3,35.9,0.0,Keep - optimally placed
+515,Tools-AUT-0515,90.0,A,C,Fast,20.4,A,24.9,5.4,0.0,Keep - optimally placed
+516,SmallAppliances-HOM-0516,2486.0,C,C,Slow,122.2,C,110.3,53.5,23.8,Keep - optimally placed
+517,Footwear-APP-0517,1976.0,C,C,Slow,133.8,C,110.3,59.2,47.0,Keep - optimally placed
+518,Pants-APP-0518,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+519,Decor-HOM-0519,770.0,D,C,Slow,152.8,C,110.3,68.2,85.0,Relocate to Zone C - high priority
+520,Cables-ELE-0520,4128.0,C,C,Medium,127.2,B,60.3,56.4,133.8,Relocate to Zone B - high priority
+521,SmallAppliances-HOM-0521,1713.0,D,C,Slow,178.0,C,110.3,80.6,135.4,Relocate to Zone C - high priority
+522,Printers-OFF-0522,2038.0,C,A,Fast,91.6,A,24.9,44.1,133.4,Relocate to Zone A - high priority
+523,Organizers-OFF-0523,4712.0,D,C,Slow,173.2,C,110.3,78.0,125.8,Relocate to Zone C - high priority
+524,Accessories-ELE-0524,785.0,A,A,Fast,12.3,A,24.9,5.4,0.0,Keep - optimally placed
+525,PaperProducts-OFF-0525,1038.0,D,C,Slow,166.5,C,110.3,74.8,112.4,Relocate to Zone C - high priority
+526,Shirts-APP-0526,3865.0,A,B,Fast,39.3,A,24.9,14.7,28.8,Keep - optimally placed
+527,Headphones-ELE-0527,1352.0,C,C,Slow,102.3,C,110.3,44.1,0.0,Keep - optimally placed
+528,Chargers-ELE-0528,4663.0,B,B,Fast,42.4,A,24.9,17.5,35.0,Relocate to Zone A - high priority
+529,Headphones-ELE-0529,2034.0,C,C,Slow,124.3,C,110.3,54.5,28.0,Keep - optimally placed
+530,Grooming-HEA-0530,4994.0,D,A,Fast,147.9,A,24.9,71.9,246.0,Relocate to Zone A - high priority
+531,Electronics-AUT-0531,2906.0,D,C,Slow,141.7,C,110.3,62.9,62.8,Relocate to Zone C - high priority
+532,Cookware-HOM-0532,4061.0,D,C,Slow,179.5,C,110.3,81.0,138.4,Relocate to Zone C - high priority
+533,Electronics-AUT-0533,4977.0,C,C,Fast,130.7,A,24.9,58.3,211.6,Relocate to Zone A - high priority
+534,Cookware-HOM-0534,4236.0,B,B,Fast,46.2,A,24.9,18.6,42.6,Relocate to Zone A - high priority
+535,Cables-ELE-0535,1242.0,A,A,Fast,33.5,A,24.9,17.3,17.2,Keep - optimally placed
+536,ActionFigures-TOY-0536,576.0,A,C,Medium,34.1,B,60.3,11.8,0.0,Keep - low impact if moved
+537,Stationery-OFF-0537,4073.0,C,B,Medium,120.7,B,60.3,54.3,120.8,Relocate to Zone B - high priority
+538,PersonalCare-HEA-0538,3800.0,C,B,Medium,136.2,B,60.3,61.9,151.8,Relocate to Zone B - high priority
+539,Accessories-AUT-0539,607.0,D,C,Medium,185.1,B,60.3,84.2,249.6,Relocate to Zone B - high priority
+540,Grooming-HEA-0540,1061.0,C,B,Medium,90.6,B,60.3,39.5,60.6,Relocate to Zone B - high priority
+541,Footwear-APP-0541,3624.0,D,C,Slow,142.0,C,110.3,63.0,63.4,Relocate to Zone C - high priority
+542,Footwear-APP-0542,99.0,C,C,Medium,103.6,B,60.3,45.0,86.6,Relocate to Zone B - high priority
+543,Cookware-HOM-0543,2514.0,A,B,Medium,19.5,B,60.3,6.4,0.0,Keep - low impact if moved
+544,Camping-SPO-0544,2835.0,B,C,Fast,43.3,A,24.9,16.4,36.8,Relocate to Zone A - high priority
+545,Chargers-ELE-0545,1273.0,A,A,Fast,37.1,A,24.9,15.8,24.4,Keep - optimally placed
+546,Camping-SPO-0546,3208.0,A,B,Fast,34.7,A,24.9,13.9,19.6,Keep - optimally placed
+547,Shirts-APP-0547,4902.0,B,A,Fast,65.3,A,24.9,29.1,80.8,Relocate to Zone A - high priority
+548,OutdoorToys-TOY-0548,192.0,D,C,Slow,213.6,C,110.3,97.3,206.6,Relocate to Zone C - high priority
+549,Decor-HOM-0549,411.0,C,C,Slow,125.5,C,110.3,55.3,30.4,Keep - optimally placed
+550,Storage-HOM-0550,4517.0,C,C,Slow,95.7,C,110.3,40.9,0.0,Keep - optimally placed
+551,CarCare-AUT-0551,3002.0,C,A,Fast,101.4,A,24.9,57.5,153.0,Relocate to Zone A - high priority
+552,Decor-HOM-0552,,,C,Medium,,B,60.3,,,Keep - low impact if moved
+553,Cookware-HOM-0553,2210.0,D,C,Slow,149.9,C,110.3,67.0,79.2,Relocate to Zone C - high priority
+554,SmallAppliances-HOM-0554,1157.0,D,C,Slow,173.5,C,110.3,78.2,126.4,Relocate to Zone C - high priority
+555,Headphones-ELE-0555,2472.0,A,C,Medium,16.7,B,60.3,3.1,0.0,Keep - low impact if moved
+556,Skincare-HEA-0556,840.0,C,C,Slow,127.2,C,110.3,56.0,33.8,Keep - optimally placed
+557,Accessories-AUT-0557,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+558,TeamSports-SPO-0558,4401.0,C,C,Slow,107.4,C,110.3,46.7,0.0,Keep - optimally placed
+559,ActionFigures-TOY-0559,3890.0,A,A,Medium,37.0,B,60.3,21.8,0.0,Keep - low impact if moved
+560,Skincare-HEA-0560,4853.0,A,B,Fast,15.9,A,24.9,3.9,0.0,Keep - optimally placed
+561,Jackets-APP-0561,1665.0,D,B,Slow,180.0,C,110.3,82.4,139.4,Relocate to Zone C - high priority
+562,Pants-APP-0562,2828.0,B,C,Fast,69.7,A,24.9,28.6,89.6,Relocate to Zone A - high priority
+563,Grooming-HEA-0563,3963.0,C,B,Medium,126.5,B,60.3,57.4,132.4,Relocate to Zone B - high priority
+564,Decor-HOM-0564,4614.0,A,A,Fast,17.0,A,24.9,6.8,0.0,Keep - optimally placed
+565,CarCare-AUT-0565,2162.0,C,A,Fast,89.1,A,24.9,44.9,128.4,Relocate to Zone A - high priority
+566,Storage-HOM-0566,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+567,Grooming-HEA-0567,1325.0,A,A,Fast,21.6,A,24.9,8.3,0.0,Keep - optimally placed
+568,Cookware-HOM-0568,3692.0,C,C,Medium,109.5,B,60.3,47.8,98.4,Relocate to Zone B - high priority
+569,Supplements-HEA-0569,4780.0,C,C,Slow,137.7,C,110.3,61.2,54.8,Keep - optimally placed
+570,ActionFigures-TOY-0570,1630.0,C,C,Medium,137.8,B,60.3,61.3,155.0,Relocate to Zone B - high priority
+571,Printers-OFF-0571,2258.0,A,B,Medium,20.3,B,60.3,6.0,0.0,Keep - low impact if moved
+572,Jackets-APP-0572,4154.0,C,B,Medium,129.4,B,60.3,57.9,138.2,Relocate to Zone B - high priority
+573,Storage-HOM-0573,,,C,Medium,,B,60.3,,,Keep - low impact if moved
+574,Camping-SPO-0574,4574.0,A,B,Fast,22.7,A,24.9,7.6,0.0,Keep - optimally placed
+575,PaperProducts-OFF-0575,1979.0,D,C,Slow,161.0,C,110.3,72.7,101.4,Relocate to Zone C - high priority
+576,Accessories-ELE-0576,2562.0,C,C,Slow,107.6,C,110.3,46.5,0.0,Keep - optimally placed
+577,ActionFigures-TOY-0577,3748.0,A,C,Fast,16.0,A,24.9,3.3,0.0,Keep - optimally placed
+578,Accessories-AUT-0578,587.0,C,C,Medium,119.9,B,60.3,52.9,119.2,Relocate to Zone B - high priority
+579,Printers-OFF-0579,2957.0,C,C,Slow,139.8,C,110.3,62.1,59.0,Keep - optimally placed
+580,PaperProducts-OFF-0580,4743.0,D,C,Slow,165.0,C,110.3,74.0,109.4,Relocate to Zone C - high priority
+581,BoardGames-TOY-0581,404.0,B,A,Fast,60.3,A,24.9,51.6,70.8,Relocate to Zone A - high priority
+582,Printers-OFF-0582,2227.0,D,A,Fast,200.5,A,24.9,93.8,351.2,Relocate to Zone A - high priority
+583,Tools-AUT-0583,1540.0,C,C,Slow,140.0,C,110.3,62.1,59.4,Keep - optimally placed
+584,FitnessGear-SPO-0584,4862.0,C,B,Fast,137.5,A,24.9,61.8,225.2,Relocate to Zone A - high priority
+585,Puzzles-TOY-0585,2451.0,C,C,Slow,108.3,C,110.3,47.0,0.0,Keep - optimally placed
+586,Pants-APP-0586,4764.0,D,C,Slow,150.2,C,110.3,67.5,79.8,Relocate to Zone C - high priority
+587,Puzzles-TOY-0587,614.0,B,C,Fast,67.8,A,24.9,28.1,85.8,Relocate to Zone A - high priority
+588,Decor-HOM-0588,984.0,A,C,Slow,32.8,C,110.3,10.8,0.0,Keep - low impact if moved
+589,Tools-AUT-0589,2943.0,D,C,Slow,214.7,C,110.3,97.9,208.8,Relocate to Zone C - high priority
+590,Cycling-SPO-0590,1428.0,D,C,Slow,162.9,C,110.3,73.0,105.2,Relocate to Zone C - high priority
+591,FitnessGear-SPO-0591,641.0,C,C,Medium,93.6,B,60.3,40.5,66.6,Relocate to Zone B - high priority
+592,ActionFigures-TOY-0592,2820.0,C,A,Medium,139.3,B,60.3,65.3,158.0,Relocate to Zone B - high priority
+593,Grooming-HEA-0593,678.0,B,A,Fast,77.5,A,24.9,68.2,105.2,Relocate to Zone A - high priority
+594,Storage-HOM-0594,1561.0,B,A,Fast,44.0,A,24.9,21.4,38.2,Relocate to Zone A - high priority
+595,Supplements-HEA-0595,3209.0,B,A,Medium,42.1,B,60.3,30.2,0.0,Keep - optimally placed
+596,Supplements-HEA-0596,652.0,C,C,Slow,129.6,C,110.3,57.1,38.6,Keep - optimally placed
+597,ActionFigures-TOY-0597,3896.0,A,B,Fast,15.4,A,24.9,3.3,0.0,Keep - optimally placed
+598,Tools-AUT-0598,388.0,D,C,Medium,146.9,B,60.3,65.5,173.2,Relocate to Zone B - high priority
+599,PaperProducts-OFF-0599,2711.0,A,A,Fast,18.0,A,24.9,6.7,0.0,Keep - optimally placed
+600,PersonalCare-HEA-0600,3515.0,B,B,Fast,46.6,A,24.9,19.8,43.4,Relocate to Zone A - high priority
+601,Accessories-ELE-0601,2580.0,D,C,Medium,164.6,B,60.3,74.2,208.6,Relocate to Zone B - high priority
+602,PaperProducts-OFF-0602,1675.0,A,C,Fast,35.3,A,24.9,12.3,20.8,Keep - optimally placed
+603,Printers-OFF-0603,249.0,C,C,Medium,90.1,B,60.3,38.3,59.6,Relocate to Zone B - high priority
+604,PersonalCare-HEA-0604,4591.0,C,C,Slow,130.7,C,110.3,57.8,40.8,Keep - optimally placed
+605,Grooming-HEA-0605,3822.0,D,A,Fast,168.4,A,24.9,89.3,287.0,Relocate to Zone A - high priority
+606,Jackets-APP-0606,1484.0,A,A,Fast,20.2,A,24.9,8.0,0.0,Keep - optimally placed
+607,CarCare-AUT-0607,1226.0,C,C,Slow,122.6,C,110.3,53.9,24.6,Keep - optimally placed
+608,PaperProducts-OFF-0608,609.0,C,C,Slow,111.1,C,110.3,48.4,1.6,Keep - optimally placed
+609,Chargers-ELE-0609,4812.0,D,C,Slow,199.4,C,110.3,90.5,178.2,Relocate to Zone C - high priority
+610,Cycling-SPO-0610,1650.0,D,A,Medium,218.8,B,60.3,81.6,317.0,Relocate to Zone B - high priority
+611,Puzzles-TOY-0611,2394.0,C,A,Fast,91.3,A,24.9,42.4,132.8,Relocate to Zone A - high priority
+612,Supplements-HEA-0612,4617.0,C,C,Medium,121.8,B,60.3,53.9,123.0,Relocate to Zone B - high priority
+613,Organizers-OFF-0613,4219.0,D,B,Fast,170.8,A,24.9,77.8,291.8,Relocate to Zone A - high priority
+614,Camping-SPO-0614,1408.0,B,B,Fast,48.0,A,24.9,19.9,46.2,Relocate to Zone A - high priority
+615,PersonalCare-HEA-0615,3941.0,C,C,Slow,134.1,C,110.3,59.4,47.6,Keep - optimally placed
+616,Jackets-APP-0616,3776.0,A,A,Fast,12.8,A,24.9,6.4,0.0,Keep - optimally placed
+617,ActionFigures-TOY-0617,3365.0,C,C,Medium,90.0,B,60.3,38.7,59.4,Relocate to Zone B - high priority
+618,PersonalCare-HEA-0618,2116.0,D,C,Slow,217.6,C,110.3,99.1,214.6,Relocate to Zone C - high priority
+619,Chargers-ELE-0619,3352.0,A,C,Slow,22.1,C,110.3,6.1,0.0,Keep - low impact if moved
+620,Cookware-HOM-0620,1363.0,B,B,Medium,65.0,B,60.3,27.0,9.4,Keep - optimally placed
+621,CarCare-AUT-0621,1976.0,C,C,Slow,133.8,C,110.3,59.4,47.0,Keep - optimally placed
+622,Storage-HOM-0622,1906.0,A,B,Fast,19.5,A,24.9,5.9,0.0,Keep - optimally placed
+623,Supplements-HEA-0623,4870.0,B,A,Fast,52.5,A,24.9,23.0,55.2,Relocate to Zone A - high priority
+624,Shirts-APP-0624,1549.0,A,B,Fast,31.1,A,24.9,11.3,12.4,Keep - optimally placed
+625,Headphones-ELE-0625,2874.0,D,B,Medium,218.2,B,60.3,99.8,315.8,Relocate to Zone B - high priority
+626,Grooming-HEA-0626,2631.0,C,C,Slow,110.1,C,110.3,48.1,0.0,Keep - optimally placed
+627,Electronics-AUT-0627,3331.0,D,C,Slow,190.6,C,110.3,86.3,160.6,Relocate to Zone C - high priority
+628,Camping-SPO-0628,1547.0,C,C,Medium,94.5,B,60.3,40.8,68.4,Relocate to Zone B - high priority
+629,Jackets-APP-0629,2361.0,D,C,Slow,155.5,C,110.3,69.8,90.4,Relocate to Zone C - high priority
+630,Organizers-OFF-0630,2685.0,A,A,Fast,29.7,A,24.9,13.8,9.6,Keep - optimally placed
+631,TeamSports-SPO-0631,3919.0,C,A,Fast,121.8,A,24.9,56.7,193.8,Relocate to Zone A - high priority
+632,Skincare-HEA-0632,139.0,C,C,Slow,113.7,C,110.3,49.5,6.8,Keep - optimally placed
+633,Organizers-OFF-0633,3393.0,D,B,Medium,209.9,B,60.3,97.8,299.2,Relocate to Zone B - high priority
+634,Organizers-OFF-0634,367.0,C,B,Fast,87.9,A,24.9,38.5,126.0,Relocate to Zone A - high priority
+635,Puzzles-TOY-0635,3904.0,D,A,Fast,205.2,A,24.9,96.2,360.6,Relocate to Zone A - high priority
+636,Camping-SPO-0636,659.0,D,C,Medium,189.9,B,60.3,86.5,259.2,Relocate to Zone B - high priority
+637,OutdoorToys-TOY-0637,3226.0,C,B,Slow,123.6,C,110.3,55.6,26.6,Keep - optimally placed
+638,Organizers-OFF-0638,3041.0,D,C,Medium,214.3,B,60.3,98.2,308.0,Relocate to Zone B - high priority
+639,ActionFigures-TOY-0639,4997.0,D,C,Slow,180.7,C,110.3,81.5,140.8,Relocate to Zone C - high priority
+640,Storage-HOM-0640,2197.0,A,C,Slow,16.5,C,110.3,2.9,0.0,Keep - low impact if moved
+641,ActionFigures-TOY-0641,2685.0,A,C,Slow,29.7,C,110.3,9.4,0.0,Keep - low impact if moved
+642,FitnessGear-SPO-0642,2008.0,A,C,Slow,37.8,C,110.3,13.4,0.0,Keep - low impact if moved
+643,Pants-APP-0643,483.0,C,C,Medium,96.5,B,60.3,41.4,72.4,Relocate to Zone B - high priority
+644,SmallAppliances-HOM-0644,3615.0,B,B,Medium,49.0,B,60.3,19.8,0.0,Keep - optimally placed
+645,Pants-APP-0645,2702.0,D,B,Slow,217.8,C,110.3,99.4,215.0,Relocate to Zone C - high priority
+646,Chargers-ELE-0646,3657.0,C,A,Fast,123.7,A,24.9,63.6,197.6,Relocate to Zone A - high priority
+647,Pants-APP-0647,4749.0,A,C,Slow,25.0,C,110.3,7.4,0.0,Keep - low impact if moved
+648,TeamSports-SPO-0648,3473.0,C,A,Fast,122.7,A,24.9,58.5,195.6,Relocate to Zone A - high priority
+649,Jackets-APP-0649,4188.0,A,B,Fast,30.3,A,24.9,10.6,10.8,Keep - optimally placed
+650,Accessories-ELE-0650,2659.0,C,C,Medium,128.2,B,60.3,56.8,135.8,Relocate to Zone B - high priority
+651,Printers-OFF-0651,502.0,A,B,Medium,18.2,B,60.3,4.4,0.0,Keep - low impact if moved
+652,Camping-SPO-0652,4687.0,B,B,Fast,53.0,A,24.9,21.6,56.2,Relocate to Zone A - high priority
+653,PersonalCare-HEA-0653,4437.0,D,C,Slow,153.8,C,110.3,68.7,87.0,Relocate to Zone C - high priority
+654,Storage-HOM-0654,4837.0,D,B,Medium,203.8,B,60.3,93.7,287.0,Relocate to Zone B - high priority
+655,CarCare-AUT-0655,2323.0,C,B,Medium,132.0,B,60.3,59.1,143.4,Relocate to Zone B - high priority
+656,SmallAppliances-HOM-0656,3272.0,A,A,Fast,29.3,A,24.9,64.0,8.8,Keep - optimally placed
+657,Shirts-APP-0657,4657.0,D,A,Fast,149.3,A,24.9,70.3,248.8,Relocate to Zone A - high priority
+658,SmallAppliances-HOM-0658,4898.0,C,B,Medium,135.2,B,60.3,60.8,149.8,Relocate to Zone B - high priority
+659,ActionFigures-TOY-0659,4836.0,A,B,Fast,10.4,A,24.9,1.1,0.0,Keep - optimally placed
+660,Headphones-ELE-0660,2274.0,A,A,Fast,37.4,A,24.9,18.0,25.0,Keep - optimally placed
+661,Supplements-HEA-0661,1361.0,A,A,Fast,39.4,A,24.9,22.4,29.0,Keep - optimally placed
+662,OutdoorToys-TOY-0662,536.0,A,B,Fast,21.5,A,24.9,7.6,0.0,Keep - optimally placed
+663,SmallAppliances-HOM-0663,3695.0,C,B,Medium,90.1,B,60.3,39.9,59.6,Relocate to Zone B - high priority
+664,BoardGames-TOY-0664,,,C,Medium,,B,60.3,,,Keep - low impact if moved
+665,Footwear-APP-0665,978.0,A,B,Fast,16.2,A,24.9,4.9,0.0,Keep - optimally placed
+666,CarCare-AUT-0666,488.0,C,C,Slow,85.1,C,110.3,35.9,0.0,Keep - optimally placed
+667,SmallAppliances-HOM-0667,1772.0,D,C,Medium,173.3,B,60.3,78.5,226.0,Relocate to Zone B - high priority
+668,Puzzles-TOY-0668,3418.0,C,C,Slow,113.7,C,110.3,49.8,6.8,Keep - optimally placed
+669,CarCare-AUT-0669,1961.0,C,C,Slow,100.7,C,110.3,43.6,0.0,Keep - optimally placed
+670,PaperProducts-OFF-0670,1041.0,C,C,Slow,89.4,C,110.3,38.2,0.0,Keep - optimally placed
+671,Organizers-OFF-0671,2373.0,A,B,Fast,20.3,A,24.9,7.4,0.0,Keep - optimally placed
+672,Decor-HOM-0672,2888.0,B,B,Medium,77.6,B,60.3,33.8,34.6,Keep - optimally placed
+673,TeamSports-SPO-0673,2152.0,A,C,Fast,19.7,A,24.9,5.2,0.0,Keep - optimally placed
+674,PersonalCare-HEA-0674,2735.0,A,B,Medium,13.7,B,60.3,2.7,0.0,Keep - low impact if moved
+675,Decor-HOM-0675,2978.0,D,A,Medium,161.7,B,60.3,86.5,202.8,Relocate to Zone B - high priority
+676,Accessories-AUT-0676,1930.0,C,C,Medium,104.0,B,60.3,45.1,87.4,Relocate to Zone B - high priority
+677,Stationery-OFF-0677,2688.0,B,C,Fast,79.7,A,24.9,33.8,109.6,Relocate to Zone A - high priority
+678,CarCare-AUT-0678,2995.0,A,C,Fast,17.1,A,24.9,3.9,0.0,Keep - optimally placed
+679,Printers-OFF-0679,2830.0,A,A,Fast,13.2,A,24.9,6.8,0.0,Keep - optimally placed
+680,Accessories-ELE-0680,4136.0,C,C,Slow,96.5,C,110.3,41.6,0.0,Keep - optimally placed
+681,Footwear-APP-0681,620.0,B,A,Fast,79.7,A,24.9,51.0,109.6,Relocate to Zone A - high priority
+682,Cables-ELE-0682,878.0,C,C,Medium,129.1,B,60.3,57.1,137.6,Relocate to Zone B - high priority
+683,Cycling-SPO-0683,1100.0,D,C,Slow,167.5,C,110.3,75.2,114.4,Relocate to Zone C - high priority
+684,Jackets-APP-0684,375.0,C,C,Slow,83.6,C,110.3,35.2,0.0,Keep - optimally placed
+685,SmallAppliances-HOM-0685,177.0,D,C,Medium,193.7,B,60.3,88.2,266.8,Relocate to Zone B - high priority
+686,SmallAppliances-HOM-0686,2513.0,A,B,Fast,16.5,A,24.9,3.8,0.0,Keep - optimally placed
+687,Cycling-SPO-0687,2960.0,A,C,Fast,21.8,A,24.9,6.1,0.0,Keep - optimally placed
+688,PersonalCare-HEA-0688,4079.0,D,C,Slow,206.5,C,110.3,94.0,192.4,Relocate to Zone C - high priority
+689,Printers-OFF-0689,3299.0,A,C,Fast,38.1,A,24.9,14.1,26.4,Keep - optimally placed
+690,Supplements-HEA-0690,1562.0,B,B,Fast,44.9,A,24.9,19.2,40.0,Relocate to Zone A - high priority
+691,Storage-HOM-0691,2270.0,B,B,Medium,56.3,B,60.3,23.9,0.0,Keep - optimally placed
+692,Headphones-ELE-0692,2613.0,D,B,Medium,199.9,B,60.3,91.9,279.2,Relocate to Zone B - high priority
+693,Printers-OFF-0693,1291.0,A,A,Medium,11.9,B,60.3,7.3,0.0,Keep - low impact if moved
+694,SmallAppliances-HOM-0694,234.0,C,B,Slow,93.8,C,110.3,40.9,0.0,Keep - optimally placed
+695,Organizers-OFF-0695,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+696,Supplements-HEA-0696,1393.0,D,C,Slow,164.0,C,110.3,73.8,107.4,Relocate to Zone C - high priority
+697,Footwear-APP-0697,611.0,A,C,Slow,20.7,C,110.3,5.2,0.0,Keep - low impact if moved
+698,Cookware-HOM-0698,3924.0,D,C,Fast,215.6,A,24.9,98.9,381.4,Relocate to Zone A - high priority
+699,Decor-HOM-0699,313.0,D,A,Fast,187.0,A,24.9,88.4,324.2,Relocate to Zone A - high priority
+700,CarCare-AUT-0700,337.0,B,B,Fast,55.4,A,24.9,24.0,61.0,Relocate to Zone A - high priority
+701,PaperProducts-OFF-0701,1445.0,C,C,Slow,92.9,C,110.3,39.6,0.0,Keep - optimally placed
+702,Pants-APP-0702,648.0,D,C,Medium,219.3,B,60.3,99.3,318.0,Relocate to Zone B - high priority
+703,Headphones-ELE-0703,1494.0,B,B,Fast,57.7,A,24.9,23.6,65.6,Relocate to Zone A - high priority
+704,Accessories-AUT-0704,3660.0,D,A,Medium,207.7,B,60.3,88.4,294.8,Relocate to Zone B - high priority
+705,Jackets-APP-0705,4973.0,D,C,Medium,179.6,B,60.3,81.0,238.6,Relocate to Zone B - high priority
+706,Accessories-ELE-0706,1640.0,C,C,Medium,110.9,B,60.3,48.6,101.2,Relocate to Zone B - high priority
+707,BoardGames-TOY-0707,1792.0,B,A,Fast,63.6,A,24.9,43.0,77.4,Relocate to Zone A - high priority
+708,Puzzles-TOY-0708,430.0,D,A,Fast,217.0,A,24.9,89.5,384.2,Relocate to Zone A - high priority
+709,Tools-AUT-0709,4350.0,D,C,Slow,194.3,C,110.3,88.2,168.0,Relocate to Zone C - high priority
+710,Camping-SPO-0710,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+711,PersonalCare-HEA-0711,2568.0,A,B,Fast,30.6,A,24.9,10.8,11.4,Keep - optimally placed
+712,CarCare-AUT-0712,2058.0,B,A,Fast,47.9,A,24.9,21.1,46.0,Relocate to Zone A - high priority
+713,Jackets-APP-0713,3981.0,D,C,Slow,202.8,C,110.3,92.4,185.0,Relocate to Zone C - high priority
+714,Cables-ELE-0714,4667.0,A,A,Fast,12.4,A,24.9,5.8,0.0,Keep - optimally placed
+715,Stationery-OFF-0715,3282.0,D,C,Slow,161.5,C,110.3,72.4,102.4,Relocate to Zone C - high priority
+716,Accessories-ELE-0716,4262.0,C,B,Medium,99.9,B,60.3,43.6,79.2,Relocate to Zone B - high priority
+717,TeamSports-SPO-0717,1250.0,A,B,Fast,13.7,A,24.9,3.4,0.0,Keep - optimally placed
+718,Chargers-ELE-0718,4049.0,D,C,Slow,144.6,C,110.3,64.6,68.6,Relocate to Zone C - high priority
+719,Skincare-HEA-0719,400.0,D,C,Slow,162.5,C,110.3,73.0,104.4,Relocate to Zone C - high priority
+720,ActionFigures-TOY-0720,3129.0,D,C,Medium,174.2,B,60.3,79.1,227.8,Relocate to Zone B - high priority
+721,CarCare-AUT-0721,2197.0,A,B,Fast,16.5,A,24.9,5.1,0.0,Keep - optimally placed
+722,Pants-APP-0722,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+723,Chargers-ELE-0723,2190.0,C,B,Medium,113.3,B,60.3,50.2,106.0,Relocate to Zone B - high priority
+724,Jackets-APP-0724,866.0,C,B,Fast,134.9,A,24.9,60.6,220.0,Relocate to Zone A - high priority
+725,Camping-SPO-0725,1936.0,C,C,Fast,131.9,A,24.9,58.6,214.0,Relocate to Zone A - high priority
+726,Accessories-ELE-0726,4489.0,A,A,Fast,33.9,A,24.9,16.6,18.0,Keep - optimally placed
+727,Cables-ELE-0727,3076.0,B,B,Fast,62.7,A,24.9,25.7,75.6,Relocate to Zone A - high priority
+728,Camping-SPO-0728,924.0,C,B,Medium,88.3,B,60.3,37.9,56.0,Relocate to Zone B - high priority
+729,Skincare-HEA-0729,2912.0,C,B,Fast,89.8,A,24.9,39.1,129.8,Relocate to Zone A - high priority
+730,Chargers-ELE-0730,1378.0,D,B,Fast,198.3,A,24.9,91.2,346.8,Relocate to Zone A - high priority
+731,Footwear-APP-0731,86.0,C,C,Slow,121.1,C,110.3,53.0,21.6,Keep - optimally placed
+732,Supplements-HEA-0732,1663.0,B,A,Fast,47.6,A,24.9,21.4,45.4,Relocate to Zone A - high priority
+733,SmallAppliances-HOM-0733,4694.0,D,C,Medium,142.8,B,60.3,63.3,165.0,Relocate to Zone B - high priority
+734,Skincare-HEA-0734,4909.0,B,B,Fast,77.8,A,24.9,33.3,105.8,Relocate to Zone A - high priority
+735,ActionFigures-TOY-0735,1125.0,D,B,Medium,154.0,B,60.3,70.0,187.4,Relocate to Zone B - high priority
+736,Decor-HOM-0736,47.0,C,C,Medium,88.3,B,60.3,37.4,56.0,Relocate to Zone B - high priority
+737,Puzzles-TOY-0737,577.0,C,C,Medium,85.1,B,60.3,35.8,49.6,Relocate to Zone B - high priority
+738,Jackets-APP-0738,2358.0,D,C,Slow,196.6,C,110.3,89.2,172.6,Relocate to Zone C - high priority
+739,Puzzles-TOY-0739,4065.0,C,C,Medium,91.7,B,60.3,39.1,62.8,Relocate to Zone B - high priority
+740,CarCare-AUT-0740,115.0,B,A,Fast,55.3,A,24.9,25.0,60.8,Relocate to Zone A - high priority
+741,Chargers-ELE-0741,2305.0,A,B,Fast,12.0,A,24.9,3.5,0.0,Keep - optimally placed
+742,Footwear-APP-0742,4586.0,D,C,Slow,141.1,C,110.3,62.6,61.6,Relocate to Zone C - high priority
+743,Cycling-SPO-0743,2451.0,C,C,Slow,108.3,C,110.3,47.2,0.0,Keep - optimally placed
+744,Jackets-APP-0744,4276.0,B,A,Fast,63.4,A,24.9,28.7,77.0,Relocate to Zone A - high priority
+745,Decor-HOM-0745,95.0,A,C,Slow,19.5,C,110.3,4.6,0.0,Keep - low impact if moved
+746,Tools-AUT-0746,4618.0,D,A,Fast,141.2,A,24.9,100.0,232.6,Relocate to Zone A - high priority
+747,OutdoorToys-TOY-0747,1248.0,D,C,Slow,148.4,C,110.3,66.1,76.2,Relocate to Zone C - high priority
+748,Grooming-HEA-0748,2450.0,A,B,Fast,21.7,A,24.9,7.0,0.0,Keep - optimally placed
+749,ActionFigures-TOY-0749,2561.0,D,C,Medium,184.9,B,60.3,84.2,249.2,Relocate to Zone B - high priority
+750,PaperProducts-OFF-0750,3487.0,A,C,Slow,16.6,C,110.3,3.2,0.0,Keep - low impact if moved
+751,Cycling-SPO-0751,3481.0,A,C,Slow,20.8,C,110.3,5.2,0.0,Keep - low impact if moved
+752,Headphones-ELE-0752,4549.0,C,B,Fast,130.7,A,24.9,58.6,211.6,Relocate to Zone A - high priority
+753,ActionFigures-TOY-0753,3846.0,D,C,Slow,185.3,C,110.3,84.1,150.0,Relocate to Zone C - high priority
+754,Skincare-HEA-0754,2168.0,C,B,Fast,136.2,A,24.9,61.2,222.6,Relocate to Zone A - high priority
+755,Jackets-APP-0755,2221.0,D,C,Medium,180.0,B,60.3,81.3,239.4,Relocate to Zone B - high priority
+756,Camping-SPO-0756,1018.0,C,C,Medium,114.6,B,60.3,50.3,108.6,Relocate to Zone B - high priority
+757,Tools-AUT-0757,2043.0,C,C,Fast,120.1,A,24.9,52.9,190.4,Relocate to Zone A - high priority
+758,Cookware-HOM-0758,4105.0,A,C,Fast,17.8,A,24.9,3.9,0.0,Keep - optimally placed
+759,OutdoorToys-TOY-0759,2240.0,C,C,Slow,90.0,C,110.3,38.2,0.0,Keep - optimally placed
+760,Chargers-ELE-0760,806.0,A,C,Medium,29.3,B,60.3,9.6,0.0,Keep - low impact if moved
+761,Shirts-APP-0761,4633.0,A,B,Fast,35.5,A,24.9,13.2,21.2,Keep - optimally placed
+762,Puzzles-TOY-0762,1483.0,C,A,Medium,96.2,B,60.3,50.0,71.8,Relocate to Zone B - high priority
+763,Supplements-HEA-0763,4669.0,D,B,Medium,165.0,B,60.3,75.6,209.4,Relocate to Zone B - high priority
+764,Pants-APP-0764,948.0,A,C,Slow,22.5,C,110.3,6.0,0.0,Keep - low impact if moved
+765,Headphones-ELE-0765,4503.0,C,C,Medium,103.9,B,60.3,44.9,87.2,Relocate to Zone B - high priority
+766,Grooming-HEA-0766,3946.0,D,C,Slow,150.8,C,110.3,67.3,81.0,Relocate to Zone C - high priority
+767,Printers-OFF-0767,4809.0,D,C,Slow,186.6,C,110.3,84.4,152.6,Relocate to Zone C - high priority
+768,Organizers-OFF-0768,1811.0,D,C,Slow,166.9,C,110.3,75.2,113.2,Relocate to Zone C - high priority
+769,Cycling-SPO-0769,4387.0,D,C,Slow,164.7,C,110.3,74.0,108.8,Relocate to Zone C - high priority
+770,ActionFigures-TOY-0770,1056.0,C,C,Slow,129.3,C,110.3,57.1,38.0,Keep - optimally placed
+771,Pants-APP-0771,4569.0,C,C,Slow,129.7,C,110.3,57.2,38.8,Keep - optimally placed
+772,Tools-AUT-0772,4259.0,D,C,Slow,197.6,C,110.3,89.7,174.6,Relocate to Zone C - high priority
+773,TeamSports-SPO-0773,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+774,Headphones-ELE-0774,4377.0,C,C,Slow,129.1,C,110.3,57.0,37.6,Keep - optimally placed
+775,Skincare-HEA-0775,550.0,A,B,Fast,17.4,A,24.9,4.5,0.0,Keep - optimally placed
+776,Cycling-SPO-0776,4010.0,C,C,Slow,102.4,C,110.3,44.1,0.0,Keep - optimally placed
+777,Puzzles-TOY-0777,2353.0,C,C,Slow,129.3,C,110.3,57.0,38.0,Keep - optimally placed
+778,Pants-APP-0778,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+779,ActionFigures-TOY-0779,2829.0,C,C,Fast,138.3,A,24.9,61.6,226.8,Relocate to Zone A - high priority
+780,Accessories-AUT-0780,3317.0,D,B,Fast,165.9,A,24.9,76.8,282.0,Relocate to Zone A - high priority
+781,Stationery-OFF-0781,2848.0,C,C,Slow,128.2,C,110.3,56.5,35.8,Keep - optimally placed
+782,Printers-OFF-0782,2463.0,D,C,Fast,164.4,A,24.9,74.4,279.0,Relocate to Zone A - high priority
+783,Tools-AUT-0783,3632.0,B,B,Medium,69.2,B,60.3,29.5,17.8,Keep - optimally placed
+784,Chargers-ELE-0784,3537.0,A,B,Fast,30.6,A,24.9,10.3,11.4,Keep - optimally placed
+785,SmallAppliances-HOM-0785,3809.0,A,A,Fast,25.7,A,24.9,10.6,1.6,Keep - optimally placed
+786,Cycling-SPO-0786,1570.0,C,A,Fast,105.2,A,24.9,48.4,160.6,Relocate to Zone A - high priority
+787,Accessories-ELE-0787,2784.0,A,C,Slow,22.6,C,110.3,5.9,0.0,Keep - low impact if moved
+788,Organizers-OFF-0788,100.0,A,C,Slow,17.2,C,110.3,3.7,0.0,Keep - low impact if moved
+789,OutdoorToys-TOY-0789,1302.0,C,B,Medium,102.0,B,60.3,44.6,83.4,Relocate to Zone B - high priority
+790,Shirts-APP-0790,3643.0,B,A,Fast,73.1,A,24.9,37.4,96.4,Relocate to Zone A - high priority
+791,Footwear-APP-0791,4397.0,A,B,Medium,12.9,B,60.3,3.2,0.0,Keep - low impact if moved
+792,Skincare-HEA-0792,3361.0,D,C,Medium,165.0,B,60.3,74.0,209.4,Relocate to Zone B - high priority
+793,Storage-HOM-0793,4302.0,C,C,Slow,114.4,C,110.3,50.0,8.2,Keep - optimally placed
+794,Accessories-AUT-0794,4550.0,D,B,Fast,161.5,A,24.9,73.6,273.2,Relocate to Zone A - high priority
+795,Tools-AUT-0795,4390.0,C,C,Medium,105.6,B,60.3,46.1,90.6,Relocate to Zone B - high priority
+796,Decor-HOM-0796,4310.0,B,C,Fast,76.6,A,24.9,32.2,103.4,Relocate to Zone A - high priority
+797,Printers-OFF-0797,4720.0,D,B,Fast,194.7,A,24.9,88.9,339.6,Relocate to Zone A - high priority
+798,Decor-HOM-0798,3451.0,C,C,Slow,115.2,C,110.3,50.3,9.8,Keep - optimally placed
+799,Cookware-HOM-0799,2966.0,A,B,Fast,23.9,A,24.9,9.0,0.0,Keep - optimally placed
+800,Pants-APP-0800,362.0,B,A,Fast,42.9,A,24.9,18.4,36.0,Relocate to Zone A - high priority
+801,PersonalCare-HEA-0801,4770.0,B,C,Fast,71.8,A,24.9,30.1,93.8,Relocate to Zone A - high priority
+802,TeamSports-SPO-0802,4888.0,D,B,Medium,211.7,B,60.3,97.3,302.8,Relocate to Zone B - high priority
+803,BoardGames-TOY-0803,1268.0,A,B,Fast,27.2,A,24.9,9.2,4.6,Keep - optimally placed
+804,Pants-APP-0804,1275.0,C,C,Medium,130.7,B,60.3,57.6,140.8,Relocate to Zone B - high priority
+805,Supplements-HEA-0805,1820.0,D,C,Slow,182.9,C,110.3,82.5,145.2,Relocate to Zone C - high priority
+806,Pants-APP-0806,4619.0,D,C,Slow,187.4,C,110.3,84.6,154.2,Relocate to Zone C - high priority
+807,Printers-OFF-0807,3896.0,A,A,Fast,15.4,A,24.9,6.6,0.0,Keep - optimally placed
+808,Grooming-HEA-0808,2340.0,C,C,Slow,109.8,C,110.3,48.0,0.0,Keep - optimally placed
+809,Tools-AUT-0809,2754.0,C,C,Slow,95.1,C,110.3,40.6,0.0,Keep - optimally placed
+810,Skincare-HEA-0810,1707.0,D,C,Medium,197.1,B,60.3,89.8,273.6,Relocate to Zone B - high priority
+811,Stationery-OFF-0811,4961.0,C,C,Medium,88.3,B,60.3,37.3,56.0,Relocate to Zone B - high priority
+812,Tools-AUT-0812,1468.0,A,C,Slow,38.5,C,110.3,13.5,0.0,Keep - low impact if moved
+813,Grooming-HEA-0813,1708.0,C,C,Medium,120.9,B,60.3,53.3,121.2,Relocate to Zone B - high priority
+814,ActionFigures-TOY-0814,1525.0,A,C,Fast,14.1,A,24.9,2.6,0.0,Keep - optimally placed
+815,Cycling-SPO-0815,2982.0,B,B,Medium,65.5,B,60.3,27.3,10.4,Keep - optimally placed
+816,Accessories-ELE-0816,1295.0,D,B,Slow,165.6,C,110.3,75.5,110.6,Relocate to Zone C - high priority
+817,Cookware-HOM-0817,4429.0,C,B,Medium,87.6,B,60.3,37.8,54.6,Relocate to Zone B - high priority
+818,Skincare-HEA-0818,2255.0,B,C,Fast,67.6,A,24.9,27.8,85.4,Relocate to Zone A - high priority
+819,Storage-HOM-0819,504.0,C,B,Fast,84.9,A,24.9,36.7,120.0,Relocate to Zone A - high priority
+820,Jackets-APP-0820,1750.0,C,C,Medium,89.4,B,60.3,38.0,58.2,Relocate to Zone B - high priority
+821,Footwear-APP-0821,1973.0,A,C,Fast,21.6,A,24.9,6.0,0.0,Keep - optimally placed
+822,Skincare-HEA-0822,3904.0,D,C,Slow,205.2,C,110.3,93.5,189.8,Relocate to Zone C - high priority
+823,PersonalCare-HEA-0823,1432.0,D,C,Slow,170.6,C,110.3,76.8,120.6,Relocate to Zone C - high priority
+824,PersonalCare-HEA-0824,391.0,A,C,Slow,33.0,C,110.3,11.1,0.0,Keep - low impact if moved
+825,OutdoorToys-TOY-0825,3907.0,C,C,Slow,92.3,C,110.3,39.3,0.0,Keep - optimally placed
+826,ActionFigures-TOY-0826,663.0,D,C,Slow,191.0,C,110.3,87.1,161.4,Relocate to Zone C - high priority
+827,Camping-SPO-0827,4355.0,A,C,Medium,20.7,B,60.3,5.5,0.0,Keep - low impact if moved
+828,PersonalCare-HEA-0828,4875.0,C,C,Slow,120.6,C,110.3,53.0,20.6,Keep - optimally placed
+829,Puzzles-TOY-0829,711.0,B,A,Fast,67.2,A,24.9,38.8,84.6,Relocate to Zone A - high priority
+830,Cookware-HOM-0830,26.0,C,C,Medium,107.9,B,60.3,47.3,95.2,Relocate to Zone B - high priority
+831,Jackets-APP-0831,1880.0,B,A,Fast,42.1,A,24.9,18.5,34.4,Relocate to Zone A - high priority
+832,Footwear-APP-0832,2696.0,C,C,Medium,115.8,B,60.3,51.0,111.0,Relocate to Zone B - high priority
+833,OutdoorToys-TOY-0833,3061.0,C,C,Slow,115.4,C,110.3,50.4,10.2,Keep - optimally placed
+834,Grooming-HEA-0834,4835.0,A,A,Fast,37.4,A,24.9,23.8,25.0,Keep - optimally placed
+835,Printers-OFF-0835,4238.0,A,A,Medium,11.4,B,60.3,3.6,0.0,Keep - low impact if moved
+836,ActionFigures-TOY-0836,3081.0,B,C,Fast,46.3,A,24.9,17.6,42.8,Relocate to Zone A - high priority
+837,Accessories-ELE-0837,936.0,D,C,Medium,186.5,B,60.3,84.9,252.4,Relocate to Zone B - high priority
+838,Supplements-HEA-0838,962.0,D,C,Slow,156.4,C,110.3,70.1,92.2,Relocate to Zone C - high priority
+839,Electronics-AUT-0839,3433.0,A,B,Fast,34.0,A,24.9,12.7,18.2,Keep - optimally placed
+840,TeamSports-SPO-0840,2506.0,D,C,Slow,178.5,C,110.3,80.5,136.4,Relocate to Zone C - high priority
+841,Chargers-ELE-0841,385.0,C,B,Fast,101.6,A,24.9,44.8,153.4,Relocate to Zone A - high priority
+842,Chargers-ELE-0842,1313.0,C,B,Medium,112.1,B,60.3,49.7,103.6,Relocate to Zone B - high priority
+843,PersonalCare-HEA-0843,4515.0,C,C,Slow,104.7,C,110.3,45.3,0.0,Keep - optimally placed
+844,Cycling-SPO-0844,871.0,B,B,Medium,73.5,B,60.3,31.4,26.4,Keep - optimally placed
+845,ActionFigures-TOY-0845,3742.0,C,B,Slow,101.8,C,110.3,45.4,0.0,Keep - optimally placed
+846,Decor-HOM-0846,3230.0,C,C,Slow,126.5,C,110.3,55.8,32.4,Keep - optimally placed
+847,Supplements-HEA-0847,4817.0,C,C,Medium,138.8,B,60.3,62.1,157.0,Relocate to Zone B - high priority
+848,Shirts-APP-0848,1095.0,B,B,Fast,78.0,A,24.9,34.6,106.2,Relocate to Zone A - high priority
+849,Camping-SPO-0849,335.0,D,C,Slow,150.3,C,110.3,67.5,80.0,Relocate to Zone C - high priority
+850,Jackets-APP-0850,890.0,C,B,Medium,111.2,B,60.3,49.3,101.8,Relocate to Zone B - high priority
+851,Puzzles-TOY-0851,2589.0,C,C,Fast,102.7,A,24.9,44.8,155.6,Relocate to Zone A - high priority
+852,ActionFigures-TOY-0852,4367.0,C,C,Slow,127.6,C,110.3,56.3,34.6,Keep - optimally placed
+853,Puzzles-TOY-0853,1115.0,B,A,Fast,60.0,A,24.9,85.5,70.2,Relocate to Zone A - high priority
+854,PersonalCare-HEA-0854,1849.0,C,C,Medium,136.9,B,60.3,61.2,153.2,Relocate to Zone B - high priority
+855,BoardGames-TOY-0855,4747.0,D,C,Slow,210.4,C,110.3,95.9,200.2,Relocate to Zone C - high priority
+856,PersonalCare-HEA-0856,1863.0,D,B,Fast,185.0,A,24.9,84.8,320.2,Relocate to Zone A - high priority
+857,PaperProducts-OFF-0857,1070.0,B,B,Fast,54.3,A,24.9,21.9,58.8,Relocate to Zone A - high priority
+858,Headphones-ELE-0858,3670.0,D,C,Slow,185.7,C,110.3,84.0,150.8,Relocate to Zone C - high priority
+859,Organizers-OFF-0859,2245.0,B,A,Fast,69.8,A,24.9,31.2,89.8,Relocate to Zone A - high priority
+860,OutdoorToys-TOY-0860,1288.0,C,C,Medium,134.9,B,60.3,59.6,149.2,Relocate to Zone B - high priority
+861,Accessories-ELE-0861,2895.0,C,B,Slow,115.0,C,110.3,50.9,9.4,Keep - optimally placed
+862,BoardGames-TOY-0862,302.0,A,C,Fast,14.4,A,24.9,2.2,0.0,Keep - optimally placed
+863,ActionFigures-TOY-0863,4538.0,D,C,Slow,191.1,C,110.3,86.8,161.6,Relocate to Zone C - high priority
+864,CarCare-AUT-0864,4614.0,A,B,Fast,17.0,A,24.9,5.8,0.0,Keep - optimally placed
+865,SmallAppliances-HOM-0865,3170.0,B,B,Fast,54.0,A,24.9,21.9,58.2,Relocate to Zone A - high priority
+866,FitnessGear-SPO-0866,499.0,C,B,Medium,112.9,B,60.3,51.3,105.2,Relocate to Zone B - high priority
+867,Decor-HOM-0867,1353.0,A,C,Fast,23.0,A,24.9,6.5,0.0,Keep - optimally placed
+868,Accessories-ELE-0868,3777.0,D,A,Medium,175.2,B,60.3,85.1,229.8,Relocate to Zone B - high priority
+869,Accessories-AUT-0869,3072.0,C,C,Slow,128.0,C,110.3,56.6,35.4,Keep - optimally placed
+870,Supplements-HEA-0870,2339.0,C,C,Medium,98.0,B,60.3,42.5,75.4,Relocate to Zone B - high priority
+871,ActionFigures-TOY-0871,4940.0,D,A,Fast,181.0,A,24.9,87.6,312.2,Relocate to Zone A - high priority
+872,Printers-OFF-0872,4146.0,C,C,Slow,82.2,C,110.3,34.4,0.0,Keep - optimally placed
+873,OutdoorToys-TOY-0873,,,C,Medium,,B,60.3,,,Keep - low impact if moved
+874,Headphones-ELE-0874,395.0,D,A,Fast,150.8,A,24.9,97.0,251.8,Relocate to Zone A - high priority
+875,Puzzles-TOY-0875,3031.0,B,A,Medium,79.2,B,60.3,43.7,37.8,Keep - optimally placed
+876,PersonalCare-HEA-0876,3421.0,C,B,Fast,100.1,A,24.9,44.5,150.4,Relocate to Zone A - high priority
+877,SmallAppliances-HOM-0877,4197.0,D,C,Medium,218.9,B,60.3,99.8,317.2,Relocate to Zone B - high priority
+878,Skincare-HEA-0878,4980.0,C,C,Medium,96.3,B,60.3,41.6,72.0,Relocate to Zone B - high priority
+879,PersonalCare-HEA-0879,256.0,C,C,Slow,126.8,C,110.3,55.9,33.0,Keep - optimally placed
+880,Cookware-HOM-0880,1474.0,D,C,Fast,182.1,A,24.9,82.5,314.4,Relocate to Zone A - high priority
+881,PaperProducts-OFF-0881,4918.0,B,C,Fast,47.2,A,24.9,18.0,44.6,Relocate to Zone A - high priority
+882,ActionFigures-TOY-0882,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+883,PersonalCare-HEA-0883,3176.0,B,C,Fast,68.5,A,24.9,28.1,87.2,Relocate to Zone A - high priority
+884,Printers-OFF-0884,1843.0,A,C,Fast,25.9,A,24.9,7.8,2.0,Keep - optimally placed
+885,Supplements-HEA-0885,4531.0,A,B,Fast,25.3,A,24.9,8.6,0.8,Keep - optimally placed
+886,Grooming-HEA-0886,3819.0,C,C,Medium,110.1,B,60.3,48.1,99.6,Relocate to Zone B - high priority
+887,Decor-HOM-0887,2617.0,B,A,Fast,70.3,A,24.9,31.4,90.8,Relocate to Zone A - high priority
+888,Chargers-ELE-0888,1547.0,C,C,Slow,94.5,C,110.3,40.6,0.0,Keep - optimally placed
+889,BoardGames-TOY-0889,4202.0,C,C,Slow,135.1,C,110.3,60.2,49.6,Keep - optimally placed
+890,Headphones-ELE-0890,526.0,A,C,Medium,23.4,B,60.3,6.9,0.0,Keep - low impact if moved
+891,Cycling-SPO-0891,2960.0,A,C,Medium,21.8,B,60.3,5.6,0.0,Keep - low impact if moved
+892,SmallAppliances-HOM-0892,1840.0,D,C,Slow,175.8,C,110.3,79.4,131.0,Relocate to Zone C - high priority
+893,Camping-SPO-0893,2552.0,C,B,Medium,123.2,B,60.3,55.2,125.8,Relocate to Zone B - high priority
+894,Supplements-HEA-0894,944.0,D,C,Slow,170.1,C,110.3,76.7,119.6,Relocate to Zone C - high priority
+895,CarCare-AUT-0895,1426.0,B,A,Medium,66.2,B,60.3,31.2,11.8,Keep - optimally placed
+896,Cookware-HOM-0896,1773.0,C,B,Slow,131.9,C,110.3,58.7,43.2,Keep - optimally placed
+897,TeamSports-SPO-0897,3988.0,D,C,Slow,199.5,C,110.3,90.6,178.4,Relocate to Zone C - high priority
+898,Pants-APP-0898,1195.0,C,C,Medium,103.2,B,60.3,45.3,85.8,Relocate to Zone B - high priority
+899,Electronics-AUT-0899,4266.0,A,B,Fast,26.1,A,24.9,9.1,2.4,Keep - optimally placed
+900,Accessories-ELE-0900,2747.0,B,B,Medium,43.6,B,60.3,16.7,0.0,Keep - optimally placed
+901,Headphones-ELE-0901,2993.0,B,A,Fast,41.6,A,24.9,18.4,33.4,Relocate to Zone A - high priority
+902,Shirts-APP-0902,533.0,C,B,Fast,132.4,A,24.9,59.6,215.0,Relocate to Zone A - high priority
+903,Stationery-OFF-0903,963.0,C,C,Medium,84.9,B,60.3,35.7,49.2,Relocate to Zone B - high priority
+904,Accessories-AUT-0904,2750.0,C,C,Slow,126.5,C,110.3,55.7,32.4,Keep - optimally placed
+905,Jackets-APP-0905,3964.0,A,B,Fast,12.8,A,24.9,1.9,0.0,Keep - optimally placed
+906,Tools-AUT-0906,3117.0,D,C,Slow,167.5,C,110.3,75.5,114.4,Relocate to Zone C - high priority
+907,Puzzles-TOY-0907,864.0,C,B,Fast,84.0,A,24.9,36.1,118.2,Relocate to Zone A - high priority
+908,Electronics-AUT-0908,3095.0,C,B,Medium,123.3,B,60.3,56.0,126.0,Relocate to Zone B - high priority
+909,Accessories-ELE-0909,1686.0,A,C,Medium,30.6,B,60.3,10.4,0.0,Keep - low impact if moved
+910,Tools-AUT-0910,2603.0,C,C,Slow,108.7,C,110.3,47.4,0.0,Keep - optimally placed
+911,Puzzles-TOY-0911,4515.0,C,B,Medium,104.7,B,60.3,46.0,88.8,Relocate to Zone B - high priority
+912,SmallAppliances-HOM-0912,3244.0,C,C,Slow,112.1,C,110.3,48.8,3.6,Keep - optimally placed
+913,TeamSports-SPO-0913,4260.0,A,B,Fast,33.3,A,24.9,12.2,16.8,Keep - optimally placed
+914,Cables-ELE-0914,906.0,C,B,Slow,82.3,C,110.3,35.7,0.0,Keep - optimally placed
+915,Puzzles-TOY-0915,3433.0,A,C,Slow,34.0,C,110.3,11.7,0.0,Keep - low impact if moved
+916,Shirts-APP-0916,878.0,C,C,Slow,129.1,C,110.3,57.0,37.6,Keep - optimally placed
+917,SmallAppliances-HOM-0917,4539.0,A,B,Medium,20.6,B,60.3,6.9,0.0,Keep - low impact if moved
+918,Electronics-AUT-0918,4913.0,A,C,Fast,36.3,A,24.9,12.7,22.8,Keep - optimally placed
+919,Headphones-ELE-0919,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+920,Shirts-APP-0920,3169.0,C,A,Fast,120.0,A,24.9,57.2,190.2,Relocate to Zone A - high priority
+921,Puzzles-TOY-0921,258.0,C,B,Slow,88.3,C,110.3,38.7,0.0,Keep - optimally placed
+922,Accessories-ELE-0922,2555.0,C,B,Medium,124.3,B,60.3,55.4,128.0,Relocate to Zone B - high priority
+923,Electronics-AUT-0923,2225.0,D,C,Fast,209.3,A,24.9,95.6,368.8,Relocate to Zone A - high priority
+924,Jackets-APP-0924,1000.0,A,A,Fast,29.9,A,24.9,16.8,10.0,Keep - optimally placed
+925,Supplements-HEA-0925,3122.0,C,B,Medium,106.6,B,60.3,47.4,92.6,Relocate to Zone B - high priority
+926,Jackets-APP-0926,3359.0,A,C,Fast,10.6,A,24.9,0.9,0.0,Keep - optimally placed
+927,CarCare-AUT-0927,3370.0,A,B,Fast,26.0,A,24.9,8.3,2.2,Keep - optimally placed
+928,Accessories-ELE-0928,879.0,C,C,Medium,138.9,B,60.3,61.8,157.2,Relocate to Zone B - high priority
+929,Storage-HOM-0929,1749.0,D,C,Slow,187.8,C,110.3,85.0,155.0,Relocate to Zone C - high priority
+930,Accessories-ELE-0930,4832.0,D,C,Slow,194.7,C,110.3,88.5,168.8,Relocate to Zone C - high priority
+931,Electronics-AUT-0931,912.0,D,C,Slow,175.0,C,110.3,79.1,129.4,Relocate to Zone C - high priority
+932,Accessories-ELE-0932,4946.0,B,B,Medium,44.3,B,60.3,17.7,0.0,Keep - optimally placed
+933,PersonalCare-HEA-0933,3493.0,C,C,Slow,106.9,C,110.3,46.2,0.0,Keep - optimally placed
+934,SmallAppliances-HOM-0934,2053.0,D,B,Fast,219.1,A,24.9,98.4,388.4,Relocate to Zone A - high priority
+935,Tools-AUT-0935,1767.0,D,C,Medium,169.6,B,60.3,76.5,218.6,Relocate to Zone B - high priority
+936,Grooming-HEA-0936,3412.0,D,C,Slow,214.5,C,110.3,97.9,208.4,Relocate to Zone C - high priority
+937,Accessories-ELE-0937,1797.0,D,C,Medium,156.5,B,60.3,70.3,192.4,Relocate to Zone B - high priority
+938,Skincare-HEA-0938,655.0,A,C,Fast,30.0,A,24.9,9.8,10.2,Keep - optimally placed
+939,TeamSports-SPO-0939,772.0,D,C,Slow,165.3,C,110.3,74.3,110.0,Relocate to Zone C - high priority
+940,Camping-SPO-0940,4837.0,D,C,Fast,203.8,A,24.9,92.8,357.8,Relocate to Zone A - high priority
+941,Tools-AUT-0941,2994.0,B,B,Medium,45.9,B,60.3,18.3,0.0,Keep - optimally placed
+942,Camping-SPO-0942,4504.0,D,B,Medium,180.5,B,60.3,82.1,240.4,Relocate to Zone B - high priority
+943,Jackets-APP-0943,1926.0,A,B,Fast,22.8,A,24.9,7.3,0.0,Keep - optimally placed
+944,Stationery-OFF-0944,1387.0,C,B,Fast,139.2,A,24.9,63.0,228.6,Relocate to Zone A - high priority
+945,BoardGames-TOY-0945,3000.0,A,B,Fast,35.6,A,24.9,14.6,21.4,Keep - optimally placed
+946,Tools-AUT-0946,832.0,C,C,Slow,82.9,C,110.3,34.8,0.0,Keep - optimally placed
+947,Supplements-HEA-0947,3647.0,C,A,Fast,86.2,A,24.9,70.9,122.6,Relocate to Zone A - high priority
+948,Cables-ELE-0948,964.0,D,C,Medium,191.9,B,60.3,87.3,263.2,Relocate to Zone B - high priority
+949,CarCare-AUT-0949,1154.0,A,B,Fast,21.8,A,24.9,6.5,0.0,Keep - optimally placed
+950,Stationery-OFF-0950,149.0,C,B,Slow,89.4,C,110.3,39.3,0.0,Keep - optimally placed
+951,CarCare-AUT-0951,2090.0,A,C,Fast,25.0,A,24.9,7.9,0.2,Keep - optimally placed
+952,PersonalCare-HEA-0952,718.0,B,A,Fast,79.3,A,24.9,68.8,108.8,Relocate to Zone A - high priority
+953,TeamSports-SPO-0953,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+954,ActionFigures-TOY-0954,3954.0,C,C,Medium,123.5,B,60.3,54.5,126.4,Relocate to Zone B - high priority
+955,Storage-HOM-0955,3440.0,C,C,Slow,92.7,C,110.3,39.4,0.0,Keep - optimally placed
+956,Camping-SPO-0956,1420.0,C,C,Slow,82.1,C,110.3,34.5,0.0,Keep - optimally placed
+957,ActionFigures-TOY-0957,3557.0,A,B,Slow,37.6,C,110.3,14.2,0.0,Keep - low impact if moved
+958,Headphones-ELE-0958,,,C,Medium,,B,60.3,,,Keep - low impact if moved
+959,Stationery-OFF-0959,802.0,A,A,Fast,23.5,A,24.9,9.1,0.0,Keep - optimally placed
+960,Printers-OFF-0960,914.0,C,B,Medium,85.4,B,60.3,37.0,50.2,Relocate to Zone B - high priority
+961,Grooming-HEA-0961,951.0,A,C,Fast,38.1,A,24.9,13.7,26.4,Keep - optimally placed
+962,Electronics-AUT-0962,4461.0,C,C,Slow,106.2,C,110.3,46.4,0.0,Keep - optimally placed
+963,Pants-APP-0963,427.0,D,C,Slow,216.3,C,110.3,98.6,212.0,Relocate to Zone C - high priority
+964,Cookware-HOM-0964,2801.0,A,A,Fast,26.0,A,24.9,12.6,2.2,Keep - optimally placed
+965,Puzzles-TOY-0965,2692.0,D,B,Medium,192.5,B,60.3,88.4,264.4,Relocate to Zone B - high priority
+966,Electronics-AUT-0966,4934.0,A,C,Slow,37.4,C,110.3,13.4,0.0,Keep - low impact if moved
+967,TeamSports-SPO-0967,4586.0,D,C,Slow,141.1,C,110.3,62.6,61.6,Relocate to Zone C - high priority
+968,ActionFigures-TOY-0968,819.0,D,C,Medium,141.6,B,60.3,63.1,162.6,Relocate to Zone B - high priority
+969,OutdoorToys-TOY-0969,2968.0,A,C,Slow,21.9,C,110.3,5.8,0.0,Keep - low impact if moved
+970,Storage-HOM-0970,283.0,B,B,Fast,66.8,A,24.9,28.6,83.8,Relocate to Zone A - high priority
+971,Accessories-ELE-0971,1719.0,B,B,Fast,52.5,A,24.9,21.6,55.2,Relocate to Zone A - high priority
+972,CarCare-AUT-0972,2193.0,C,C,Fast,122.2,A,24.9,54.2,194.6,Relocate to Zone A - high priority
+973,Shirts-APP-0973,2738.0,B,A,Fast,50.4,A,24.9,22.0,51.0,Relocate to Zone A - high priority
+974,FitnessGear-SPO-0974,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+975,Headphones-ELE-0975,1623.0,C,C,Medium,124.7,B,60.3,55.3,128.8,Relocate to Zone B - high priority
+976,Decor-HOM-0976,2134.0,B,B,Fast,72.3,A,24.9,30.8,94.8,Relocate to Zone A - high priority
+977,Jackets-APP-0977,4088.0,D,C,Slow,194.7,C,110.3,88.2,168.8,Relocate to Zone C - high priority
+978,FitnessGear-SPO-0978,1864.0,A,C,Slow,31.3,C,110.3,10.2,0.0,Keep - low impact if moved
+979,Decor-HOM-0979,4079.0,D,C,Medium,206.5,B,60.3,94.3,292.4,Relocate to Zone B - high priority
+980,Cycling-SPO-0980,3911.0,D,C,Slow,196.2,C,110.3,89.2,171.8,Relocate to Zone C - high priority
+981,Puzzles-TOY-0981,3212.0,D,C,Medium,196.3,B,60.3,89.4,272.0,Relocate to Zone B - high priority
+982,Shirts-APP-0982,2589.0,C,B,Medium,102.7,B,60.3,45.0,84.8,Relocate to Zone B - high priority
+983,Footwear-APP-0983,1144.0,D,C,Medium,201.5,B,60.3,91.7,282.4,Relocate to Zone B - high priority
+984,Decor-HOM-0984,1749.0,D,C,Medium,187.8,B,60.3,84.9,255.0,Relocate to Zone B - high priority
+985,Tools-AUT-0985,316.0,C,C,Slow,139.0,C,110.3,61.6,57.4,Keep - optimally placed
+986,TeamSports-SPO-0986,3640.0,C,C,Medium,138.1,B,60.3,61.7,155.6,Relocate to Zone B - high priority
+987,Stationery-OFF-0987,111.0,D,C,Slow,180.2,C,110.3,81.4,139.8,Relocate to Zone C - high priority
+988,Chargers-ELE-0988,4116.0,C,A,Fast,139.1,A,24.9,65.1,228.4,Relocate to Zone A - high priority
+989,Pants-APP-0989,3899.0,A,B,Fast,20.2,A,24.9,7.3,0.0,Keep - optimally placed
+990,TeamSports-SPO-0990,137.0,C,C,Slow,107.2,C,110.3,46.6,0.0,Keep - optimally placed
+991,Cookware-HOM-0991,66.0,A,B,Fast,25.1,A,24.9,9.3,0.4,Keep - optimally placed
+992,BoardGames-TOY-0992,2486.0,C,C,Medium,122.2,B,60.3,54.0,123.8,Relocate to Zone B - high priority
+993,Cookware-HOM-0993,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+994,CarCare-AUT-0994,24.0,D,B,Medium,145.1,B,60.3,65.6,169.6,Relocate to Zone B - high priority
+995,Footwear-APP-0995,1917.0,B,B,Medium,61.4,B,60.3,26.1,2.2,Keep - optimally placed
+996,Supplements-HEA-0996,4535.0,C,C,Slow,82.2,C,110.3,34.4,0.0,Keep - optimally placed
+997,Pants-APP-0997,4517.0,C,C,Slow,95.7,C,110.3,41.0,0.0,Keep - optimally placed
+998,BoardGames-TOY-0998,1365.0,C,C,Medium,101.3,B,60.3,43.5,82.0,Relocate to Zone B - high priority
+999,Grooming-HEA-0999,3485.0,D,C,Medium,157.9,B,60.3,70.9,195.2,Relocate to Zone B - high priority
+1000,CarCare-AUT-1000,1357.0,C,C,Slow,117.4,C,110.3,51.4,14.2,Keep - optimally placed
+1001,CarCare-AUT-1001,77.0,C,B,Slow,131.8,C,110.3,58.9,43.0,Keep - optimally placed
+1002,Organizers-OFF-1002,2604.0,D,C,Slow,157.8,C,110.3,70.6,95.0,Relocate to Zone C - high priority
+1003,SmallAppliances-HOM-1003,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1004,TeamSports-SPO-1004,823.0,D,C,Slow,153.5,C,110.3,68.8,86.4,Relocate to Zone C - high priority
+1005,Supplements-HEA-1005,2723.0,A,B,Fast,33.0,A,24.9,12.8,16.2,Keep - optimally placed
+1006,Electronics-AUT-1006,4577.0,D,C,Slow,143.1,C,110.3,63.9,65.6,Relocate to Zone C - high priority
+1007,Chargers-ELE-1007,4735.0,D,C,Fast,209.3,A,24.9,96.0,368.8,Relocate to Zone A - high priority
+1008,Headphones-ELE-1008,3391.0,C,C,Slow,129.1,C,110.3,57.3,37.6,Keep - optimally placed
+1009,Stationery-OFF-1009,716.0,B,B,Fast,72.8,A,24.9,31.7,95.8,Relocate to Zone A - high priority
+1010,Accessories-AUT-1010,2657.0,D,C,Medium,205.9,B,60.3,94.0,291.2,Relocate to Zone B - high priority
+1011,Skincare-HEA-1011,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1012,PersonalCare-HEA-1012,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1013,Camping-SPO-1013,2480.0,C,C,Medium,133.5,B,60.3,59.0,146.4,Relocate to Zone B - high priority
+1014,Headphones-ELE-1014,2032.0,B,C,Fast,42.0,A,24.9,15.7,34.2,Relocate to Zone A - high priority
+1015,Accessories-ELE-1015,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1016,Puzzles-TOY-1016,4895.0,D,C,Slow,143.9,C,110.3,64.0,67.2,Relocate to Zone C - high priority
+1017,Camping-SPO-1017,3596.0,C,B,Fast,121.6,A,24.9,54.2,193.4,Relocate to Zone A - high priority
+1018,BoardGames-TOY-1018,855.0,C,C,Slow,90.0,C,110.3,38.4,0.0,Keep - optimally placed
+1019,PersonalCare-HEA-1019,2828.0,B,B,Fast,69.7,A,24.9,30.0,89.6,Relocate to Zone A - high priority
+1020,Cycling-SPO-1020,3041.0,D,C,Slow,214.3,C,110.3,97.9,208.0,Relocate to Zone C - high priority
+1021,Shirts-APP-1021,919.0,B,A,Fast,53.3,A,24.9,33.3,56.8,Relocate to Zone A - high priority
+1022,Headphones-ELE-1022,3550.0,A,A,Fast,36.2,A,24.9,20.6,22.6,Keep - optimally placed
+1023,Skincare-HEA-1023,4009.0,C,B,Medium,137.0,B,60.3,62.9,153.4,Relocate to Zone B - high priority
+1024,Chargers-ELE-1024,4885.0,A,A,Fast,19.8,A,24.9,11.0,0.0,Keep - optimally placed
+1025,Puzzles-TOY-1025,1870.0,D,C,Slow,213.1,C,110.3,97.0,205.6,Relocate to Zone C - high priority
+1026,Stationery-OFF-1026,4811.0,A,B,Fast,30.7,A,24.9,11.5,11.6,Keep - optimally placed
+1027,Footwear-APP-1027,2983.0,C,C,Slow,86.8,C,110.3,36.9,0.0,Keep - optimally placed
+1028,Pants-APP-1028,1248.0,D,B,Fast,148.4,A,24.9,67.0,247.0,Relocate to Zone A - high priority
+1029,CarCare-AUT-1029,4041.0,A,C,Slow,28.6,C,110.3,9.0,0.0,Keep - low impact if moved
+1030,Accessories-ELE-1030,4950.0,C,C,Slow,97.2,C,110.3,41.7,0.0,Keep - optimally placed
+1031,Decor-HOM-1031,1219.0,B,A,Fast,59.9,A,24.9,30.2,70.0,Relocate to Zone A - high priority
+1032,Cookware-HOM-1032,2820.0,C,C,Slow,139.3,C,110.3,61.8,58.0,Keep - optimally placed
+1033,BoardGames-TOY-1033,634.0,B,B,Fast,72.9,A,24.9,31.4,96.0,Relocate to Zone A - high priority
+1034,FitnessGear-SPO-1034,4238.0,A,B,Slow,11.4,C,110.3,1.8,0.0,Keep - low impact if moved
+1035,Jackets-APP-1035,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1036,Cables-ELE-1036,3075.0,D,C,Medium,146.1,B,60.3,65.5,171.6,Relocate to Zone B - high priority
+1037,ActionFigures-TOY-1037,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1038,Electronics-AUT-1038,4873.0,B,A,Fast,77.1,A,24.9,36.8,104.4,Relocate to Zone A - high priority
+1039,Puzzles-TOY-1039,3713.0,C,A,Fast,126.2,A,24.9,64.6,202.6,Relocate to Zone A - high priority
+1040,Skincare-HEA-1040,2146.0,D,B,Slow,182.5,C,110.3,83.9,144.4,Relocate to Zone C - high priority
+1041,Cables-ELE-1041,3422.0,B,B,Fast,63.0,A,24.9,27.6,76.2,Relocate to Zone A - high priority
+1042,Headphones-ELE-1042,3710.0,D,C,Medium,203.9,B,60.3,92.6,287.2,Relocate to Zone B - high priority
+1043,ActionFigures-TOY-1043,1198.0,D,C,Slow,143.6,C,110.3,64.2,66.6,Relocate to Zone C - high priority
+1044,PersonalCare-HEA-1044,4736.0,C,C,Slow,117.3,C,110.3,51.6,14.0,Keep - optimally placed
+1045,Skincare-HEA-1045,4934.0,A,C,Medium,37.4,B,60.3,13.9,0.0,Keep - low impact if moved
+1046,Printers-OFF-1046,4475.0,D,C,Slow,169.9,C,110.3,76.5,119.2,Relocate to Zone C - high priority
+1047,Decor-HOM-1047,1846.0,B,C,Fast,65.2,A,24.9,27.2,80.6,Relocate to Zone A - high priority
+1048,Stationery-OFF-1048,839.0,C,B,Medium,112.5,B,60.3,50.1,104.4,Relocate to Zone B - high priority
+1049,Headphones-ELE-1049,2874.0,D,C,Slow,218.2,C,110.3,99.5,215.8,Relocate to Zone C - high priority
+1050,Accessories-ELE-1050,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1051,Pants-APP-1051,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1052,Electronics-AUT-1052,4797.0,D,B,Slow,154.7,C,110.3,70.7,88.8,Relocate to Zone C - high priority
+1053,Footwear-APP-1053,689.0,A,C,Slow,34.7,C,110.3,11.8,0.0,Keep - low impact if moved
+1054,Cookware-HOM-1054,3365.0,C,C,Medium,90.0,B,60.3,38.3,59.4,Relocate to Zone B - high priority
+1055,Grooming-HEA-1055,4537.0,C,B,Medium,139.2,B,60.3,63.8,157.8,Relocate to Zone B - high priority
+1056,FitnessGear-SPO-1056,3600.0,C,C,Slow,85.1,C,110.3,35.8,0.0,Keep - optimally placed
+1057,Chargers-ELE-1057,822.0,C,C,Medium,127.2,B,60.3,56.7,133.8,Relocate to Zone B - high priority
+1058,Footwear-APP-1058,578.0,D,B,Medium,189.9,B,60.3,87.2,259.2,Relocate to Zone B - high priority
+1059,Cookware-HOM-1059,174.0,A,C,Fast,16.9,A,24.9,3.9,0.0,Keep - optimally placed
+1060,Stationery-OFF-1060,1037.0,D,C,Slow,170.1,C,110.3,77.1,119.6,Relocate to Zone C - high priority
+1061,Chargers-ELE-1061,3191.0,D,C,Slow,210.9,C,110.3,96.1,201.2,Relocate to Zone C - high priority
+1062,TeamSports-SPO-1062,3252.0,D,C,Slow,182.5,C,110.3,82.5,144.4,Relocate to Zone C - high priority
+1063,SmallAppliances-HOM-1063,2423.0,B,B,Medium,61.0,B,60.3,25.5,1.4,Keep - optimally placed
+1064,Grooming-HEA-1064,2960.0,A,C,Slow,21.8,C,110.3,5.5,0.0,Keep - low impact if moved
+1065,FitnessGear-SPO-1065,2680.0,A,A,Fast,13.9,A,24.9,4.7,0.0,Keep - optimally placed
+1066,Cables-ELE-1066,361.0,C,C,Slow,123.5,C,110.3,54.3,26.4,Keep - optimally placed
+1067,Storage-HOM-1067,1724.0,C,C,Medium,104.4,B,60.3,45.6,88.2,Relocate to Zone B - high priority
+1068,PersonalCare-HEA-1068,1137.0,C,C,Slow,120.9,C,110.3,52.9,21.2,Keep - optimally placed
+1069,BoardGames-TOY-1069,1660.0,B,A,Fast,72.3,A,24.9,33.1,94.8,Relocate to Zone A - high priority
+1070,BoardGames-TOY-1070,3425.0,A,B,Fast,21.3,A,24.9,6.2,0.0,Keep - optimally placed
+1071,Shirts-APP-1071,800.0,B,C,Fast,41.8,A,24.9,15.5,33.8,Relocate to Zone A - high priority
+1072,Cycling-SPO-1072,4300.0,A,B,Slow,21.4,C,110.3,6.1,0.0,Keep - low impact if moved
+1073,Organizers-OFF-1073,2722.0,D,C,Slow,207.9,C,110.3,95.2,195.2,Relocate to Zone C - high priority
+1074,Accessories-AUT-1074,2659.0,C,C,Medium,128.2,B,60.3,56.8,135.8,Relocate to Zone B - high priority
+1075,Printers-OFF-1075,3301.0,D,C,Slow,164.8,C,110.3,74.2,109.0,Relocate to Zone C - high priority
+1076,OutdoorToys-TOY-1076,1233.0,C,C,Slow,89.6,C,110.3,38.2,0.0,Keep - optimally placed
+1077,FitnessGear-SPO-1077,2719.0,C,C,Slow,94.5,C,110.3,40.5,0.0,Keep - optimally placed
+1078,Accessories-ELE-1078,3679.0,C,C,Slow,86.9,C,110.3,36.8,0.0,Keep - optimally placed
+1079,Headphones-ELE-1079,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1080,Headphones-ELE-1080,4929.0,D,C,Slow,152.9,C,110.3,68.3,85.2,Relocate to Zone C - high priority
+1081,BoardGames-TOY-1081,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1082,Printers-OFF-1082,2873.0,D,A,Fast,183.1,A,24.9,86.3,316.4,Relocate to Zone A - high priority
+1083,PaperProducts-OFF-1083,1723.0,D,B,Medium,197.4,B,60.3,90.5,274.2,Relocate to Zone B - high priority
+1084,Jackets-APP-1084,1541.0,B,A,Fast,53.6,A,24.9,28.9,57.4,Relocate to Zone A - high priority
+1085,Headphones-ELE-1085,490.0,D,C,Slow,166.6,C,110.3,75.0,112.6,Relocate to Zone C - high priority
+1086,PaperProducts-OFF-1086,1378.0,D,C,Slow,198.3,C,110.3,90.3,176.0,Relocate to Zone C - high priority
+1087,PaperProducts-OFF-1087,2655.0,D,B,Medium,195.0,B,60.3,89.5,269.4,Relocate to Zone B - high priority
+1088,Cables-ELE-1088,2317.0,A,B,Fast,29.4,A,24.9,9.6,9.0,Keep - optimally placed
+1089,Cables-ELE-1089,4948.0,B,C,Fast,46.9,A,24.9,18.2,44.0,Relocate to Zone A - high priority
+1090,Printers-OFF-1090,695.0,D,C,Fast,149.5,A,24.9,67.4,249.2,Relocate to Zone A - high priority
+1091,PersonalCare-HEA-1091,4068.0,C,B,Fast,117.4,A,24.9,52.0,185.0,Relocate to Zone A - high priority
+1092,FitnessGear-SPO-1092,555.0,D,B,Slow,170.6,C,110.3,78.1,120.6,Relocate to Zone C - high priority
+1093,Organizers-OFF-1093,1337.0,B,B,Medium,47.2,B,60.3,18.8,0.0,Keep - optimally placed
+1094,Shirts-APP-1094,2481.0,B,A,Fast,44.5,A,24.9,23.5,39.2,Relocate to Zone A - high priority
+1095,SmallAppliances-HOM-1095,1688.0,B,A,Fast,75.2,A,24.9,37.8,100.6,Relocate to Zone A - high priority
+1096,Supplements-HEA-1096,3374.0,D,C,Medium,212.6,B,60.3,97.0,304.6,Relocate to Zone B - high priority
+1097,Headphones-ELE-1097,,,C,Medium,,B,60.3,,,Keep - low impact if moved
+1098,OutdoorToys-TOY-1098,3160.0,D,C,Slow,178.6,C,110.3,80.5,136.6,Relocate to Zone C - high priority
+1099,Pants-APP-1099,2246.0,A,C,Slow,21.3,C,110.3,5.3,0.0,Keep - low impact if moved
+1100,Electronics-AUT-1100,1439.0,A,C,Medium,12.9,B,60.3,1.3,0.0,Keep - low impact if moved
+1101,FitnessGear-SPO-1101,3789.0,A,C,Medium,27.2,B,60.3,8.3,0.0,Keep - low impact if moved
+1102,Puzzles-TOY-1102,4373.0,A,C,Slow,15.6,C,110.3,2.5,0.0,Keep - low impact if moved
+1103,Tools-AUT-1103,267.0,B,B,Medium,78.6,B,60.3,33.4,36.6,Keep - optimally placed
+1104,Storage-HOM-1104,1737.0,D,C,Slow,180.4,C,110.3,81.6,140.2,Relocate to Zone C - high priority
+1105,Skincare-HEA-1105,389.0,C,C,Slow,131.8,C,110.3,58.6,43.0,Keep - optimally placed
+1106,PaperProducts-OFF-1106,4554.0,C,C,Slow,119.7,C,110.3,52.6,18.8,Keep - optimally placed
+1107,Chargers-ELE-1107,4403.0,C,B,Medium,86.9,B,60.3,39.3,53.2,Relocate to Zone B - high priority
+1108,Organizers-OFF-1108,2435.0,A,B,Fast,11.7,A,24.9,2.9,0.0,Keep - optimally placed
+1109,Footwear-APP-1109,4547.0,A,C,Slow,32.7,C,110.3,11.1,0.0,Keep - low impact if moved
+1110,OutdoorToys-TOY-1110,2174.0,D,A,Fast,162.1,A,24.9,76.6,274.4,Relocate to Zone A - high priority
+1111,Electronics-AUT-1111,2885.0,A,C,Medium,18.7,B,60.3,4.2,0.0,Keep - low impact if moved
+1112,BoardGames-TOY-1112,1771.0,A,B,Fast,17.6,A,24.9,5.3,0.0,Keep - optimally placed
+1113,Headphones-ELE-1113,2161.0,D,C,Medium,191.9,B,60.3,87.5,263.2,Relocate to Zone B - high priority
+1114,PaperProducts-OFF-1114,2785.0,D,C,Slow,171.8,C,110.3,77.4,123.0,Relocate to Zone C - high priority
+1115,ActionFigures-TOY-1115,856.0,D,C,Slow,159.5,C,110.3,71.4,98.4,Relocate to Zone C - high priority
+1116,Headphones-ELE-1116,742.0,C,C,Slow,110.6,C,110.3,48.1,0.6,Keep - optimally placed
+1117,Jackets-APP-1117,3970.0,A,A,Fast,25.5,A,24.9,10.2,1.2,Keep - optimally placed
+1118,CarCare-AUT-1118,3327.0,A,B,Fast,29.9,A,24.9,10.3,10.0,Keep - optimally placed
+1119,Organizers-OFF-1119,3352.0,A,C,Slow,22.1,C,110.3,5.7,0.0,Keep - low impact if moved
+1120,Accessories-AUT-1120,703.0,C,C,Medium,83.8,B,60.3,35.6,47.0,Relocate to Zone B - high priority
+1121,Decor-HOM-1121,617.0,D,C,Slow,202.5,C,110.3,91.9,184.4,Relocate to Zone C - high priority
+1122,Puzzles-TOY-1122,3178.0,D,C,Slow,150.2,C,110.3,66.9,79.8,Relocate to Zone C - high priority
+1123,TeamSports-SPO-1123,4489.0,A,A,Fast,33.9,A,24.9,16.1,18.0,Keep - optimally placed
+1124,Printers-OFF-1124,2445.0,B,C,Fast,65.3,A,24.9,26.8,80.8,Relocate to Zone A - high priority
+1125,Cables-ELE-1125,4293.0,C,C,Slow,122.6,C,110.3,54.0,24.6,Keep - optimally placed
+1126,CarCare-AUT-1126,3070.0,C,A,Fast,92.7,A,24.9,45.1,135.6,Relocate to Zone A - high priority
+1127,Skincare-HEA-1127,3626.0,C,C,Slow,138.2,C,110.3,61.8,55.8,Keep - optimally placed
+1128,PaperProducts-OFF-1128,3670.0,D,C,Slow,185.7,C,110.3,84.1,150.8,Relocate to Zone C - high priority
+1129,Cables-ELE-1129,3697.0,D,C,Medium,216.8,B,60.3,98.9,313.0,Relocate to Zone B - high priority
+1130,OutdoorToys-TOY-1130,2983.0,C,C,Medium,86.8,B,60.3,37.1,53.0,Relocate to Zone B - high priority
+1131,Skincare-HEA-1131,1848.0,C,C,Medium,127.8,B,60.3,56.7,135.0,Relocate to Zone B - high priority
+1132,Pants-APP-1132,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1133,Electronics-AUT-1133,3971.0,A,B,Medium,14.8,B,60.3,3.3,0.0,Keep - low impact if moved
+1134,Skincare-HEA-1134,4339.0,B,B,Medium,76.7,B,60.3,34.1,32.8,Keep - optimally placed
+1135,FitnessGear-SPO-1135,2261.0,B,B,Medium,73.7,B,60.3,31.0,26.8,Keep - optimally placed
+1136,Accessories-ELE-1136,3891.0,B,A,Fast,42.6,A,24.9,18.0,35.4,Relocate to Zone A - high priority
+1137,Printers-OFF-1137,731.0,D,C,Medium,158.8,B,60.3,71.2,197.0,Relocate to Zone B - high priority
+1138,Puzzles-TOY-1138,3726.0,D,C,Slow,186.2,C,110.3,84.2,151.8,Relocate to Zone C - high priority
+1139,PersonalCare-HEA-1139,2461.0,C,B,Medium,129.4,B,60.3,58.4,138.2,Relocate to Zone B - high priority
+1140,Footwear-APP-1140,499.0,C,C,Slow,112.9,C,110.3,49.2,5.2,Keep - optimally placed
+1141,Accessories-AUT-1141,2928.0,D,C,Medium,171.0,B,60.3,76.8,221.4,Relocate to Zone B - high priority
+1142,Skincare-HEA-1142,1206.0,D,C,Medium,163.0,B,60.3,73.0,205.4,Relocate to Zone B - high priority
+1143,Decor-HOM-1143,775.0,A,B,Fast,18.3,A,24.9,5.6,0.0,Keep - optimally placed
+1144,Printers-OFF-1144,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1145,FitnessGear-SPO-1145,170.0,D,C,Slow,174.0,C,110.3,78.5,127.4,Relocate to Zone C - high priority
+1146,Shirts-APP-1146,629.0,C,C,Slow,103.2,C,110.3,44.5,0.0,Keep - optimally placed
+1147,Stationery-OFF-1147,1973.0,A,B,Slow,21.6,C,110.3,6.7,0.0,Keep - low impact if moved
+1148,Chargers-ELE-1148,3265.0,D,C,Slow,181.2,C,110.3,82.2,141.8,Relocate to Zone C - high priority
+1149,Headphones-ELE-1149,640.0,A,C,Slow,31.6,C,110.3,10.4,0.0,Keep - low impact if moved
+1150,Accessories-ELE-1150,4678.0,A,B,Fast,35.6,A,24.9,13.5,21.4,Keep - optimally placed
+1151,CarCare-AUT-1151,1990.0,A,B,Fast,36.5,A,24.9,14.0,23.2,Keep - optimally placed
+1152,Stationery-OFF-1152,978.0,A,C,Medium,16.2,B,60.3,3.6,0.0,Keep - low impact if moved
+1153,Camping-SPO-1153,2794.0,C,C,Slow,103.6,C,110.3,44.9,0.0,Keep - optimally placed
+1154,Headphones-ELE-1154,556.0,D,B,Slow,172.5,C,110.3,78.4,124.4,Relocate to Zone C - high priority
+1155,Printers-OFF-1155,4824.0,B,A,Fast,74.8,A,24.9,36.0,99.8,Relocate to Zone A - high priority
+1156,Organizers-OFF-1156,498.0,D,C,Slow,181.1,C,110.3,81.7,141.6,Relocate to Zone C - high priority
+1157,BoardGames-TOY-1157,4726.0,D,C,Slow,209.3,C,110.3,95.4,198.0,Relocate to Zone C - high priority
+1158,FitnessGear-SPO-1158,1773.0,C,C,Slow,131.9,C,110.3,58.2,43.2,Keep - optimally placed
+1159,Shirts-APP-1159,3705.0,B,B,Fast,67.4,A,24.9,28.4,85.0,Relocate to Zone A - high priority
+1160,Shirts-APP-1160,3114.0,C,B,Slow,83.2,C,110.3,35.8,0.0,Keep - optimally placed
+1161,PaperProducts-OFF-1161,2535.0,D,C,Medium,186.0,B,60.3,84.1,251.4,Relocate to Zone B - high priority
+1162,Pants-APP-1162,2362.0,C,C,Slow,88.3,C,110.3,37.5,0.0,Keep - optimally placed
+1163,Tools-AUT-1163,716.0,B,A,Fast,72.8,A,24.9,34.4,95.8,Relocate to Zone A - high priority
+1164,Cookware-HOM-1164,2174.0,D,B,Fast,162.1,A,24.9,73.9,274.4,Relocate to Zone A - high priority
+1165,CarCare-AUT-1165,3248.0,C,A,Fast,99.7,A,24.9,48.2,149.6,Relocate to Zone A - high priority
+1166,FitnessGear-SPO-1166,2542.0,A,B,Fast,26.5,A,24.9,9.9,3.2,Keep - optimally placed
+1167,Organizers-OFF-1167,1545.0,C,C,Slow,101.2,C,110.3,43.8,0.0,Keep - optimally placed
+1168,Pants-APP-1168,629.0,C,C,Slow,103.2,C,110.3,44.5,0.0,Keep - optimally placed
+1169,PersonalCare-HEA-1169,4941.0,D,B,Medium,179.6,B,60.3,81.7,238.6,Relocate to Zone B - high priority
+1170,Jackets-APP-1170,2047.0,D,C,Slow,193.0,C,110.3,87.6,165.4,Relocate to Zone C - high priority
+1171,TeamSports-SPO-1171,4511.0,C,C,Medium,118.9,B,60.3,52.7,117.2,Relocate to Zone B - high priority
+1172,Accessories-AUT-1172,1895.0,C,C,Fast,81.3,A,24.9,34.4,112.8,Relocate to Zone A - high priority
+1173,Accessories-AUT-1173,2933.0,C,A,Fast,93.9,A,24.9,45.6,138.0,Relocate to Zone A - high priority
+1174,Skincare-HEA-1174,2830.0,A,C,Medium,13.2,B,60.3,1.4,0.0,Keep - low impact if moved
+1175,Accessories-ELE-1175,2415.0,C,C,Medium,92.5,B,60.3,39.3,64.4,Relocate to Zone B - high priority
+1176,Jackets-APP-1176,3676.0,B,B,Fast,66.8,A,24.9,27.7,83.8,Relocate to Zone A - high priority
+1177,Grooming-HEA-1177,4249.0,B,A,Fast,60.6,A,24.9,27.4,71.4,Relocate to Zone A - high priority
+1178,TeamSports-SPO-1178,1159.0,A,A,Fast,30.4,A,24.9,13.4,11.0,Keep - optimally placed
+1179,Skincare-HEA-1179,1980.0,A,C,Fast,21.5,A,24.9,6.1,0.0,Keep - optimally placed
+1180,OutdoorToys-TOY-1180,4667.0,A,C,Slow,12.4,C,110.3,1.0,0.0,Keep - low impact if moved
+1181,Cables-ELE-1181,1584.0,A,C,Medium,12.0,B,60.3,1.2,0.0,Keep - low impact if moved
+1182,PersonalCare-HEA-1182,92.0,A,A,Fast,18.3,A,24.9,8.0,0.0,Keep - optimally placed
+1183,Accessories-AUT-1183,3.0,D,C,Medium,193.7,B,60.3,88.6,266.8,Relocate to Zone B - high priority
+1184,Puzzles-TOY-1184,2900.0,D,B,Medium,186.1,B,60.3,85.5,251.6,Relocate to Zone B - high priority
+1185,CarCare-AUT-1185,4221.0,A,C,Medium,14.9,B,60.3,2.4,0.0,Keep - low impact if moved
+1186,Organizers-OFF-1186,3010.0,A,C,Medium,30.8,B,60.3,9.8,0.0,Keep - low impact if moved
+1187,Puzzles-TOY-1187,3656.0,C,B,Medium,123.2,B,60.3,55.0,125.8,Relocate to Zone B - high priority
+1188,Accessories-ELE-1188,4590.0,D,B,Fast,168.1,A,24.9,77.6,286.4,Relocate to Zone A - high priority
+1189,Shirts-APP-1189,2334.0,C,A,Fast,120.1,A,24.9,72.8,190.4,Relocate to Zone A - high priority
+1190,Stationery-OFF-1190,2000.0,C,B,Medium,130.0,B,60.3,59.4,139.4,Relocate to Zone B - high priority
+1191,Electronics-AUT-1191,1290.0,C,C,Slow,133.8,C,110.3,59.9,47.0,Keep - optimally placed
+1192,Organizers-OFF-1192,92.0,A,B,Fast,18.3,A,24.9,4.8,0.0,Keep - optimally placed
+1193,Cables-ELE-1193,289.0,A,B,Fast,33.0,A,24.9,13.3,16.2,Keep - optimally placed
+1194,Tools-AUT-1194,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1195,Organizers-OFF-1195,2009.0,B,A,Fast,47.7,A,24.9,24.9,45.6,Relocate to Zone A - high priority
+1196,Tools-AUT-1196,331.0,B,C,Fast,46.4,A,24.9,18.1,43.0,Relocate to Zone A - high priority
+1197,ActionFigures-TOY-1197,1968.0,B,A,Fast,45.0,A,24.9,22.6,40.2,Relocate to Zone A - high priority
+1198,ActionFigures-TOY-1198,4530.0,D,B,Fast,151.6,A,24.9,69.3,253.4,Relocate to Zone A - high priority
+1199,CarCare-AUT-1199,2073.0,C,C,Slow,99.7,C,110.3,42.9,0.0,Keep - optimally placed
+1200,Accessories-ELE-1200,1823.0,D,C,Medium,164.1,B,60.3,73.8,207.6,Relocate to Zone B - high priority
+1201,Cables-ELE-1201,3967.0,C,C,Slow,110.4,C,110.3,48.2,0.2,Keep - optimally placed
+1202,PersonalCare-HEA-1202,4252.0,C,C,Slow,137.1,C,110.3,60.8,53.6,Keep - optimally placed
+1203,ActionFigures-TOY-1203,4817.0,C,C,Fast,138.8,A,24.9,61.9,227.8,Relocate to Zone A - high priority
+1204,Accessories-ELE-1204,3323.0,B,B,Medium,52.9,B,60.3,21.0,0.0,Keep - optimally placed
+1205,Accessories-AUT-1205,4572.0,A,C,Slow,30.3,C,110.3,9.9,0.0,Keep - low impact if moved
+1206,ActionFigures-TOY-1206,4385.0,C,C,Slow,89.8,C,110.3,38.0,0.0,Keep - optimally placed
+1207,FitnessGear-SPO-1207,1149.0,C,A,Fast,86.6,A,24.9,47.5,123.4,Relocate to Zone A - high priority
+1208,Pants-APP-1208,4778.0,D,C,Medium,171.5,B,60.3,77.4,222.4,Relocate to Zone B - high priority
+1209,PaperProducts-OFF-1209,340.0,A,B,Fast,19.6,A,24.9,7.1,0.0,Keep - optimally placed
+1210,SmallAppliances-HOM-1210,3988.0,D,C,Slow,199.5,C,110.3,90.5,178.4,Relocate to Zone C - high priority
+1211,Grooming-HEA-1211,4092.0,A,B,Fast,22.2,A,24.9,7.9,0.0,Keep - optimally placed
+1212,Pants-APP-1212,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1213,SmallAppliances-HOM-1213,251.0,B,B,Fast,65.5,A,24.9,27.5,81.2,Relocate to Zone A - high priority
+1214,Headphones-ELE-1214,2461.0,C,B,Slow,129.4,C,110.3,58.2,38.2,Keep - optimally placed
+1215,PaperProducts-OFF-1215,4745.0,B,A,Fast,46.8,A,24.9,21.4,43.8,Relocate to Zone A - high priority
+1216,PersonalCare-HEA-1216,3662.0,C,C,Slow,97.5,C,110.3,41.9,0.0,Keep - optimally placed
+1217,Footwear-APP-1217,611.0,A,C,Slow,20.7,C,110.3,5.1,0.0,Keep - low impact if moved
+1218,Cookware-HOM-1218,1000.0,A,A,Fast,29.9,A,24.9,11.5,10.0,Keep - optimally placed
+1219,Cookware-HOM-1219,3104.0,A,C,Slow,30.1,C,110.3,9.8,0.0,Keep - low impact if moved
+1220,Decor-HOM-1220,893.0,C,C,Slow,132.5,C,110.3,58.6,44.4,Keep - optimally placed
+1221,Jackets-APP-1221,2043.0,C,C,Medium,120.1,B,60.3,53.5,119.6,Relocate to Zone B - high priority
+1222,Cycling-SPO-1222,3001.0,D,C,Slow,170.8,C,110.3,76.8,121.0,Relocate to Zone C - high priority
+1223,Accessories-ELE-1223,2842.0,C,C,Medium,110.1,B,60.3,47.9,99.6,Relocate to Zone B - high priority
+1224,Stationery-OFF-1224,4536.0,C,C,Medium,107.4,B,60.3,46.9,94.2,Relocate to Zone B - high priority
+1225,SmallAppliances-HOM-1225,2012.0,D,C,Slow,151.8,C,110.3,67.7,83.0,Relocate to Zone C - high priority
+1226,CarCare-AUT-1226,2409.0,B,C,Fast,73.5,A,24.9,30.8,97.2,Relocate to Zone A - high priority
+1227,Supplements-HEA-1227,3088.0,D,C,Slow,157.4,C,110.3,70.9,94.2,Relocate to Zone C - high priority
+1228,Shirts-APP-1228,4353.0,D,B,Fast,154.0,A,24.9,70.6,258.2,Relocate to Zone A - high priority
+1229,Grooming-HEA-1229,3648.0,A,A,Fast,35.6,A,24.9,16.3,21.4,Keep - optimally placed
+1230,CarCare-AUT-1230,2722.0,D,C,Slow,207.9,C,110.3,94.5,195.2,Relocate to Zone C - high priority
+1231,SmallAppliances-HOM-1231,3823.0,A,B,Fast,39.8,A,24.9,16.3,29.8,Keep - optimally placed
+1232,Accessories-AUT-1232,2402.0,C,A,Fast,82.6,A,24.9,39.5,115.4,Relocate to Zone A - high priority
+1233,Accessories-AUT-1233,2980.0,D,B,Medium,173.4,B,60.3,79.3,226.2,Relocate to Zone B - high priority
+1234,Pants-APP-1234,2961.0,D,A,Fast,146.3,A,24.9,92.7,242.8,Relocate to Zone A - high priority
+1235,PersonalCare-HEA-1235,4972.0,D,C,Slow,146.9,C,110.3,65.5,73.2,Relocate to Zone C - high priority
+1236,Cycling-SPO-1236,4382.0,B,B,Fast,52.6,A,24.9,22.3,55.4,Relocate to Zone A - high priority
+1237,Decor-HOM-1237,4286.0,D,B,Medium,154.9,B,60.3,70.2,189.2,Relocate to Zone B - high priority
+1238,BoardGames-TOY-1238,1221.0,D,C,Slow,156.4,C,110.3,70.1,92.2,Relocate to Zone C - high priority
+1239,Decor-HOM-1239,4137.0,C,B,Slow,115.0,C,110.3,51.8,9.4,Keep - optimally placed
+1240,Organizers-OFF-1240,254.0,A,C,Fast,17.8,A,24.9,4.1,0.0,Keep - optimally placed
+1241,Jackets-APP-1241,1289.0,D,C,Medium,209.6,B,60.3,95.4,298.6,Relocate to Zone B - high priority
+1242,Footwear-APP-1242,3074.0,C,C,Medium,101.5,B,60.3,43.7,82.4,Relocate to Zone B - high priority
+1243,FitnessGear-SPO-1243,4121.0,D,B,Fast,196.5,A,24.9,90.3,343.2,Relocate to Zone A - high priority
+1244,Tools-AUT-1244,2215.0,A,B,Fast,26.3,A,24.9,9.4,2.8,Keep - optimally placed
+1245,SmallAppliances-HOM-1245,3495.0,B,C,Fast,44.5,A,24.9,17.1,39.2,Relocate to Zone A - high priority
+1246,Printers-OFF-1246,994.0,C,C,Medium,113.4,B,60.3,49.9,106.2,Relocate to Zone B - high priority
+1247,Grooming-HEA-1247,3760.0,C,C,Slow,109.9,C,110.3,47.7,0.0,Keep - optimally placed
+1248,Chargers-ELE-1248,4927.0,C,C,Medium,102.7,B,60.3,44.5,84.8,Relocate to Zone B - high priority
+1249,PaperProducts-OFF-1249,2070.0,B,A,Fast,64.6,A,24.9,29.5,79.4,Relocate to Zone A - high priority
+1250,Skincare-HEA-1250,978.0,A,B,Fast,16.2,A,24.9,5.5,0.0,Keep - optimally placed
+1251,Organizers-OFF-1251,1213.0,C,B,Medium,99.1,B,60.3,43.4,77.6,Relocate to Zone B - high priority
+1252,PersonalCare-HEA-1252,4956.0,B,A,Fast,53.6,A,24.9,73.3,57.4,Relocate to Zone A - high priority
+1253,Stationery-OFF-1253,2706.0,A,A,Fast,11.1,A,24.9,3.4,0.0,Keep - optimally placed
+1254,BoardGames-TOY-1254,4969.0,D,C,Slow,145.9,C,110.3,64.9,71.2,Relocate to Zone C - high priority
+1255,Organizers-OFF-1255,4038.0,D,C,Slow,162.1,C,110.3,72.9,103.6,Relocate to Zone C - high priority
+1256,Electronics-AUT-1256,4710.0,C,C,Slow,132.9,C,110.3,58.7,45.2,Keep - optimally placed
+1257,Storage-HOM-1257,1907.0,B,C,Fast,53.7,A,24.9,21.4,57.6,Relocate to Zone A - high priority
+1258,Stationery-OFF-1258,3043.0,A,B,Fast,23.4,A,24.9,8.2,0.0,Keep - optimally placed
+1259,Skincare-HEA-1259,2515.0,C,C,Slow,82.8,C,110.3,34.7,0.0,Keep - optimally placed
+1260,Grooming-HEA-1260,2243.0,A,A,Fast,28.1,A,24.9,11.6,6.4,Keep - optimally placed
+1261,Shirts-APP-1261,299.0,C,C,Medium,139.2,B,60.3,62.3,157.8,Relocate to Zone B - high priority
+1262,Skincare-HEA-1262,3887.0,D,B,Medium,141.2,B,60.3,64.0,161.8,Relocate to Zone B - high priority
+1263,Jackets-APP-1263,984.0,A,C,Slow,32.8,C,110.3,10.8,0.0,Keep - low impact if moved
+1264,ActionFigures-TOY-1264,2656.0,D,C,Slow,176.9,C,110.3,79.7,133.2,Relocate to Zone C - high priority
+1265,OutdoorToys-TOY-1265,3128.0,D,B,Medium,151.6,B,60.3,68.3,182.6,Relocate to Zone B - high priority
+1266,Tools-AUT-1266,1864.0,A,B,Fast,31.3,A,24.9,12.5,12.8,Keep - optimally placed
+1267,Skincare-HEA-1267,4047.0,B,A,Medium,60.1,B,60.3,26.8,0.0,Keep - optimally placed
+1268,Stationery-OFF-1268,3371.0,B,B,Fast,42.4,A,24.9,16.4,35.0,Relocate to Zone A - high priority
+1269,Skincare-HEA-1269,1138.0,D,C,Slow,199.6,C,110.3,90.6,178.6,Relocate to Zone C - high priority
+1270,Tools-AUT-1270,540.0,C,C,Slow,138.8,C,110.3,61.5,57.0,Keep - optimally placed
+1271,OutdoorToys-TOY-1271,3985.0,A,A,Fast,14.7,A,24.9,5.7,0.0,Keep - optimally placed
+1272,Footwear-APP-1272,1648.0,D,C,Slow,151.3,C,110.3,67.5,82.0,Relocate to Zone C - high priority
+1273,BoardGames-TOY-1273,1404.0,D,B,Fast,194.8,A,24.9,89.6,339.8,Relocate to Zone A - high priority
+1274,Electronics-AUT-1274,1600.0,C,C,Medium,99.2,B,60.3,43.1,77.8,Relocate to Zone B - high priority
+1275,SmallAppliances-HOM-1275,1895.0,C,C,Medium,81.3,B,60.3,34.5,42.0,Relocate to Zone B - high priority
+1276,Puzzles-TOY-1276,605.0,A,C,Medium,23.7,B,60.3,6.8,0.0,Keep - low impact if moved
+1277,OutdoorToys-TOY-1277,1965.0,B,A,Fast,47.5,A,24.9,24.1,45.2,Relocate to Zone A - high priority
+1278,Headphones-ELE-1278,536.0,A,A,Fast,21.5,A,24.9,7.7,0.0,Keep - optimally placed
+1279,Accessories-AUT-1279,2807.0,D,A,Fast,157.4,A,24.9,73.7,265.0,Relocate to Zone A - high priority
+1280,PaperProducts-OFF-1280,4323.0,C,C,Slow,128.0,C,110.3,56.9,35.4,Keep - optimally placed
+1281,Skincare-HEA-1281,4877.0,A,C,Slow,30.6,C,110.3,9.7,0.0,Keep - low impact if moved
+1282,Footwear-APP-1282,4883.0,B,A,Medium,72.6,B,60.3,88.2,24.6,Keep - optimally placed
+1283,Footwear-APP-1283,536.0,A,C,Slow,21.5,C,110.3,5.4,0.0,Keep - low impact if moved
+1284,OutdoorToys-TOY-1284,1502.0,A,C,Fast,20.1,A,24.9,5.3,0.0,Keep - optimally placed
+1285,Accessories-AUT-1285,369.0,D,C,Slow,200.6,C,110.3,91.2,180.6,Relocate to Zone C - high priority
+1286,Decor-HOM-1286,1630.0,C,C,Medium,137.8,B,60.3,61.6,155.0,Relocate to Zone B - high priority
+1287,Electronics-AUT-1287,929.0,C,C,Slow,121.2,C,110.3,53.1,21.8,Keep - optimally placed
+1288,OutdoorToys-TOY-1288,1816.0,A,A,Fast,14.5,A,24.9,5.7,0.0,Keep - optimally placed
+1289,Skincare-HEA-1289,1956.0,B,A,Medium,56.3,B,60.3,29.9,0.0,Keep - optimally placed
+1290,Cookware-HOM-1290,3114.0,C,C,Slow,83.2,C,110.3,35.2,0.0,Keep - optimally placed
+1291,Headphones-ELE-1291,2970.0,D,C,Slow,177.4,C,110.3,80.0,134.2,Relocate to Zone C - high priority
+1292,PersonalCare-HEA-1292,4989.0,A,B,Fast,34.2,A,24.9,12.6,18.6,Keep - optimally placed
+1293,TeamSports-SPO-1293,537.0,A,C,Slow,13.2,C,110.3,1.8,0.0,Keep - low impact if moved
+1294,TeamSports-SPO-1294,475.0,A,A,Fast,34.7,A,24.9,28.5,19.6,Keep - optimally placed
+1295,Supplements-HEA-1295,640.0,A,C,Slow,31.6,C,110.3,10.2,0.0,Keep - low impact if moved
+1296,TeamSports-SPO-1296,269.0,D,C,Slow,187.4,C,110.3,84.7,154.2,Relocate to Zone C - high priority
+1297,Chargers-ELE-1297,1681.0,C,B,Medium,107.4,B,60.3,47.3,94.2,Relocate to Zone B - high priority
+1298,Organizers-OFF-1298,4432.0,B,B,Medium,60.0,B,60.3,24.9,0.0,Keep - optimally placed
+1299,Puzzles-TOY-1299,2671.0,D,C,Medium,188.5,B,60.3,86.4,256.4,Relocate to Zone B - high priority
+1300,Camping-SPO-1300,469.0,D,C,Slow,209.7,C,110.3,95.6,198.8,Relocate to Zone C - high priority
+1301,OutdoorToys-TOY-1301,3379.0,C,C,Slow,99.0,C,110.3,42.6,0.0,Keep - optimally placed
+1302,Camping-SPO-1302,2908.0,D,C,Slow,194.3,C,110.3,88.2,168.0,Relocate to Zone C - high priority
+1303,Skincare-HEA-1303,4809.0,D,C,Slow,186.6,C,110.3,84.6,152.6,Relocate to Zone C - high priority
+1304,Jackets-APP-1304,245.0,D,B,Medium,158.6,B,60.3,73.5,196.6,Relocate to Zone B - high priority
+1305,Tools-AUT-1305,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1306,Jackets-APP-1306,3915.0,A,C,Medium,22.9,B,60.3,6.5,0.0,Keep - low impact if moved
+1307,Organizers-OFF-1307,4173.0,A,B,Fast,31.4,A,24.9,11.9,13.0,Keep - optimally placed
+1308,Grooming-HEA-1308,217.0,C,C,Medium,101.7,B,60.3,43.7,82.8,Relocate to Zone B - high priority
+1309,Decor-HOM-1309,2818.0,D,A,Fast,167.8,A,24.9,78.6,285.8,Relocate to Zone A - high priority
+1310,Headphones-ELE-1310,2191.0,C,B,Fast,126.6,A,24.9,57.1,203.4,Relocate to Zone A - high priority
+1311,FitnessGear-SPO-1311,3642.0,C,C,Slow,99.8,C,110.3,42.8,0.0,Keep - optimally placed
+1312,Accessories-AUT-1312,3222.0,B,A,Fast,65.1,A,24.9,29.6,80.4,Relocate to Zone A - high priority
+1313,Skincare-HEA-1313,1782.0,C,C,Slow,87.7,C,110.3,37.5,0.0,Keep - optimally placed
+1314,ActionFigures-TOY-1314,3167.0,A,B,Fast,24.4,A,24.9,7.4,0.0,Keep - optimally placed
+1315,BoardGames-TOY-1315,1065.0,B,A,Medium,68.8,B,60.3,31.0,17.0,Keep - optimally placed
+1316,PersonalCare-HEA-1316,1622.0,C,A,Fast,98.7,A,24.9,45.7,147.6,Relocate to Zone A - high priority
+1317,Headphones-ELE-1317,3921.0,C,C,Slow,99.2,C,110.3,42.9,0.0,Keep - optimally placed
+1318,Pants-APP-1318,4292.0,C,C,Slow,132.9,C,110.3,58.7,45.2,Keep - optimally placed
+1319,Cables-ELE-1319,4793.0,A,C,Slow,15.5,C,110.3,2.7,0.0,Keep - low impact if moved
+1320,Pants-APP-1320,2603.0,C,B,Slow,108.7,C,110.3,48.3,0.0,Keep - optimally placed
+1321,Chargers-ELE-1321,3014.0,B,A,Fast,66.9,A,24.9,31.9,84.0,Relocate to Zone A - high priority
+1322,Electronics-AUT-1322,3882.0,C,C,Slow,93.9,C,110.3,40.1,0.0,Keep - optimally placed
+1323,BoardGames-TOY-1323,3335.0,D,C,Slow,169.9,C,110.3,76.3,119.2,Relocate to Zone C - high priority
+1324,Jackets-APP-1324,3663.0,A,B,Fast,10.7,A,24.9,2.0,0.0,Keep - optimally placed
+1325,Headphones-ELE-1325,970.0,D,C,Slow,213.6,C,110.3,97.6,206.6,Relocate to Zone C - high priority
+1326,Cycling-SPO-1326,2309.0,D,C,Medium,211.8,B,60.3,96.5,303.0,Relocate to Zone B - high priority
+1327,TeamSports-SPO-1327,1765.0,D,C,Slow,158.7,C,110.3,71.0,96.8,Relocate to Zone C - high priority
+1328,Stationery-OFF-1328,2588.0,D,C,Slow,155.0,C,110.3,69.8,89.4,Relocate to Zone C - high priority
+1329,Chargers-ELE-1329,3427.0,A,A,Fast,26.0,A,24.9,17.5,2.2,Keep - optimally placed
+1330,Storage-HOM-1330,948.0,A,A,Fast,22.5,A,24.9,17.0,0.0,Keep - optimally placed
+1331,Stationery-OFF-1331,753.0,A,C,Slow,10.5,C,110.3,0.6,0.0,Keep - low impact if moved
+1332,Chargers-ELE-1332,1153.0,A,A,Medium,28.1,B,60.3,16.8,0.0,Keep - low impact if moved
+1333,Decor-HOM-1333,4197.0,D,C,Slow,218.9,C,110.3,99.7,217.2,Relocate to Zone C - high priority
+1334,Cycling-SPO-1334,2526.0,C,B,Fast,87.8,A,24.9,39.4,125.8,Relocate to Zone A - high priority
+1335,BoardGames-TOY-1335,2073.0,C,C,Slow,99.7,C,110.3,42.8,0.0,Keep - optimally placed
+1336,OutdoorToys-TOY-1336,3507.0,A,B,Fast,18.7,A,24.9,5.9,0.0,Keep - optimally placed
+1337,Cycling-SPO-1337,4869.0,D,C,Medium,151.8,B,60.3,68.0,183.0,Relocate to Zone B - high priority
+1338,ActionFigures-TOY-1338,698.0,C,C,Medium,82.7,B,60.3,34.7,44.8,Relocate to Zone B - high priority
+1339,Skincare-HEA-1339,4803.0,A,A,Fast,20.2,A,24.9,10.0,0.0,Keep - optimally placed
+1340,FitnessGear-SPO-1340,2640.0,A,C,Medium,18.6,B,60.3,4.2,0.0,Keep - low impact if moved
+1341,PersonalCare-HEA-1341,2001.0,A,A,Fast,39.2,A,24.9,37.8,28.6,Keep - optimally placed
+1342,Puzzles-TOY-1342,4141.0,C,C,Slow,133.5,C,110.3,58.9,46.4,Keep - optimally placed
+1343,CarCare-AUT-1343,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1344,Accessories-AUT-1344,1430.0,C,A,Fast,120.1,A,24.9,55.5,190.4,Relocate to Zone A - high priority
+1345,Storage-HOM-1345,4485.0,D,B,Fast,194.8,A,24.9,88.9,339.8,Relocate to Zone A - high priority
+1346,Footwear-APP-1346,536.0,A,C,Fast,21.5,A,24.9,5.7,0.0,Keep - optimally placed
+1347,Cables-ELE-1347,3113.0,D,C,Slow,166.5,C,110.3,74.7,112.4,Relocate to Zone C - high priority
+1348,PaperProducts-OFF-1348,2966.0,A,C,Fast,23.9,A,24.9,7.2,0.0,Keep - optimally placed
+1349,Grooming-HEA-1349,837.0,D,C,Slow,198.4,C,110.3,90.3,176.2,Relocate to Zone C - high priority
+1350,Printers-OFF-1350,646.0,B,C,Fast,47.4,A,24.9,18.2,45.0,Relocate to Zone A - high priority
+1351,Accessories-AUT-1351,2706.0,A,B,Fast,11.1,A,24.9,1.1,0.0,Keep - optimally placed
+1352,BoardGames-TOY-1352,941.0,C,B,Slow,139.1,C,110.3,62.6,57.6,Keep - optimally placed
+1353,FitnessGear-SPO-1353,1171.0,A,A,Fast,16.3,A,24.9,10.5,0.0,Keep - optimally placed
+1354,Pants-APP-1354,4702.0,B,B,Fast,66.5,A,24.9,27.7,83.2,Relocate to Zone A - high priority
+1355,PersonalCare-HEA-1355,4582.0,C,C,Slow,87.0,C,110.3,36.9,0.0,Keep - optimally placed
+1356,Headphones-ELE-1356,1996.0,C,C,Medium,114.6,B,60.3,50.5,108.6,Relocate to Zone B - high priority
+1357,Supplements-HEA-1357,3667.0,D,C,Medium,168.4,B,60.3,76.1,216.2,Relocate to Zone B - high priority
+1358,Accessories-AUT-1358,2211.0,C,C,Slow,114.5,C,110.3,49.9,8.4,Keep - optimally placed
+1359,Cables-ELE-1359,2471.0,D,C,Slow,212.4,C,110.3,96.9,204.2,Relocate to Zone C - high priority
+1360,PaperProducts-OFF-1360,3780.0,B,B,Fast,65.6,A,24.9,28.7,81.4,Relocate to Zone A - high priority
+1361,Stationery-OFF-1361,2726.0,A,A,Fast,11.4,A,24.9,3.1,0.0,Keep - optimally placed
+1362,PaperProducts-OFF-1362,963.0,C,B,Fast,84.9,A,24.9,36.8,120.0,Relocate to Zone A - high priority
+1363,Headphones-ELE-1363,4872.0,C,B,Fast,121.1,A,24.9,54.1,192.4,Relocate to Zone A - high priority
+1364,Skincare-HEA-1364,2388.0,D,C,Medium,174.8,B,60.3,79.1,229.0,Relocate to Zone B - high priority
+1365,Printers-OFF-1365,1934.0,A,B,Fast,39.9,A,24.9,15.1,30.0,Keep - optimally placed
+1366,Cables-ELE-1366,4899.0,D,B,Fast,195.0,A,24.9,90.3,340.2,Relocate to Zone A - high priority
+1367,FitnessGear-SPO-1367,3696.0,C,B,Medium,132.0,B,60.3,59.5,143.4,Relocate to Zone B - high priority
+1368,OutdoorToys-TOY-1368,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1369,OutdoorToys-TOY-1369,1411.0,A,B,Fast,37.8,A,24.9,14.6,25.8,Keep - optimally placed
+1370,BoardGames-TOY-1370,4818.0,C,B,Medium,100.7,B,60.3,44.5,80.8,Relocate to Zone B - high priority
+1371,Grooming-HEA-1371,1641.0,D,C,Medium,210.9,B,60.3,95.9,301.2,Relocate to Zone B - high priority
+1372,Grooming-HEA-1372,3447.0,C,C,Medium,90.3,B,60.3,38.3,60.0,Relocate to Zone B - high priority
+1373,Skincare-HEA-1373,3237.0,D,B,Fast,167.0,A,24.9,76.4,284.2,Relocate to Zone A - high priority
+1374,Shirts-APP-1374,537.0,A,C,Fast,13.2,A,24.9,2.0,0.0,Keep - optimally placed
+1375,Organizers-OFF-1375,2042.0,B,B,Fast,48.3,A,24.9,20.2,46.8,Relocate to Zone A - high priority
+1376,Accessories-ELE-1376,4927.0,C,C,Slow,102.7,C,110.3,44.4,0.0,Keep - optimally placed
+1377,Camping-SPO-1377,3969.0,C,C,Slow,86.1,C,110.3,36.3,0.0,Keep - optimally placed
+1378,Cookware-HOM-1378,4736.0,C,C,Slow,117.3,C,110.3,51.3,14.0,Keep - optimally placed
+1379,Cycling-SPO-1379,1213.0,C,C,Medium,99.1,B,60.3,43.2,77.6,Relocate to Zone B - high priority
+1380,Shirts-APP-1380,1303.0,C,C,Medium,127.8,B,60.3,56.7,135.0,Relocate to Zone B - high priority
+1381,FitnessGear-SPO-1381,1426.0,B,B,Fast,66.2,A,24.9,29.2,82.6,Relocate to Zone A - high priority
+1382,PaperProducts-OFF-1382,3086.0,C,B,Medium,89.1,B,60.3,39.3,57.6,Relocate to Zone B - high priority
+1383,Organizers-OFF-1383,4336.0,B,A,Fast,60.5,A,24.9,45.7,71.2,Relocate to Zone A - high priority
+1384,Storage-HOM-1384,1670.0,A,C,Slow,26.5,C,110.3,7.8,0.0,Keep - low impact if moved
+1385,PersonalCare-HEA-1385,4262.0,C,C,Slow,99.9,C,110.3,42.9,0.0,Keep - optimally placed
+1386,Headphones-ELE-1386,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1387,OutdoorToys-TOY-1387,1859.0,D,C,Medium,209.2,B,60.3,95.9,297.8,Relocate to Zone B - high priority
+1388,Camping-SPO-1388,4864.0,D,C,Medium,210.3,B,60.3,96.0,300.0,Relocate to Zone B - high priority
+1389,Decor-HOM-1389,2853.0,D,B,Medium,213.3,B,60.3,98.2,306.0,Relocate to Zone B - high priority
+1390,Puzzles-TOY-1390,798.0,D,C,Medium,180.6,B,60.3,81.5,240.6,Relocate to Zone B - high priority
+1391,Accessories-AUT-1391,3762.0,C,C,Medium,86.9,B,60.3,36.7,53.2,Relocate to Zone B - high priority
+1392,Organizers-OFF-1392,1317.0,D,C,Fast,215.7,A,24.9,98.6,381.6,Relocate to Zone A - high priority
+1393,CarCare-AUT-1393,1272.0,D,C,Slow,160.6,C,110.3,72.2,100.6,Relocate to Zone C - high priority
+1394,Puzzles-TOY-1394,670.0,D,B,Fast,147.7,A,24.9,68.5,245.6,Relocate to Zone A - high priority
+1395,CarCare-AUT-1395,506.0,B,B,Fast,54.5,A,24.9,23.6,59.2,Relocate to Zone A - high priority
+1396,Tools-AUT-1396,770.0,D,C,Slow,152.8,C,110.3,68.2,85.0,Relocate to Zone C - high priority
+1397,PersonalCare-HEA-1397,2224.0,B,B,Fast,44.9,A,24.9,18.3,40.0,Relocate to Zone A - high priority
+1398,Chargers-ELE-1398,1932.0,A,C,Fast,38.6,A,24.9,14.4,27.4,Keep - optimally placed
+1399,Chargers-ELE-1399,1020.0,A,C,Fast,37.4,A,24.9,13.5,25.0,Keep - optimally placed
+1400,Pants-APP-1400,7.0,D,C,Slow,195.2,C,110.3,88.5,169.8,Relocate to Zone C - high priority
+1401,Grooming-HEA-1401,4768.0,D,B,Slow,186.8,C,110.3,85.6,153.0,Relocate to Zone C - high priority
+1402,Printers-OFF-1402,307.0,C,C,Slow,111.2,C,110.3,48.4,1.8,Keep - optimally placed
+1403,Tools-AUT-1403,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1404,Headphones-ELE-1404,1783.0,C,C,Slow,108.4,C,110.3,47.0,0.0,Keep - optimally placed
+1405,Jackets-APP-1405,4049.0,D,C,Medium,144.6,B,60.3,65.0,168.6,Relocate to Zone B - high priority
+1406,Footwear-APP-1406,3769.0,B,B,Fast,76.4,A,24.9,32.6,103.0,Relocate to Zone A - high priority
+1407,Printers-OFF-1407,411.0,C,A,Fast,125.5,A,24.9,58.1,201.2,Relocate to Zone A - high priority
+1408,Headphones-ELE-1408,1558.0,A,B,Fast,32.4,A,24.9,11.5,15.0,Keep - optimally placed
+1409,BoardGames-TOY-1409,1670.0,A,A,Fast,26.5,A,24.9,15.9,3.2,Keep - optimally placed
+1410,Supplements-HEA-1410,1990.0,A,B,Fast,36.5,A,24.9,14.0,23.2,Keep - optimally placed
+1411,Accessories-ELE-1411,667.0,D,C,Slow,141.6,C,110.3,62.9,62.6,Relocate to Zone C - high priority
+1412,TeamSports-SPO-1412,2243.0,A,C,Fast,28.1,A,24.9,9.2,6.4,Keep - optimally placed
+1413,Headphones-ELE-1413,2726.0,A,C,Fast,11.4,A,24.9,1.0,0.0,Keep - optimally placed
+1414,Footwear-APP-1414,3188.0,D,C,Fast,160.5,A,24.9,72.6,271.2,Relocate to Zone A - high priority
+1415,Storage-HOM-1415,2512.0,D,C,Slow,196.1,C,110.3,89.7,171.6,Relocate to Zone C - high priority
+1416,Organizers-OFF-1416,4486.0,C,B,Slow,127.0,C,110.3,56.7,33.4,Keep - optimally placed
+1417,Cookware-HOM-1417,3393.0,D,C,Slow,209.9,C,110.3,95.5,199.2,Relocate to Zone C - high priority
+1418,Headphones-ELE-1418,747.0,C,B,Fast,131.2,A,24.9,59.1,212.6,Relocate to Zone A - high priority
+1419,Grooming-HEA-1419,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1420,Skincare-HEA-1420,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1421,Puzzles-TOY-1421,2294.0,C,C,Fast,137.1,A,24.9,61.2,224.4,Relocate to Zone A - high priority
+1422,BoardGames-TOY-1422,3437.0,C,B,Fast,111.6,A,24.9,49.1,173.4,Relocate to Zone A - high priority
+1423,Pants-APP-1423,492.0,D,C,Slow,196.9,C,110.3,89.2,173.2,Relocate to Zone C - high priority
+1424,Storage-HOM-1424,4082.0,C,C,Slow,114.4,C,110.3,50.5,8.2,Keep - optimally placed
+1425,Electronics-AUT-1425,4021.0,B,C,Fast,79.6,A,24.9,33.6,109.4,Relocate to Zone A - high priority
+1426,Stationery-OFF-1426,3082.0,A,C,Slow,14.7,C,110.3,2.1,0.0,Keep - low impact if moved
+1427,Tools-AUT-1427,2608.0,C,B,Medium,101.1,B,60.3,44.7,81.6,Relocate to Zone B - high priority
+1428,TeamSports-SPO-1428,1756.0,C,C,Slow,117.8,C,110.3,51.4,15.0,Keep - optimally placed
+1429,Cookware-HOM-1429,989.0,C,B,Medium,129.4,B,60.3,58.7,138.2,Relocate to Zone B - high priority
+1430,Grooming-HEA-1430,2528.0,C,C,Slow,127.1,C,110.3,56.2,33.6,Keep - optimally placed
+1431,Camping-SPO-1431,4199.0,C,C,Medium,102.2,B,60.3,44.4,83.8,Relocate to Zone B - high priority
+1432,Grooming-HEA-1432,979.0,C,A,Fast,112.1,A,24.9,52.0,174.4,Relocate to Zone A - high priority
+1433,OutdoorToys-TOY-1433,1650.0,D,B,Fast,218.8,A,24.9,98.2,387.8,Relocate to Zone A - high priority
+1434,ActionFigures-TOY-1434,3192.0,B,B,Medium,48.3,B,60.3,20.1,0.0,Keep - optimally placed
+1435,Chargers-ELE-1435,1081.0,C,C,Medium,123.5,B,60.3,54.3,126.4,Relocate to Zone B - high priority
+1436,Accessories-ELE-1436,884.0,D,C,Slow,156.2,C,110.3,69.8,91.8,Relocate to Zone C - high priority
+1437,PaperProducts-OFF-1437,4902.0,B,B,Fast,65.3,A,24.9,27.2,80.8,Relocate to Zone A - high priority
+1438,Cycling-SPO-1438,874.0,D,C,Medium,150.7,B,60.3,67.4,180.8,Relocate to Zone B - high priority
+1439,Accessories-AUT-1439,494.0,B,A,Fast,42.8,A,24.9,19.3,35.8,Relocate to Zone A - high priority
+1440,Cycling-SPO-1440,2229.0,D,C,Slow,200.8,C,110.3,91.5,181.0,Relocate to Zone C - high priority
+1441,Stationery-OFF-1441,1132.0,D,C,Slow,166.0,C,110.3,74.7,111.4,Relocate to Zone C - high priority
+1442,BoardGames-TOY-1442,2826.0,D,C,Medium,219.1,B,60.3,99.2,317.6,Relocate to Zone B - high priority
+1443,Supplements-HEA-1443,1171.0,A,B,Fast,16.3,A,24.9,5.3,0.0,Keep - optimally placed
+1444,SmallAppliances-HOM-1444,4539.0,A,C,Medium,20.6,B,60.3,5.2,0.0,Keep - low impact if moved
+1445,PaperProducts-OFF-1445,2824.0,D,A,Fast,196.2,A,24.9,94.4,342.6,Relocate to Zone A - high priority
+1446,ActionFigures-TOY-1446,2813.0,A,C,Fast,10.5,A,24.9,0.6,0.0,Keep - optimally placed
+1447,Chargers-ELE-1447,2583.0,A,B,Fast,24.9,A,24.9,9.7,0.0,Keep - optimally placed
+1448,Camping-SPO-1448,3234.0,C,C,Medium,129.1,B,60.3,57.6,137.6,Relocate to Zone B - high priority
+1449,Pants-APP-1449,2036.0,D,B,Slow,154.6,C,110.3,71.1,88.6,Relocate to Zone C - high priority
+1450,Supplements-HEA-1450,3786.0,C,C,Slow,87.2,C,110.3,36.8,0.0,Keep - optimally placed
+1451,BoardGames-TOY-1451,4872.0,C,B,Fast,121.1,A,24.9,55.5,192.4,Relocate to Zone A - high priority
+1452,Pants-APP-1452,2229.0,D,C,Slow,200.8,C,110.3,91.7,181.0,Relocate to Zone C - high priority
+1453,Accessories-ELE-1453,110.0,D,C,Medium,167.2,B,60.3,75.4,213.8,Relocate to Zone B - high priority
+1454,Camping-SPO-1454,3908.0,C,C,Medium,122.5,B,60.3,53.7,124.4,Relocate to Zone B - high priority
+1455,Cycling-SPO-1455,4631.0,B,B,Fast,51.1,A,24.9,21.1,52.4,Relocate to Zone A - high priority
+1456,Organizers-OFF-1456,1621.0,A,C,Slow,18.9,C,110.3,4.2,0.0,Keep - low impact if moved
+1457,Tools-AUT-1457,636.0,A,C,Slow,22.6,C,110.3,6.0,0.0,Keep - low impact if moved
+1458,Cookware-HOM-1458,4722.0,C,C,Slow,116.4,C,110.3,50.8,12.2,Keep - optimally placed
+1459,Printers-OFF-1459,3583.0,D,C,Medium,187.2,B,60.3,84.6,253.8,Relocate to Zone B - high priority
+1460,Pants-APP-1460,1121.0,A,B,Fast,25.7,A,24.9,8.6,1.6,Keep - optimally placed
+1461,Cycling-SPO-1461,3313.0,A,C,Slow,32.4,C,110.3,10.7,0.0,Keep - low impact if moved
+1462,Decor-HOM-1462,1483.0,C,C,Medium,96.2,B,60.3,41.1,71.8,Relocate to Zone B - high priority
+1463,Stationery-OFF-1463,3411.0,C,C,Slow,96.2,C,110.3,41.4,0.0,Keep - optimally placed
+1464,Decor-HOM-1464,3390.0,A,C,Medium,27.2,B,60.3,8.7,0.0,Keep - low impact if moved
+1465,ActionFigures-TOY-1465,343.0,A,C,Fast,22.0,A,24.9,6.3,0.0,Keep - optimally placed
+1466,Supplements-HEA-1466,1643.0,C,C,Medium,93.5,B,60.3,40.2,66.4,Relocate to Zone B - high priority
+1467,Supplements-HEA-1467,4858.0,C,C,Medium,122.5,B,60.3,54.5,124.4,Relocate to Zone B - high priority
+1468,Jackets-APP-1468,4160.0,C,C,Medium,98.7,B,60.3,42.6,76.8,Relocate to Zone B - high priority
+1469,Decor-HOM-1469,1330.0,A,B,Fast,39.7,A,24.9,16.7,29.6,Keep - optimally placed
+1470,ActionFigures-TOY-1470,406.0,D,C,Slow,216.1,C,110.3,98.4,211.6,Relocate to Zone C - high priority
+1471,PersonalCare-HEA-1471,4548.0,A,A,Fast,27.6,A,24.9,11.1,5.4,Keep - optimally placed
+1472,Electronics-AUT-1472,736.0,C,C,Slow,99.9,C,110.3,43.0,0.0,Keep - optimally placed
+1473,TeamSports-SPO-1473,1832.0,A,B,Slow,29.6,C,110.3,10.7,0.0,Keep - low impact if moved
+1474,Skincare-HEA-1474,2157.0,C,C,Slow,106.7,C,110.3,46.4,0.0,Keep - optimally placed
+1475,Accessories-AUT-1475,3391.0,C,C,Slow,129.1,C,110.3,57.0,37.6,Keep - optimally placed
+1476,Decor-HOM-1476,3970.0,A,B,Medium,25.5,B,60.3,8.0,0.0,Keep - low impact if moved
+1477,SmallAppliances-HOM-1477,3274.0,C,B,Fast,87.5,A,24.9,38.4,125.2,Relocate to Zone A - high priority
+1478,Stationery-OFF-1478,704.0,B,C,Fast,52.1,A,24.9,20.4,54.4,Relocate to Zone A - high priority
+1479,Tools-AUT-1479,1399.0,C,C,Slow,122.2,C,110.3,53.9,23.8,Keep - optimally placed
+1480,BoardGames-TOY-1480,1249.0,D,C,Slow,161.8,C,110.3,72.5,103.0,Relocate to Zone C - high priority
+1481,OutdoorToys-TOY-1481,3550.0,A,A,Fast,36.2,A,24.9,16.7,22.6,Keep - optimally placed
+1482,Decor-HOM-1482,2190.0,C,B,Fast,113.3,A,24.9,51.9,176.8,Relocate to Zone A - high priority
+1483,Cookware-HOM-1483,3789.0,A,C,Slow,27.2,C,110.3,8.9,0.0,Keep - low impact if moved
+1484,Jackets-APP-1484,327.0,A,B,Fast,30.8,A,24.9,11.5,11.8,Keep - optimally placed
+1485,Storage-HOM-1485,124.0,C,C,Slow,103.8,C,110.3,44.9,0.0,Keep - optimally placed
+1486,ActionFigures-TOY-1486,3550.0,A,B,Slow,36.2,C,110.3,13.6,0.0,Keep - low impact if moved
+1487,Electronics-AUT-1487,3035.0,D,C,Slow,195.7,C,110.3,89.1,170.8,Relocate to Zone C - high priority
+1488,Stationery-OFF-1488,290.0,D,C,Slow,178.6,C,110.3,81.1,136.6,Relocate to Zone C - high priority
+1489,Electronics-AUT-1489,3199.0,C,C,Slow,115.8,C,110.3,50.5,11.0,Keep - optimally placed
+1490,OutdoorToys-TOY-1490,581.0,A,A,Fast,17.7,A,24.9,12.1,0.0,Keep - optimally placed
+1491,Printers-OFF-1491,2366.0,B,B,Fast,66.2,A,24.9,28.8,82.6,Relocate to Zone A - high priority
+1492,OutdoorToys-TOY-1492,3389.0,C,B,Fast,86.7,A,24.9,38.2,123.6,Relocate to Zone A - high priority
+1493,Puzzles-TOY-1493,3868.0,C,C,Slow,93.4,C,110.3,40.1,0.0,Keep - optimally placed
+1494,Electronics-AUT-1494,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1495,Cycling-SPO-1495,1969.0,C,C,Medium,111.7,B,60.3,49.3,102.8,Relocate to Zone B - high priority
+1496,Grooming-HEA-1496,4794.0,B,B,Fast,52.1,A,24.9,22.2,54.4,Relocate to Zone A - high priority
+1497,Footwear-APP-1497,1798.0,B,A,Fast,78.1,A,24.9,37.5,106.4,Relocate to Zone A - high priority
+1498,Chargers-ELE-1498,578.0,D,C,Slow,189.9,C,110.3,86.0,159.2,Relocate to Zone C - high priority
+1499,Camping-SPO-1499,4523.0,D,B,Slow,173.5,C,110.3,78.9,126.4,Relocate to Zone C - high priority
+1500,Cookware-HOM-1500,903.0,A,B,Fast,12.5,A,24.9,2.2,0.0,Keep - optimally placed
+1501,CarCare-AUT-1501,2447.0,C,C,Medium,119.0,B,60.3,52.1,117.4,Relocate to Zone B - high priority
+1502,Supplements-HEA-1502,1435.0,D,C,Medium,163.7,B,60.3,73.6,206.8,Relocate to Zone B - high priority
+1503,Footwear-APP-1503,3868.0,C,C,Slow,93.4,C,110.3,39.8,0.0,Keep - optimally placed
+1504,Camping-SPO-1504,3550.0,A,B,Medium,36.2,B,60.3,13.6,0.0,Keep - low impact if moved
+1505,Organizers-OFF-1505,118.0,C,A,Medium,94.3,B,60.3,43.4,68.0,Relocate to Zone B - high priority
+1506,Jackets-APP-1506,4663.0,B,A,Fast,42.4,A,24.9,18.8,35.0,Relocate to Zone A - high priority
+1507,Shirts-APP-1507,4677.0,D,B,Slow,153.2,C,110.3,69.2,85.8,Relocate to Zone C - high priority
+1508,ActionFigures-TOY-1508,1759.0,D,C,Slow,151.2,C,110.3,67.9,81.8,Relocate to Zone C - high priority
+1509,OutdoorToys-TOY-1509,3063.0,D,B,Medium,203.6,B,60.3,93.7,286.6,Relocate to Zone B - high priority
+1510,Cookware-HOM-1510,4824.0,B,A,Fast,74.8,A,24.9,34.3,99.8,Relocate to Zone A - high priority
+1511,Jackets-APP-1511,2766.0,C,B,Medium,87.5,B,60.3,37.9,54.4,Relocate to Zone B - high priority
+1512,Supplements-HEA-1512,2977.0,D,C,Medium,161.1,B,60.3,72.7,201.6,Relocate to Zone B - high priority
+1513,ActionFigures-TOY-1513,4007.0,B,A,Fast,47.4,A,24.9,22.0,45.0,Relocate to Zone A - high priority
+1514,ActionFigures-TOY-1514,906.0,C,B,Fast,82.3,A,24.9,36.9,114.8,Relocate to Zone A - high priority
+1515,Electronics-AUT-1515,1439.0,A,A,Medium,12.9,B,60.3,4.1,0.0,Keep - low impact if moved
+1516,PersonalCare-HEA-1516,4896.0,A,A,Fast,30.6,A,24.9,13.5,11.4,Keep - optimally placed
+1517,Pants-APP-1517,1898.0,A,C,Slow,37.0,C,110.3,13.4,0.0,Keep - low impact if moved
+1518,Cables-ELE-1518,3288.0,A,A,Medium,16.4,B,60.3,5.8,0.0,Keep - low impact if moved
+1519,Puzzles-TOY-1519,414.0,A,C,Fast,13.7,A,24.9,2.4,0.0,Keep - optimally placed
+1520,Decor-HOM-1520,3432.0,C,C,Slow,136.3,C,110.3,60.3,52.0,Keep - optimally placed
+1521,Puzzles-TOY-1521,3182.0,B,B,Medium,68.7,B,60.3,28.8,16.8,Keep - optimally placed
+1522,Footwear-APP-1522,440.0,D,C,Fast,167.4,A,24.9,75.7,285.0,Relocate to Zone A - high priority
+1523,CarCare-AUT-1523,4814.0,D,C,Slow,142.7,C,110.3,63.5,64.8,Relocate to Zone C - high priority
+1524,Jackets-APP-1524,3866.0,C,A,Fast,133.4,A,24.9,68.4,217.0,Relocate to Zone A - high priority
+1525,Cables-ELE-1525,4837.0,D,C,Medium,203.8,B,60.3,92.6,287.0,Relocate to Zone B - high priority
+1526,Accessories-ELE-1526,3971.0,A,A,Fast,14.8,A,24.9,8.2,0.0,Keep - optimally placed
+1527,Stationery-OFF-1527,471.0,C,C,Slow,119.8,C,110.3,52.4,19.0,Keep - optimally placed
+1528,Storage-HOM-1528,714.0,D,C,Medium,188.3,B,60.3,85.3,256.0,Relocate to Zone B - high priority
+1529,Headphones-ELE-1529,2332.0,D,C,Slow,143.8,C,110.3,64.2,67.0,Relocate to Zone C - high priority
+1530,Shirts-APP-1530,3735.0,B,B,Fast,52.1,A,24.9,21.4,54.4,Relocate to Zone A - high priority
+1531,Headphones-ELE-1531,1652.0,D,C,Medium,188.6,B,60.3,85.4,256.6,Relocate to Zone B - high priority
+1532,Cycling-SPO-1532,153.0,D,A,Fast,204.0,A,24.9,90.6,358.2,Relocate to Zone A - high priority
+1533,Organizers-OFF-1533,3886.0,C,B,Medium,97.3,B,60.3,43.1,74.0,Relocate to Zone B - high priority
+1534,Organizers-OFF-1534,4942.0,A,B,Fast,20.9,A,24.9,6.9,0.0,Keep - optimally placed
+1535,PersonalCare-HEA-1535,2275.0,C,C,Slow,84.4,C,110.3,35.5,0.0,Keep - optimally placed
+1536,Storage-HOM-1536,3850.0,A,C,Medium,28.5,B,60.3,9.2,0.0,Keep - low impact if moved
+1537,Printers-OFF-1537,2474.0,C,A,Fast,86.3,A,24.9,43.0,122.8,Relocate to Zone A - high priority
+1538,Electronics-AUT-1538,155.0,C,C,Slow,134.5,C,110.3,59.6,48.4,Keep - optimally placed
+1539,Decor-HOM-1539,4818.0,C,C,Slow,100.7,C,110.3,43.3,0.0,Keep - optimally placed
+1540,TeamSports-SPO-1540,1322.0,C,C,Medium,121.1,B,60.3,53.5,121.6,Relocate to Zone B - high priority
+1541,Supplements-HEA-1541,463.0,A,A,Medium,36.9,B,60.3,17.2,0.0,Keep - low impact if moved
+1542,Jackets-APP-1542,1360.0,C,C,Slow,92.0,C,110.3,39.5,0.0,Keep - optimally placed
+1543,Cycling-SPO-1543,91.0,A,C,Slow,25.8,C,110.3,7.6,0.0,Keep - low impact if moved
+1544,Storage-HOM-1544,1449.0,A,B,Fast,32.9,A,24.9,11.9,16.0,Keep - optimally placed
+1545,Storage-HOM-1545,3381.0,C,A,Fast,88.0,A,24.9,42.3,126.2,Relocate to Zone A - high priority
+1546,Accessories-AUT-1546,3742.0,C,C,Slow,101.8,C,110.3,43.8,0.0,Keep - optimally placed
+1547,SmallAppliances-HOM-1547,1157.0,D,C,Slow,173.5,C,110.3,78.1,126.4,Relocate to Zone C - high priority
+1548,Jackets-APP-1548,1258.0,C,C,Slow,133.0,C,110.3,58.8,45.4,Keep - optimally placed
+1549,Supplements-HEA-1549,263.0,C,C,Slow,104.7,C,110.3,45.2,0.0,Keep - optimally placed
+1550,PersonalCare-HEA-1550,1604.0,D,C,Slow,164.5,C,110.3,74.0,108.4,Relocate to Zone C - high priority
+1551,Cookware-HOM-1551,3725.0,D,C,Medium,160.4,B,60.3,72.0,200.2,Relocate to Zone B - high priority
+1552,TeamSports-SPO-1552,4769.0,D,C,Fast,214.0,A,24.9,98.2,378.2,Relocate to Zone A - high priority
+1553,Grooming-HEA-1553,2913.0,C,C,Medium,120.2,B,60.3,52.7,119.8,Relocate to Zone B - high priority
+1554,Shirts-APP-1554,3966.0,C,C,Slow,82.9,C,110.3,35.1,0.0,Keep - optimally placed
+1555,Camping-SPO-1555,2419.0,A,A,Fast,24.2,A,24.9,12.0,0.0,Keep - optimally placed
+1556,Tools-AUT-1556,725.0,A,C,Slow,27.3,C,110.3,8.2,0.0,Keep - low impact if moved
+1557,Puzzles-TOY-1557,1938.0,D,C,Slow,142.8,C,110.3,63.7,65.0,Relocate to Zone C - high priority
+1558,Footwear-APP-1558,4592.0,A,C,Slow,33.5,C,110.3,11.2,0.0,Keep - low impact if moved
+1559,Decor-HOM-1559,3070.0,C,C,Fast,92.7,A,24.9,40.0,135.6,Relocate to Zone A - high priority
+1560,Skincare-HEA-1560,1241.0,D,B,Medium,169.6,B,60.3,77.2,218.6,Relocate to Zone B - high priority
+1561,Shirts-APP-1561,347.0,A,B,Medium,32.8,B,60.3,12.8,0.0,Keep - low impact if moved
+1562,Accessories-AUT-1562,1105.0,A,C,Fast,31.8,A,24.9,10.9,13.8,Keep - optimally placed
+1563,Cables-ELE-1563,3669.0,B,B,Medium,55.8,B,60.3,24.6,0.0,Keep - optimally placed
+1564,FitnessGear-SPO-1564,4815.0,D,B,Fast,143.9,A,24.9,65.3,238.0,Relocate to Zone A - high priority
+1565,Accessories-ELE-1565,4826.0,D,C,Slow,192.1,C,110.3,87.2,163.6,Relocate to Zone C - high priority
+1566,Accessories-AUT-1566,844.0,A,C,Slow,31.4,C,110.3,10.3,0.0,Keep - low impact if moved
+1567,Accessories-AUT-1567,4850.0,C,B,Fast,87.9,A,24.9,38.3,126.0,Relocate to Zone A - high priority
+1568,Accessories-ELE-1568,4195.0,D,A,Fast,182.7,A,24.9,93.2,315.6,Relocate to Zone A - high priority
+1569,Decor-HOM-1569,2166.0,A,C,Slow,15.7,C,110.3,2.8,0.0,Keep - low impact if moved
+1570,ActionFigures-TOY-1570,3648.0,A,C,Slow,35.6,C,110.3,12.3,0.0,Keep - low impact if moved
+1571,Accessories-AUT-1571,1396.0,B,A,Fast,78.5,A,24.9,35.5,107.2,Relocate to Zone A - high priority
+1572,Cookware-HOM-1572,2065.0,A,C,Slow,24.6,C,110.3,6.9,0.0,Keep - low impact if moved
+1573,Headphones-ELE-1573,4878.0,B,B,Fast,58.1,A,24.9,24.6,66.4,Relocate to Zone A - high priority
+1574,Pants-APP-1574,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1575,Cookware-HOM-1575,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1576,Camping-SPO-1576,3063.0,D,C,Slow,203.6,C,110.3,93.0,186.6,Relocate to Zone C - high priority
+1577,Accessories-ELE-1577,3785.0,C,B,Fast,121.8,A,24.9,54.5,193.8,Relocate to Zone A - high priority
+1578,Camping-SPO-1578,2228.0,A,C,Slow,24.0,C,110.3,6.6,0.0,Keep - low impact if moved
+1579,OutdoorToys-TOY-1579,131.0,C,B,Fast,81.9,A,24.9,35.2,114.0,Relocate to Zone A - high priority
+1580,PersonalCare-HEA-1580,3950.0,C,C,Slow,130.7,C,110.3,57.6,40.8,Keep - optimally placed
+1581,OutdoorToys-TOY-1581,3288.0,A,C,Fast,16.4,A,24.9,3.7,0.0,Keep - optimally placed
+1582,Cycling-SPO-1582,2578.0,D,C,Slow,212.3,C,110.3,96.8,204.0,Relocate to Zone C - high priority
+1583,TeamSports-SPO-1583,3442.0,B,B,Medium,41.6,B,60.3,16.3,0.0,Keep - optimally placed
+1584,Headphones-ELE-1584,4796.0,C,B,Fast,91.8,A,24.9,40.7,133.8,Relocate to Zone A - high priority
+1585,Printers-OFF-1585,3660.0,D,C,Slow,207.7,C,110.3,94.4,194.8,Relocate to Zone C - high priority
+1586,ActionFigures-TOY-1586,2356.0,D,C,Slow,213.4,C,110.3,97.2,206.2,Relocate to Zone C - high priority
+1587,PersonalCare-HEA-1587,2735.0,A,A,Fast,13.7,A,24.9,5.4,0.0,Keep - optimally placed
+1588,Storage-HOM-1588,4316.0,A,C,Fast,38.1,A,24.9,13.7,26.4,Keep - optimally placed
+1589,TeamSports-SPO-1589,3043.0,A,C,Fast,23.4,A,24.9,6.8,0.0,Keep - optimally placed
+1590,Accessories-ELE-1590,1422.0,C,C,Slow,81.9,C,110.3,34.3,0.0,Keep - optimally placed
+1591,PaperProducts-OFF-1591,174.0,A,A,Fast,16.9,A,24.9,34.8,0.0,Keep - optimally placed
+1592,Headphones-ELE-1592,4019.0,A,A,Fast,19.8,A,24.9,9.6,0.0,Keep - optimally placed
+1593,Decor-HOM-1593,2683.0,C,C,Slow,112.5,C,110.3,48.9,4.4,Keep - optimally placed
+1594,BoardGames-TOY-1594,921.0,A,C,Fast,22.3,A,24.9,6.4,0.0,Keep - optimally placed
+1595,OutdoorToys-TOY-1595,2723.0,A,A,Fast,33.0,A,24.9,13.3,16.2,Keep - optimally placed
+1596,Chargers-ELE-1596,2507.0,C,C,Medium,84.1,B,60.3,35.7,47.6,Relocate to Zone B - high priority
+1597,Accessories-AUT-1597,429.0,C,C,Slow,114.8,C,110.3,50.4,9.0,Keep - optimally placed
+1598,Puzzles-TOY-1598,1849.0,C,C,Slow,136.9,C,110.3,60.8,53.2,Keep - optimally placed
+1599,Footwear-APP-1599,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1600,Supplements-HEA-1600,1351.0,A,B,Medium,39.0,B,60.3,15.1,0.0,Keep - low impact if moved
+1601,Pants-APP-1601,4195.0,D,C,Slow,182.7,C,110.3,82.8,144.8,Relocate to Zone C - high priority
+1602,BoardGames-TOY-1602,4469.0,C,C,Medium,135.0,B,60.3,60.3,149.4,Relocate to Zone B - high priority
+1603,CarCare-AUT-1603,3777.0,D,C,Medium,175.2,B,60.3,78.9,229.8,Relocate to Zone B - high priority
+1604,FitnessGear-SPO-1604,3870.0,B,B,Medium,58.4,B,60.3,25.1,0.0,Keep - optimally placed
+1605,Accessories-AUT-1605,4649.0,C,B,Slow,100.5,C,110.3,45.0,0.0,Keep - optimally placed
+1606,Cables-ELE-1606,1381.0,C,C,Medium,99.3,B,60.3,43.1,78.0,Relocate to Zone B - high priority
+1607,Accessories-ELE-1607,3370.0,A,A,Fast,26.0,A,24.9,11.6,2.2,Keep - optimally placed
+1608,FitnessGear-SPO-1608,259.0,C,C,Medium,96.9,B,60.3,41.5,73.2,Relocate to Zone B - high priority
+1609,Cycling-SPO-1609,730.0,D,B,Slow,200.3,C,110.3,92.5,180.0,Relocate to Zone C - high priority
+1610,BoardGames-TOY-1610,785.0,A,C,Fast,12.3,A,24.9,1.8,0.0,Keep - optimally placed
+1611,Grooming-HEA-1611,25.0,D,C,Medium,215.3,B,60.3,98.2,310.0,Relocate to Zone B - high priority
+1612,OutdoorToys-TOY-1612,4192.0,A,C,Slow,32.0,C,110.3,10.5,0.0,Keep - low impact if moved
+1613,Organizers-OFF-1613,2065.0,A,C,Slow,24.6,C,110.3,7.0,0.0,Keep - low impact if moved
+1614,Chargers-ELE-1614,3271.0,B,B,Medium,53.4,B,60.3,23.4,0.0,Keep - optimally placed
+1615,Decor-HOM-1615,3615.0,B,B,Medium,49.0,B,60.3,20.1,0.0,Keep - optimally placed
+1616,Storage-HOM-1616,2200.0,D,B,Fast,205.8,A,24.9,94.7,361.8,Relocate to Zone A - high priority
+1617,Cookware-HOM-1617,2998.0,C,C,Slow,125.7,C,110.3,55.4,30.8,Keep - optimally placed
+1618,FitnessGear-SPO-1618,3008.0,B,A,Fast,56.9,A,24.9,28.9,64.0,Relocate to Zone A - high priority
+1619,TeamSports-SPO-1619,342.0,D,C,Slow,161.6,C,110.3,72.7,102.6,Relocate to Zone C - high priority
+1620,TeamSports-SPO-1620,2015.0,C,B,Slow,98.2,C,110.3,42.9,0.0,Keep - optimally placed
+1621,BoardGames-TOY-1621,1095.0,B,B,Fast,78.0,A,24.9,34.5,106.2,Relocate to Zone A - high priority
+1622,Cookware-HOM-1622,854.0,D,C,Slow,203.2,C,110.3,92.4,185.8,Relocate to Zone C - high priority
+1623,Printers-OFF-1623,1276.0,C,B,Slow,86.2,C,110.3,37.3,0.0,Keep - optimally placed
+1624,Supplements-HEA-1624,,,C,Medium,,B,60.3,,,Keep - low impact if moved
+1625,Pants-APP-1625,481.0,D,C,Slow,148.8,C,110.3,66.3,77.0,Relocate to Zone C - high priority
+1626,Headphones-ELE-1626,17.0,A,B,Fast,37.6,A,24.9,14.2,25.4,Keep - optimally placed
+1627,Shirts-APP-1627,778.0,A,C,Slow,11.5,C,110.3,0.6,0.0,Keep - low impact if moved
+1628,Headphones-ELE-1628,4078.0,D,C,Medium,210.3,B,60.3,95.9,300.0,Relocate to Zone B - high priority
+1629,Cycling-SPO-1629,3394.0,D,C,Medium,204.3,B,60.3,93.0,288.0,Relocate to Zone B - high priority
+1630,Decor-HOM-1630,2955.0,D,C,Medium,174.3,B,60.3,78.6,228.0,Relocate to Zone B - high priority
+1631,Jackets-APP-1631,642.0,D,C,Medium,203.4,B,60.3,92.4,286.2,Relocate to Zone B - high priority
+1632,CarCare-AUT-1632,1254.0,A,B,Medium,37.1,B,60.3,14.1,0.0,Keep - low impact if moved
+1633,Cycling-SPO-1633,3397.0,C,C,Slow,81.4,C,110.3,34.0,0.0,Keep - optimally placed
+1634,Headphones-ELE-1634,4644.0,A,B,Fast,19.4,A,24.9,7.0,0.0,Keep - optimally placed
+1635,CarCare-AUT-1635,1461.0,B,B,Fast,72.2,A,24.9,30.8,94.6,Relocate to Zone A - high priority
+1636,PersonalCare-HEA-1636,4456.0,B,C,Fast,75.0,A,24.9,31.4,100.2,Relocate to Zone A - high priority
+1637,Tools-AUT-1637,133.0,A,A,Fast,17.7,A,24.9,6.3,0.0,Keep - optimally placed
+1638,Skincare-HEA-1638,4583.0,A,C,Medium,19.4,B,60.3,4.6,0.0,Keep - low impact if moved
+1639,Pants-APP-1639,731.0,D,C,Slow,158.8,C,110.3,71.5,97.0,Relocate to Zone C - high priority
+1640,Jackets-APP-1640,4973.0,D,C,Slow,179.6,C,110.3,81.0,138.6,Relocate to Zone C - high priority
+1641,Footwear-APP-1641,3229.0,C,C,Slow,139.6,C,110.3,62.1,58.6,Keep - optimally placed
+1642,Shirts-APP-1642,178.0,A,A,Medium,27.4,B,60.3,26.4,0.0,Keep - low impact if moved
+1643,Jackets-APP-1643,3016.0,D,C,Slow,204.8,C,110.3,93.1,189.0,Relocate to Zone C - high priority
+1644,TeamSports-SPO-1644,1842.0,B,B,Fast,58.9,A,24.9,25.2,68.0,Relocate to Zone A - high priority
+1645,BoardGames-TOY-1645,4966.0,C,B,Medium,105.4,B,60.3,46.4,90.2,Relocate to Zone B - high priority
+1646,Cables-ELE-1646,,,C,Medium,,B,60.3,,,Keep - low impact if moved
+1647,Headphones-ELE-1647,4643.0,B,A,Fast,45.1,A,24.9,22.1,40.4,Relocate to Zone A - high priority
+1648,Stationery-OFF-1648,1092.0,D,A,Medium,215.9,B,60.3,92.1,311.2,Relocate to Zone B - high priority
+1649,BoardGames-TOY-1649,1521.0,B,A,Fast,74.6,A,24.9,35.4,99.4,Relocate to Zone A - high priority
+1650,OutdoorToys-TOY-1650,1419.0,D,C,Fast,178.4,A,24.9,81.1,307.0,Relocate to Zone A - high priority
+1651,Decor-HOM-1651,258.0,C,C,Slow,88.3,C,110.3,37.5,0.0,Keep - optimally placed
+1652,Grooming-HEA-1652,1977.0,D,C,Slow,142.5,C,110.3,63.5,64.4,Relocate to Zone C - high priority
+1653,Pants-APP-1653,2814.0,C,B,Slow,124.9,C,110.3,55.8,29.2,Keep - optimally placed
+1654,Supplements-HEA-1654,1954.0,A,C,Slow,35.3,C,110.3,12.4,0.0,Keep - low impact if moved
+1655,Headphones-ELE-1655,3286.0,D,B,Fast,168.5,A,24.9,76.8,287.2,Relocate to Zone A - high priority
+1656,Decor-HOM-1656,623.0,D,B,Slow,205.9,C,110.3,95.5,191.2,Relocate to Zone C - high priority
+1657,Cookware-HOM-1657,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1658,Camping-SPO-1658,4648.0,C,C,Slow,98.0,C,110.3,42.3,0.0,Keep - optimally placed
+1659,Jackets-APP-1659,2485.0,C,A,Fast,130.4,A,24.9,65.1,211.0,Relocate to Zone A - high priority
+1660,Organizers-OFF-1660,698.0,C,C,Slow,82.7,C,110.3,34.8,0.0,Keep - optimally placed
+1661,Storage-HOM-1661,2055.0,C,C,Slow,123.4,C,110.3,54.3,26.2,Keep - optimally placed
+1662,Camping-SPO-1662,,,C,Medium,,B,60.3,,,Keep - low impact if moved
+1663,Footwear-APP-1663,2059.0,D,C,Slow,155.0,C,110.3,69.4,89.4,Relocate to Zone C - high priority
+1664,Chargers-ELE-1664,4222.0,C,C,Medium,104.1,B,60.3,45.0,87.6,Relocate to Zone B - high priority
+1665,Electronics-AUT-1665,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1666,PaperProducts-OFF-1666,4189.0,D,C,Slow,179.8,C,110.3,81.0,139.0,Relocate to Zone C - high priority
+1667,Pants-APP-1667,3787.0,C,C,Fast,105.1,A,24.9,46.0,160.4,Relocate to Zone A - high priority
+1668,Cycling-SPO-1668,1270.0,C,C,Slow,85.5,C,110.3,36.1,0.0,Keep - optimally placed
+1669,Grooming-HEA-1669,907.0,C,C,Slow,120.7,C,110.3,52.9,20.8,Keep - optimally placed
+1670,Camping-SPO-1670,1523.0,D,A,Fast,169.5,A,24.9,78.5,289.2,Relocate to Zone A - high priority
+1671,Camping-SPO-1671,3742.0,C,B,Medium,101.8,B,60.3,44.4,83.0,Relocate to Zone B - high priority
+1672,Accessories-AUT-1672,4337.0,C,C,Slow,100.9,C,110.3,43.5,0.0,Keep - optimally placed
+1673,FitnessGear-SPO-1673,496.0,B,A,Fast,62.1,A,24.9,27.2,74.4,Relocate to Zone A - high priority
+1674,Cycling-SPO-1674,1089.0,D,C,Slow,179.9,C,110.3,81.2,139.2,Relocate to Zone C - high priority
+1675,Printers-OFF-1675,364.0,C,C,Slow,119.8,C,110.3,52.5,19.0,Keep - optimally placed
+1676,Cookware-HOM-1676,2645.0,B,A,Fast,68.3,A,24.9,31.2,86.8,Relocate to Zone A - high priority
+1677,ActionFigures-TOY-1677,1643.0,C,C,Slow,93.5,C,110.3,39.9,0.0,Keep - optimally placed
+1678,Decor-HOM-1678,1376.0,A,A,Fast,35.8,A,24.9,14.9,21.8,Keep - optimally placed
+1679,Puzzles-TOY-1679,4775.0,D,B,Fast,158.0,A,24.9,72.6,266.2,Relocate to Zone A - high priority
+1680,Accessories-ELE-1680,4930.0,D,C,Medium,171.8,B,60.3,77.4,223.0,Relocate to Zone B - high priority
+1681,BoardGames-TOY-1681,1570.0,C,C,Slow,105.2,C,110.3,45.4,0.0,Keep - optimally placed
+1682,Cookware-HOM-1682,3003.0,A,C,Slow,34.9,C,110.3,11.8,0.0,Keep - low impact if moved
+1683,FitnessGear-SPO-1683,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1684,Cookware-HOM-1684,2032.0,B,A,Medium,42.0,B,60.3,18.8,0.0,Keep - optimally placed
+1685,ActionFigures-TOY-1685,3679.0,C,C,Slow,86.9,C,110.3,36.9,0.0,Keep - optimally placed
+1686,Supplements-HEA-1686,4049.0,D,C,Medium,144.6,B,60.3,64.2,168.6,Relocate to Zone B - high priority
+1687,Puzzles-TOY-1687,2901.0,C,C,Medium,111.5,B,60.3,48.9,102.4,Relocate to Zone B - high priority
+1688,Grooming-HEA-1688,2957.0,C,C,Slow,139.8,C,110.3,62.0,59.0,Keep - optimally placed
+1689,Storage-HOM-1689,1683.0,D,C,Medium,144.9,B,60.3,64.5,169.2,Relocate to Zone B - high priority
+1690,Cycling-SPO-1690,973.0,D,C,Slow,184.9,C,110.3,83.5,149.2,Relocate to Zone C - high priority
+1691,BoardGames-TOY-1691,2442.0,A,B,Fast,25.5,A,24.9,8.8,1.2,Keep - optimally placed
+1692,Organizers-OFF-1692,4345.0,A,C,Slow,38.3,C,110.3,13.4,0.0,Keep - low impact if moved
+1693,Cycling-SPO-1693,4414.0,A,C,Fast,20.8,A,24.9,5.4,0.0,Keep - optimally placed
+1694,Storage-HOM-1694,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1695,SmallAppliances-HOM-1695,2324.0,D,C,Medium,143.0,B,60.3,64.2,165.4,Relocate to Zone B - high priority
+1696,Accessories-ELE-1696,1428.0,D,C,Slow,162.9,C,110.3,73.6,105.2,Relocate to Zone C - high priority
+1697,Electronics-AUT-1697,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1698,TeamSports-SPO-1698,4234.0,C,C,Medium,111.8,B,60.3,49.0,103.0,Relocate to Zone B - high priority
+1699,CarCare-AUT-1699,1406.0,D,C,Medium,190.9,B,60.3,87.1,261.2,Relocate to Zone B - high priority
+1700,Headphones-ELE-1700,4166.0,D,C,Slow,195.9,C,110.3,89.1,171.2,Relocate to Zone C - high priority
+1701,Accessories-ELE-1701,3204.0,B,B,Fast,60.5,A,24.9,25.7,71.2,Relocate to Zone A - high priority
+1702,Jackets-APP-1702,833.0,D,C,Slow,187.7,C,110.3,85.0,154.8,Relocate to Zone C - high priority
+1703,PersonalCare-HEA-1703,4968.0,A,B,Medium,34.9,B,60.3,13.5,0.0,Keep - low impact if moved
+1704,Accessories-ELE-1704,1883.0,B,B,Medium,58.7,B,60.3,24.0,0.0,Keep - optimally placed
+1705,Skincare-HEA-1705,488.0,C,A,Fast,85.1,A,24.9,39.4,120.4,Relocate to Zone A - high priority
+1706,Cookware-HOM-1706,4969.0,D,C,Fast,145.9,A,24.9,65.5,242.0,Relocate to Zone A - high priority
+1707,ActionFigures-TOY-1707,2732.0,A,C,Slow,14.6,C,110.3,2.1,0.0,Keep - low impact if moved
+1708,Decor-HOM-1708,4658.0,B,B,Fast,58.8,A,24.9,24.8,67.8,Relocate to Zone A - high priority
+1709,Pants-APP-1709,3776.0,A,B,Medium,12.8,B,60.3,2.9,0.0,Keep - low impact if moved
+1710,Shirts-APP-1710,1200.0,A,A,Fast,24.6,A,24.9,16.9,0.0,Keep - optimally placed
+1711,Puzzles-TOY-1711,122.0,D,C,Slow,146.7,C,110.3,65.4,72.8,Relocate to Zone C - high priority
+1712,Cycling-SPO-1712,1154.0,A,B,Medium,21.8,B,60.3,6.1,0.0,Keep - low impact if moved
+1713,ActionFigures-TOY-1713,714.0,D,C,Slow,188.3,C,110.3,85.6,156.0,Relocate to Zone C - high priority
+1714,Shirts-APP-1714,473.0,A,B,Medium,15.2,B,60.3,3.5,0.0,Keep - low impact if moved
+1715,Printers-OFF-1715,2542.0,A,A,Fast,26.5,A,24.9,19.0,3.2,Keep - optimally placed
+1716,Decor-HOM-1716,2048.0,A,C,Medium,15.3,B,60.3,3.0,0.0,Keep - low impact if moved
+1717,Cookware-HOM-1717,673.0,C,B,Slow,116.4,C,110.3,51.8,12.2,Keep - optimally placed
+1718,PersonalCare-HEA-1718,2836.0,C,C,Slow,131.5,C,110.3,58.2,42.4,Keep - optimally placed
+1719,Pants-APP-1719,1259.0,D,C,Slow,214.4,C,110.3,97.9,208.2,Relocate to Zone C - high priority
+1720,Grooming-HEA-1720,2587.0,C,C,Slow,131.4,C,110.3,58.1,42.2,Keep - optimally placed
+1721,Shirts-APP-1721,4293.0,C,C,Slow,122.6,C,110.3,53.7,24.6,Keep - optimally placed
+1722,Decor-HOM-1722,813.0,D,C,Slow,148.3,C,110.3,66.2,76.0,Relocate to Zone C - high priority
+1723,Pants-APP-1723,2065.0,A,C,Medium,24.6,B,60.3,6.9,0.0,Keep - low impact if moved
+1724,CarCare-AUT-1724,1969.0,C,C,Medium,111.7,B,60.3,48.9,102.8,Relocate to Zone B - high priority
+1725,TeamSports-SPO-1725,3023.0,D,C,Fast,209.7,A,24.9,95.8,369.6,Relocate to Zone A - high priority
+1726,Shirts-APP-1726,4400.0,A,B,Slow,20.3,C,110.3,6.8,0.0,Keep - low impact if moved
+1727,Jackets-APP-1727,2820.0,C,C,Medium,139.3,B,60.3,62.7,158.0,Relocate to Zone B - high priority
+1728,OutdoorToys-TOY-1728,2144.0,B,C,Fast,41.8,A,24.9,15.6,33.8,Relocate to Zone A - high priority
+1729,TeamSports-SPO-1729,4398.0,C,C,Slow,136.9,C,110.3,60.6,53.2,Keep - optimally placed
+1730,Cycling-SPO-1730,2950.0,B,B,Fast,70.4,A,24.9,30.9,91.0,Relocate to Zone A - high priority
+1731,Camping-SPO-1731,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1732,Grooming-HEA-1732,2472.0,A,A,Fast,16.7,A,24.9,15.9,0.0,Keep - optimally placed
+1733,Decor-HOM-1733,2034.0,C,C,Fast,124.3,A,24.9,55.1,198.8,Relocate to Zone A - high priority
+1734,ActionFigures-TOY-1734,765.0,D,C,Slow,217.2,C,110.3,99.1,213.8,Relocate to Zone C - high priority
+1735,Shirts-APP-1735,1240.0,D,C,Slow,198.5,C,110.3,90.2,176.4,Relocate to Zone C - high priority
+1736,Cycling-SPO-1736,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1737,Camping-SPO-1737,4502.0,D,C,Slow,164.1,C,110.3,73.6,107.6,Relocate to Zone C - high priority
+1738,Cookware-HOM-1738,687.0,C,C,Slow,87.3,C,110.3,37.1,0.0,Keep - optimally placed
+1739,Organizers-OFF-1739,3742.0,C,C,Medium,101.8,B,60.3,44.6,83.0,Relocate to Zone B - high priority
+1740,Shirts-APP-1740,1517.0,D,C,Slow,194.2,C,110.3,88.2,167.8,Relocate to Zone C - high priority
+1741,Printers-OFF-1741,2158.0,C,B,Medium,136.9,B,60.3,61.7,153.2,Relocate to Zone B - high priority
+1742,Organizers-OFF-1742,1368.0,B,B,Fast,76.3,A,24.9,34.2,102.8,Relocate to Zone A - high priority
+1743,FitnessGear-SPO-1743,2883.0,C,C,Medium,95.2,B,60.3,41.6,69.8,Relocate to Zone B - high priority
+1744,Accessories-AUT-1744,4319.0,C,C,Slow,131.4,C,110.3,58.1,42.2,Keep - optimally placed
+1745,Skincare-HEA-1745,3865.0,A,C,Slow,39.3,C,110.3,13.9,0.0,Keep - low impact if moved
+1746,Cookware-HOM-1746,1261.0,A,C,Slow,33.7,C,110.3,11.2,0.0,Keep - low impact if moved
+1747,Footwear-APP-1747,325.0,A,B,Fast,26.8,A,24.9,9.4,3.8,Keep - optimally placed
+1748,Pants-APP-1748,3427.0,A,B,Fast,26.0,A,24.9,8.5,2.2,Keep - optimally placed
+1749,Jackets-APP-1749,4163.0,D,C,Medium,196.7,B,60.3,89.8,272.8,Relocate to Zone B - high priority
+1750,Grooming-HEA-1750,325.0,A,C,Slow,26.8,C,110.3,7.9,0.0,Keep - low impact if moved
+1751,Organizers-OFF-1751,1370.0,D,C,Slow,214.4,C,110.3,97.7,208.2,Relocate to Zone C - high priority
+1752,Chargers-ELE-1752,532.0,A,B,Fast,20.3,A,24.9,6.6,0.0,Keep - optimally placed
+1753,Decor-HOM-1753,906.0,C,C,Fast,82.3,A,24.9,35.0,114.8,Relocate to Zone A - high priority
+1754,Chargers-ELE-1754,2400.0,B,A,Fast,44.6,A,24.9,24.6,39.4,Relocate to Zone A - high priority
+1755,Printers-OFF-1755,4365.0,B,A,Fast,59.9,A,24.9,78.0,70.0,Relocate to Zone A - high priority
+1756,TeamSports-SPO-1756,1916.0,B,B,Fast,45.7,A,24.9,19.0,41.6,Relocate to Zone A - high priority
+1757,Accessories-ELE-1757,617.0,D,C,Slow,202.5,C,110.3,92.2,184.4,Relocate to Zone C - high priority
+1758,Electronics-AUT-1758,301.0,D,C,Slow,217.7,C,110.3,99.4,214.8,Relocate to Zone C - high priority
+1759,Cables-ELE-1759,2502.0,D,C,Slow,157.4,C,110.3,70.4,94.2,Relocate to Zone C - high priority
+1760,SmallAppliances-HOM-1760,717.0,B,A,Fast,52.3,A,24.9,37.7,54.8,Relocate to Zone A - high priority
+1761,Stationery-OFF-1761,2762.0,A,C,Slow,11.7,C,110.3,1.1,0.0,Keep - low impact if moved
+1762,Cookware-HOM-1762,800.0,B,B,Medium,41.8,B,60.3,16.2,0.0,Keep - optimally placed
+1763,FitnessGear-SPO-1763,63.0,C,A,Fast,120.4,A,24.9,60.0,191.0,Relocate to Zone A - high priority
+1764,Grooming-HEA-1764,2228.0,A,B,Fast,24.0,A,24.9,8.8,0.0,Keep - optimally placed
+1765,Grooming-HEA-1765,4651.0,B,B,Medium,50.9,B,60.3,20.1,0.0,Keep - optimally placed
+1766,Tools-AUT-1766,441.0,C,C,Medium,93.5,B,60.3,39.9,66.4,Relocate to Zone B - high priority
+1767,Supplements-HEA-1767,4968.0,A,C,Slow,34.9,C,110.3,11.8,0.0,Keep - low impact if moved
+1768,Pants-APP-1768,1336.0,D,C,Medium,172.7,B,60.3,78.3,224.8,Relocate to Zone B - high priority
+1769,PersonalCare-HEA-1769,676.0,A,A,Fast,16.2,A,24.9,8.8,0.0,Keep - optimally placed
+1770,Accessories-AUT-1770,1670.0,A,A,Fast,26.5,A,24.9,10.7,3.2,Keep - optimally placed
+1771,BoardGames-TOY-1771,3101.0,D,C,Slow,168.5,C,110.3,75.7,116.4,Relocate to Zone C - high priority
+1772,PersonalCare-HEA-1772,1204.0,C,C,Slow,96.2,C,110.3,41.2,0.0,Keep - optimally placed
+1773,PaperProducts-OFF-1773,1368.0,B,B,Medium,76.3,B,60.3,32.3,32.0,Keep - optimally placed
+1774,ActionFigures-TOY-1774,1198.0,D,C,Medium,143.6,B,60.3,64.2,166.6,Relocate to Zone B - high priority
+1775,Electronics-AUT-1775,194.0,D,C,Slow,215.4,C,110.3,98.2,210.2,Relocate to Zone C - high priority
+1776,Supplements-HEA-1776,2772.0,D,C,Medium,201.0,B,60.3,91.4,281.4,Relocate to Zone B - high priority
+1777,Supplements-HEA-1777,1109.0,B,A,Medium,76.7,B,60.3,38.4,32.8,Keep - optimally placed
+1778,FitnessGear-SPO-1778,3489.0,B,A,Fast,60.8,A,24.9,29.7,71.8,Relocate to Zone A - high priority
+1779,TeamSports-SPO-1779,1276.0,C,C,Medium,86.2,B,60.3,37.1,51.8,Relocate to Zone B - high priority
+1780,Accessories-ELE-1780,1382.0,C,B,Slow,128.5,C,110.3,57.5,36.4,Keep - optimally placed
+1781,BoardGames-TOY-1781,892.0,C,C,Slow,100.3,C,110.3,43.2,0.0,Keep - optimally placed
+1782,Electronics-AUT-1782,3596.0,C,B,Slow,121.6,C,110.3,54.7,22.6,Keep - optimally placed
+1783,Storage-HOM-1783,4062.0,D,C,Slow,177.3,C,110.3,79.9,134.0,Relocate to Zone C - high priority
+1784,Headphones-ELE-1784,3603.0,D,C,Slow,179.5,C,110.3,81.1,138.4,Relocate to Zone C - high priority
+1785,Headphones-ELE-1785,4394.0,D,C,Slow,175.0,C,110.3,78.8,129.4,Relocate to Zone C - high priority
+1786,Footwear-APP-1786,4699.0,C,C,Slow,110.1,C,110.3,48.1,0.0,Keep - optimally placed
+1787,SmallAppliances-HOM-1787,2118.0,A,B,Fast,32.5,A,24.9,14.5,15.2,Keep - optimally placed
+1788,Footwear-APP-1788,4650.0,B,A,Fast,49.5,A,24.9,32.7,49.2,Relocate to Zone A - high priority
+1789,Grooming-HEA-1789,2691.0,A,B,Fast,34.2,A,24.9,12.5,18.6,Keep - optimally placed
+1790,Electronics-AUT-1790,4985.0,D,B,Fast,182.4,A,24.9,83.6,315.0,Relocate to Zone A - high priority
+1791,Camping-SPO-1791,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1792,Grooming-HEA-1792,576.0,A,C,Medium,34.1,B,60.3,12.1,0.0,Keep - low impact if moved
+1793,Footwear-APP-1793,2661.0,A,B,Slow,34.7,C,110.3,13.4,0.0,Keep - low impact if moved
+1794,FitnessGear-SPO-1794,3410.0,B,C,Fast,41.0,A,24.9,15.2,32.2,Relocate to Zone A - high priority
+1795,Cables-ELE-1795,665.0,C,C,Slow,135.9,C,110.3,60.1,51.2,Keep - optimally placed
+1796,Tools-AUT-1796,2185.0,B,B,Fast,42.9,A,24.9,16.8,36.0,Relocate to Zone A - high priority
+1797,Tools-AUT-1797,4034.0,D,C,Slow,163.9,C,110.3,73.6,107.2,Relocate to Zone C - high priority
+1798,Grooming-HEA-1798,1064.0,C,C,Slow,125.5,C,110.3,55.1,30.4,Keep - optimally placed
+1799,Shirts-APP-1799,1743.0,C,C,Slow,107.0,C,110.3,47.0,0.0,Keep - optimally placed
+1800,PersonalCare-HEA-1800,2055.0,C,C,Slow,123.4,C,110.3,54.3,26.2,Keep - optimally placed
+1801,SmallAppliances-HOM-1801,1775.0,C,B,Medium,114.5,B,60.3,50.7,108.4,Relocate to Zone B - high priority
+1802,Accessories-AUT-1802,1454.0,B,B,Medium,46.7,B,60.3,18.2,0.0,Keep - optimally placed
+1803,Footwear-APP-1803,4149.0,C,C,Slow,114.6,C,110.3,50.2,8.6,Keep - optimally placed
+1804,FitnessGear-SPO-1804,3243.0,A,A,Medium,26.7,B,60.3,15.8,0.0,Keep - low impact if moved
+1805,Accessories-AUT-1805,3466.0,B,B,Fast,44.3,A,24.9,18.5,38.8,Relocate to Zone A - high priority
+1806,Stationery-OFF-1806,1829.0,C,C,Slow,134.8,C,110.3,59.6,49.0,Keep - optimally placed
+1807,PersonalCare-HEA-1807,1150.0,D,B,Slow,184.0,C,110.3,84.8,147.4,Relocate to Zone C - high priority
+1808,Puzzles-TOY-1808,2561.0,D,C,Medium,184.9,B,60.3,83.8,249.2,Relocate to Zone B - high priority
+1809,Grooming-HEA-1809,193.0,D,B,Medium,175.5,B,60.3,80.4,230.4,Relocate to Zone B - high priority
+1810,Puzzles-TOY-1810,2532.0,A,B,Fast,28.4,A,24.9,10.9,7.0,Keep - optimally placed
+1811,SmallAppliances-HOM-1811,3538.0,D,C,Medium,201.1,B,60.3,91.4,281.6,Relocate to Zone B - high priority
+1812,FitnessGear-SPO-1812,2762.0,A,B,Slow,11.7,C,110.3,1.9,0.0,Keep - low impact if moved
+1813,Skincare-HEA-1813,2001.0,A,A,Fast,39.2,A,24.9,16.3,28.6,Keep - optimally placed
+1814,Puzzles-TOY-1814,768.0,A,C,Medium,38.7,B,60.3,13.8,0.0,Keep - low impact if moved
+1815,PaperProducts-OFF-1815,1646.0,C,C,Medium,128.6,B,60.3,56.6,136.6,Relocate to Zone B - high priority
+1816,Grooming-HEA-1816,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1817,SmallAppliances-HOM-1817,1409.0,C,C,Slow,124.5,C,110.3,54.6,28.4,Keep - optimally placed
+1818,Organizers-OFF-1818,2978.0,D,C,Slow,161.7,C,110.3,72.4,102.8,Relocate to Zone C - high priority
+1819,Cables-ELE-1819,1710.0,D,C,Slow,151.9,C,110.3,67.9,83.2,Relocate to Zone C - high priority
+1820,Cables-ELE-1820,4852.0,D,C,Slow,162.6,C,110.3,73.1,104.6,Relocate to Zone C - high priority
+1821,PersonalCare-HEA-1821,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1822,Footwear-APP-1822,328.0,B,B,Fast,43.4,A,24.9,17.0,37.0,Relocate to Zone A - high priority
+1823,Jackets-APP-1823,1700.0,B,A,Fast,49.4,A,24.9,43.8,49.0,Relocate to Zone A - high priority
+1824,Footwear-APP-1824,1764.0,B,A,Fast,50.9,A,24.9,22.6,52.0,Relocate to Zone A - high priority
+1825,Jackets-APP-1825,516.0,D,C,Slow,148.8,C,110.3,66.3,77.0,Relocate to Zone C - high priority
+1826,Puzzles-TOY-1826,4693.0,B,B,Medium,69.8,B,60.3,30.3,19.0,Keep - optimally placed
+1827,Tools-AUT-1827,1621.0,A,A,Fast,18.9,A,24.9,9.7,0.0,Keep - optimally placed
+1828,PersonalCare-HEA-1828,2691.0,A,A,Fast,34.2,A,24.9,15.4,18.6,Keep - optimally placed
+1829,Stationery-OFF-1829,200.0,B,A,Fast,56.6,A,24.9,25.5,63.4,Relocate to Zone A - high priority
+1830,Cookware-HOM-1830,3072.0,C,B,Slow,128.0,C,110.3,58.2,35.4,Keep - optimally placed
+1831,Cookware-HOM-1831,2210.0,D,C,Medium,149.9,B,60.3,66.9,179.2,Relocate to Zone B - high priority
+1832,OutdoorToys-TOY-1832,2157.0,C,C,Slow,106.7,C,110.3,46.2,0.0,Keep - optimally placed
+1833,Shirts-APP-1833,2157.0,C,C,Slow,106.7,C,110.3,46.8,0.0,Keep - optimally placed
+1834,Accessories-ELE-1834,833.0,D,C,Slow,187.7,C,110.3,84.8,154.8,Relocate to Zone C - high priority
+1835,FitnessGear-SPO-1835,3581.0,B,A,Fast,53.2,A,24.9,94.8,56.6,Relocate to Zone A - high priority
+1836,Pants-APP-1836,3640.0,C,C,Slow,138.1,C,110.3,61.3,55.6,Keep - optimally placed
+1837,Footwear-APP-1837,2601.0,C,A,Fast,131.2,A,24.9,64.1,212.6,Relocate to Zone A - high priority
+1838,PersonalCare-HEA-1838,2455.0,D,B,Fast,169.7,A,24.9,78.0,289.6,Relocate to Zone A - high priority
+1839,Puzzles-TOY-1839,1581.0,D,C,Slow,191.6,C,110.3,87.2,162.6,Relocate to Zone C - high priority
+1840,Cables-ELE-1840,2621.0,D,C,Slow,199.6,C,110.3,90.6,178.6,Relocate to Zone C - high priority
+1841,Cycling-SPO-1841,3647.0,C,C,Slow,86.2,C,110.3,36.4,0.0,Keep - optimally placed
+1842,Printers-OFF-1842,1158.0,D,B,Slow,178.6,C,110.3,81.6,136.6,Relocate to Zone C - high priority
+1843,Printers-OFF-1843,732.0,B,B,Fast,44.9,A,24.9,18.7,40.0,Relocate to Zone A - high priority
+1844,TeamSports-SPO-1844,4919.0,A,A,Fast,26.7,A,24.9,19.6,3.6,Keep - optimally placed
+1845,TeamSports-SPO-1845,3475.0,D,C,Slow,148.1,C,110.3,66.1,75.6,Relocate to Zone C - high priority
+1846,ActionFigures-TOY-1846,2942.0,C,C,Slow,106.6,C,110.3,46.1,0.0,Keep - optimally placed
+1847,Printers-OFF-1847,607.0,D,C,Slow,185.1,C,110.3,83.7,149.6,Relocate to Zone C - high priority
+1848,Pants-APP-1848,4518.0,D,C,Slow,152.1,C,110.3,68.0,83.6,Relocate to Zone C - high priority
+1849,Puzzles-TOY-1849,785.0,A,B,Fast,12.3,A,24.9,3.1,0.0,Keep - optimally placed
+1850,Tools-AUT-1850,2853.0,D,C,Slow,213.3,C,110.3,97.2,206.0,Relocate to Zone C - high priority
+1851,Footwear-APP-1851,2898.0,C,C,Medium,91.1,B,60.3,39.2,61.6,Relocate to Zone B - high priority
+1852,PersonalCare-HEA-1852,3822.0,D,C,Slow,168.4,C,110.3,76.2,116.2,Relocate to Zone C - high priority
+1853,Accessories-ELE-1853,4760.0,C,C,Slow,138.8,C,110.3,61.7,57.0,Keep - optimally placed
+1854,Camping-SPO-1854,2018.0,A,B,Fast,34.4,A,24.9,12.4,19.0,Keep - optimally placed
+1855,Jackets-APP-1855,667.0,D,C,Medium,141.6,B,60.3,63.2,162.6,Relocate to Zone B - high priority
+1856,Footwear-APP-1856,4359.0,D,C,Slow,208.7,C,110.3,95.4,196.8,Relocate to Zone C - high priority
+1857,Chargers-ELE-1857,2353.0,C,B,Medium,129.3,B,60.3,57.7,138.0,Relocate to Zone B - high priority
+1858,TeamSports-SPO-1858,3414.0,C,C,Slow,106.8,C,110.3,46.4,0.0,Keep - optimally placed
+1859,Cables-ELE-1859,809.0,C,B,Medium,129.9,B,60.3,58.6,139.2,Relocate to Zone B - high priority
+1860,Chargers-ELE-1860,2027.0,A,A,Fast,18.2,A,24.9,10.8,0.0,Keep - optimally placed
+1861,PaperProducts-OFF-1861,210.0,B,B,Medium,45.6,B,60.3,18.6,0.0,Keep - optimally placed
+1862,Headphones-ELE-1862,1019.0,C,C,Medium,110.9,B,60.3,48.5,101.2,Relocate to Zone B - high priority
+1863,OutdoorToys-TOY-1863,2461.0,C,B,Slow,129.4,C,110.3,59.0,38.2,Keep - optimally placed
+1864,ActionFigures-TOY-1864,2968.0,A,B,Fast,21.9,A,24.9,8.1,0.0,Keep - optimally placed
+1865,BoardGames-TOY-1865,2060.0,D,C,Slow,208.8,C,110.3,95.2,197.0,Relocate to Zone C - high priority
+1866,Cycling-SPO-1866,2080.0,D,B,Medium,155.5,B,60.3,70.6,190.4,Relocate to Zone B - high priority
+1867,Jackets-APP-1867,3061.0,C,C,Medium,115.4,B,60.3,50.7,110.2,Relocate to Zone B - high priority
+1868,Footwear-APP-1868,2786.0,C,B,Fast,88.1,A,24.9,38.9,126.4,Relocate to Zone A - high priority
+1869,Printers-OFF-1869,4421.0,D,C,Slow,188.0,C,110.3,85.3,155.4,Relocate to Zone C - high priority
+1870,Camping-SPO-1870,1028.0,A,A,Fast,10.9,A,24.9,5.9,0.0,Keep - optimally placed
+1871,OutdoorToys-TOY-1871,1361.0,A,C,Medium,39.4,B,60.3,14.6,0.0,Keep - low impact if moved
+1872,Footwear-APP-1872,1652.0,D,C,Slow,188.6,C,110.3,85.5,156.6,Relocate to Zone C - high priority
+1873,Cables-ELE-1873,3377.0,B,C,Fast,58.6,A,24.9,23.4,67.4,Relocate to Zone A - high priority
+1874,OutdoorToys-TOY-1874,3040.0,D,C,Slow,200.1,C,110.3,90.9,179.6,Relocate to Zone C - high priority
+1875,Puzzles-TOY-1875,625.0,A,C,Slow,31.4,C,110.3,10.2,0.0,Keep - low impact if moved
+1876,Storage-HOM-1876,694.0,C,C,Slow,84.6,C,110.3,35.6,0.0,Keep - optimally placed
+1877,BoardGames-TOY-1877,471.0,C,C,Slow,119.8,C,110.3,52.7,19.0,Keep - optimally placed
+1878,Cookware-HOM-1878,386.0,C,C,Medium,100.5,B,60.3,43.7,80.4,Relocate to Zone B - high priority
+1879,Tools-AUT-1879,1125.0,D,C,Slow,154.0,C,110.3,69.3,87.4,Relocate to Zone C - high priority
+1880,Puzzles-TOY-1880,599.0,C,C,Medium,118.9,B,60.3,52.0,117.2,Relocate to Zone B - high priority
+1881,Electronics-AUT-1881,3695.0,C,B,Slow,90.1,C,110.3,38.7,0.0,Keep - optimally placed
+1882,ActionFigures-TOY-1882,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1883,BoardGames-TOY-1883,2728.0,C,C,Slow,107.0,C,110.3,46.4,0.0,Keep - optimally placed
+1884,Cookware-HOM-1884,2057.0,D,C,Slow,164.3,C,110.3,73.7,108.0,Relocate to Zone C - high priority
+1885,Decor-HOM-1885,232.0,C,C,Fast,131.2,A,24.9,58.5,212.6,Relocate to Zone A - high priority
+1886,Tools-AUT-1886,,,C,Medium,,B,60.3,,,Keep - low impact if moved
+1887,Accessories-ELE-1887,2776.0,A,C,Slow,10.6,C,110.3,0.5,0.0,Keep - low impact if moved
+1888,Pants-APP-1888,504.0,C,C,Medium,84.9,B,60.3,36.3,49.2,Relocate to Zone B - high priority
+1889,CarCare-AUT-1889,4485.0,D,C,Slow,194.8,C,110.3,88.4,169.0,Relocate to Zone C - high priority
+1890,PaperProducts-OFF-1890,3212.0,D,C,Slow,196.3,C,110.3,89.3,172.0,Relocate to Zone C - high priority
+1891,CarCare-AUT-1891,2233.0,A,C,Slow,36.7,C,110.3,12.8,0.0,Keep - low impact if moved
+1892,Chargers-ELE-1892,4411.0,B,A,Fast,76.9,A,24.9,34.3,104.0,Relocate to Zone A - high priority
+1893,Footwear-APP-1893,4462.0,A,B,Fast,37.3,A,24.9,14.6,24.8,Keep - optimally placed
+1894,TeamSports-SPO-1894,2075.0,C,A,Fast,98.7,A,24.9,66.8,147.6,Relocate to Zone A - high priority
+1895,Shirts-APP-1895,4179.0,C,C,Medium,90.5,B,60.3,39.2,60.4,Relocate to Zone B - high priority
+1896,Jackets-APP-1896,1504.0,A,C,Fast,28.6,A,24.9,9.5,7.4,Keep - optimally placed
+1897,Shirts-APP-1897,4414.0,A,A,Fast,20.8,A,24.9,11.8,0.0,Keep - optimally placed
+1898,Accessories-ELE-1898,1043.0,C,C,Slow,133.1,C,110.3,59.1,45.6,Keep - optimally placed
+1899,Pants-APP-1899,1717.0,A,C,Fast,32.3,A,24.9,11.2,14.8,Keep - optimally placed
+1900,BoardGames-TOY-1900,4245.0,C,C,Slow,137.6,C,110.3,61.3,54.6,Keep - optimally placed
+1901,Electronics-AUT-1901,208.0,C,C,Medium,129.8,B,60.3,57.8,139.0,Relocate to Zone B - high priority
+1902,Jackets-APP-1902,2124.0,D,C,Medium,214.8,B,60.3,97.8,309.0,Relocate to Zone B - high priority
+1903,CarCare-AUT-1903,2327.0,B,B,Fast,67.0,A,24.9,28.7,84.2,Relocate to Zone A - high priority
+1904,TeamSports-SPO-1904,903.0,A,A,Fast,12.5,A,24.9,16.4,0.0,Keep - optimally placed
+1905,FitnessGear-SPO-1905,2377.0,C,C,Slow,119.5,C,110.3,52.3,18.4,Keep - optimally placed
+1906,Decor-HOM-1906,2447.0,C,B,Fast,119.0,A,24.9,54.0,188.2,Relocate to Zone A - high priority
+1907,Grooming-HEA-1907,4891.0,D,C,Medium,170.1,B,60.3,76.6,219.6,Relocate to Zone B - high priority
+1908,CarCare-AUT-1908,3384.0,D,C,Medium,201.5,B,60.3,91.6,282.4,Relocate to Zone B - high priority
+1909,Electronics-AUT-1909,4008.0,C,B,Medium,120.8,B,60.3,54.2,121.0,Relocate to Zone B - high priority
+1910,Accessories-AUT-1910,4448.0,D,C,Medium,167.0,B,60.3,75.0,213.4,Relocate to Zone B - high priority
+1911,Headphones-ELE-1911,1145.0,D,C,Fast,179.9,A,24.9,81.4,310.0,Relocate to Zone A - high priority
+1912,Shirts-APP-1912,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1913,Storage-HOM-1913,4566.0,B,C,Fast,52.5,A,24.9,21.0,55.2,Relocate to Zone A - high priority
+1914,SmallAppliances-HOM-1914,236.0,A,C,Fast,35.3,A,24.9,12.4,20.8,Keep - optimally placed
+1915,Accessories-ELE-1915,1842.0,B,A,Medium,58.9,B,60.3,27.3,0.0,Keep - optimally placed
+1916,Skincare-HEA-1916,2586.0,C,B,Medium,96.9,B,60.3,42.6,73.2,Relocate to Zone B - high priority
+1917,Storage-HOM-1917,2491.0,A,C,Slow,25.8,C,110.3,7.7,0.0,Keep - low impact if moved
+1918,Cookware-HOM-1918,3334.0,C,C,Slow,105.3,C,110.3,45.7,0.0,Keep - optimally placed
+1919,Headphones-ELE-1919,2438.0,B,A,Fast,44.3,A,24.9,21.0,38.8,Relocate to Zone A - high priority
+1920,Printers-OFF-1920,3772.0,B,B,Fast,68.1,A,24.9,29.4,86.4,Relocate to Zone A - high priority
+1921,SmallAppliances-HOM-1921,4481.0,A,B,Fast,17.2,A,24.9,4.0,0.0,Keep - optimally placed
+1922,FitnessGear-SPO-1922,1695.0,C,C,Medium,90.9,B,60.3,39.6,61.2,Relocate to Zone B - high priority
+1923,OutdoorToys-TOY-1923,3100.0,C,C,Slow,113.2,C,110.3,49.6,5.8,Keep - optimally placed
+1924,Storage-HOM-1924,2155.0,B,B,Medium,47.6,B,60.3,18.5,0.0,Keep - optimally placed
+1925,Headphones-ELE-1925,3580.0,A,B,Slow,21.7,C,110.3,7.2,0.0,Keep - low impact if moved
+1926,Cables-ELE-1926,4593.0,D,C,Slow,218.7,C,110.3,99.7,216.8,Relocate to Zone C - high priority
+1927,Grooming-HEA-1927,570.0,D,A,Fast,170.4,A,24.9,85.2,291.0,Relocate to Zone A - high priority
+1928,Puzzles-TOY-1928,2250.0,D,C,Slow,193.9,C,110.3,87.9,167.2,Relocate to Zone C - high priority
+1929,PaperProducts-OFF-1929,975.0,B,C,Fast,79.4,A,24.9,33.6,109.0,Relocate to Zone A - high priority
+1930,PaperProducts-OFF-1930,,,C,Slow,,C,110.3,,,Keep - low impact if moved
+1931,Supplements-HEA-1931,1226.0,C,C,Medium,122.6,B,60.3,54.4,124.6,Relocate to Zone B - high priority
+1932,PersonalCare-HEA-1932,1662.0,C,C,Slow,86.7,C,110.3,36.8,0.0,Keep - optimally placed
+1933,Camping-SPO-1933,1681.0,C,C,Slow,107.4,C,110.3,46.6,0.0,Keep - optimally placed
+1934,Accessories-AUT-1934,3558.0,C,A,Fast,107.3,A,24.9,61.6,164.8,Relocate to Zone A - high priority
+1935,Puzzles-TOY-1935,3670.0,D,C,Slow,185.7,C,110.3,84.3,150.8,Relocate to Zone C - high priority
+1936,Cycling-SPO-1936,4120.0,D,C,Medium,150.3,B,60.3,67.3,180.0,Relocate to Zone B - high priority
+1937,SmallAppliances-HOM-1937,1336.0,D,C,Medium,172.7,B,60.3,78.2,224.8,Relocate to Zone B - high priority
+1938,Printers-OFF-1938,611.0,A,C,Slow,20.7,C,110.3,5.1,0.0,Keep - low impact if moved
+1939,Camping-SPO-1939,4129.0,D,C,Slow,165.7,C,110.3,74.6,110.8,Relocate to Zone C - high priority
+1940,Storage-HOM-1940,584.0,D,C,Slow,214.2,C,110.3,97.8,207.8,Relocate to Zone C - high priority
+1941,Shirts-APP-1941,1889.0,A,C,Fast,37.6,A,24.9,13.4,25.4,Keep - optimally placed
+1942,Storage-HOM-1942,2849.0,A,B,Fast,20.0,A,24.9,7.3,0.0,Keep - optimally placed
+1943,Puzzles-TOY-1943,347.0,A,C,Slow,32.8,C,110.3,10.8,0.0,Keep - low impact if moved
+1944,TeamSports-SPO-1944,2376.0,A,B,Fast,29.1,A,24.9,10.0,8.4,Keep - optimally placed
+1945,CarCare-AUT-1945,3798.0,C,C,Medium,95.5,B,60.3,40.8,70.4,Relocate to Zone B - high priority
+1946,Puzzles-TOY-1946,4805.0,C,C,Medium,115.8,B,60.3,50.8,111.0,Relocate to Zone B - high priority
+1947,Decor-HOM-1947,2340.0,C,C,Slow,109.8,C,110.3,48.2,0.0,Keep - optimally placed
+1948,BoardGames-TOY-1948,1074.0,C,C,Medium,116.6,B,60.3,50.8,112.6,Relocate to Zone B - high priority
+1949,OutdoorToys-TOY-1949,2258.0,A,C,Medium,20.3,B,60.3,5.2,0.0,Keep - low impact if moved
+1950,Pants-APP-1950,1154.0,A,C,Slow,21.8,C,110.3,5.7,0.0,Keep - low impact if moved
+1951,Tools-AUT-1951,4665.0,B,A,Fast,42.1,A,24.9,40.8,34.4,Relocate to Zone A - high priority
+1952,Electronics-AUT-1952,4711.0,B,B,Medium,75.6,B,60.3,32.5,30.6,Keep - optimally placed
+1953,FitnessGear-SPO-1953,3936.0,C,C,Medium,114.1,B,60.3,49.9,107.6,Relocate to Zone B - high priority
+1954,Decor-HOM-1954,97.0,D,C,Slow,161.8,C,110.3,72.5,103.0,Relocate to Zone C - high priority
+1955,Camping-SPO-1955,707.0,D,C,Slow,141.8,C,110.3,62.9,63.0,Relocate to Zone C - high priority
+1956,Grooming-HEA-1956,1991.0,D,C,Slow,174.8,C,110.3,78.7,129.0,Relocate to Zone C - high priority
+1957,Skincare-HEA-1957,3104.0,A,B,Medium,30.1,B,60.3,10.4,0.0,Keep - low impact if moved
+1958,Storage-HOM-1958,2497.0,A,B,Medium,30.2,B,60.3,11.8,0.0,Keep - low impact if moved
+1959,Headphones-ELE-1959,193.0,D,C,Medium,175.5,B,60.3,79.1,230.4,Relocate to Zone B - high priority
+1960,TeamSports-SPO-1960,527.0,C,C,Medium,119.7,B,60.3,52.7,118.8,Relocate to Zone B - high priority
+1961,Electronics-AUT-1961,3095.0,C,C,Slow,123.3,C,110.3,54.3,26.0,Keep - optimally placed
+1962,TeamSports-SPO-1962,2514.0,A,B,Medium,19.5,B,60.3,5.3,0.0,Keep - low impact if moved
+1963,Grooming-HEA-1963,1876.0,C,C,Medium,102.1,B,60.3,43.9,83.6,Relocate to Zone B - high priority
+1964,PersonalCare-HEA-1964,1588.0,A,A,Fast,14.7,A,24.9,8.9,0.0,Keep - optimally placed
+1965,Puzzles-TOY-1965,931.0,A,B,Medium,14.2,B,60.3,3.1,0.0,Keep - low impact if moved
+1966,Cycling-SPO-1966,2661.0,A,A,Fast,34.7,A,24.9,17.8,19.6,Keep - optimally placed
+1967,TeamSports-SPO-1967,1933.0,C,C,Medium,112.6,B,60.3,49.3,104.6,Relocate to Zone B - high priority
+1968,PersonalCare-HEA-1968,1529.0,B,B,Fast,62.5,A,24.9,25.6,75.2,Relocate to Zone A - high priority
+1969,Decor-HOM-1969,1906.0,A,B,Fast,19.5,A,24.9,5.7,0.0,Keep - optimally placed
+1970,Accessories-AUT-1970,1065.0,B,B,Medium,68.8,B,60.3,29.3,17.0,Keep - optimally placed
+1971,Printers-OFF-1971,7.0,D,C,Slow,195.2,C,110.3,88.5,169.8,Relocate to Zone C - high priority
+1972,Puzzles-TOY-1972,2293.0,A,A,Fast,35.2,A,24.9,81.0,20.6,Keep - optimally placed
+1973,Decor-HOM-1973,2733.0,A,A,Fast,16.8,A,24.9,7.9,0.0,Keep - optimally placed
+1974,Electronics-AUT-1974,3094.0,D,C,Slow,187.6,C,110.3,85.0,154.6,Relocate to Zone C - high priority
+1975,Footwear-APP-1975,153.0,D,C,Slow,204.0,C,110.3,93.1,187.4,Relocate to Zone C - high priority
+1976,Cables-ELE-1976,517.0,D,C,Slow,194.5,C,110.3,88.4,168.4,Relocate to Zone C - high priority
+1977,Tools-AUT-1977,1154.0,A,A,Fast,21.8,A,24.9,9.1,0.0,Keep - optimally placed
+1978,Cookware-HOM-1978,2241.0,D,B,Medium,178.3,B,60.3,81.7,236.0,Relocate to Zone B - high priority
+1979,Storage-HOM-1979,2604.0,D,C,Slow,157.8,C,110.3,70.7,95.0,Relocate to Zone C - high priority
+1980,FitnessGear-SPO-1980,741.0,D,C,Slow,217.5,C,110.3,99.0,214.4,Relocate to Zone C - high priority
+1981,Puzzles-TOY-1981,4951.0,C,C,Slow,86.8,C,110.3,36.8,0.0,Keep - optimally placed
+1982,Footwear-APP-1982,4098.0,A,C,Slow,18.0,C,110.3,3.8,0.0,Keep - low impact if moved
+1983,Puzzles-TOY-1983,1194.0,D,C,Slow,204.0,C,110.3,92.6,187.4,Relocate to Zone C - high priority
+1984,Camping-SPO-1984,2542.0,A,B,Fast,26.5,A,24.9,8.6,3.2,Keep - optimally placed
+1985,Tools-AUT-1985,4591.0,C,B,Fast,130.7,A,24.9,58.9,211.6,Relocate to Zone A - high priority
+1986,PersonalCare-HEA-1986,1117.0,C,C,Medium,133.4,B,60.3,59.2,146.2,Relocate to Zone B - high priority
+1987,ActionFigures-TOY-1987,2401.0,A,B,Fast,26.8,A,24.9,8.6,3.8,Keep - optimally placed
+1988,FitnessGear-SPO-1988,3848.0,C,C,Slow,85.8,C,110.3,36.2,0.0,Keep - optimally placed
+1989,Electronics-AUT-1989,4022.0,D,C,Slow,170.2,C,110.3,76.7,119.8,Relocate to Zone C - high priority
+1990,Organizers-OFF-1990,671.0,D,B,Slow,157.9,C,110.3,71.6,95.2,Relocate to Zone C - high priority
+1991,Chargers-ELE-1991,4807.0,D,C,Slow,218.7,C,110.3,100.0,216.8,Relocate to Zone C - high priority
+1992,CarCare-AUT-1992,3749.0,A,C,Medium,19.5,B,60.3,4.8,0.0,Keep - low impact if moved
+1993,Electronics-AUT-1993,75.0,D,C,Medium,173.7,B,60.3,78.2,226.8,Relocate to Zone B - high priority
+1994,Stationery-OFF-1994,111.0,D,B,Medium,180.2,B,60.3,82.1,239.8,Relocate to Zone B - high priority
+1995,Tools-AUT-1995,3183.0,A,B,Fast,21.0,A,24.9,7.7,0.0,Keep - optimally placed
+1996,Camping-SPO-1996,2802.0,A,C,Fast,11.3,A,24.9,1.0,0.0,Keep - optimally placed
+1997,Accessories-ELE-1997,2015.0,C,C,Slow,98.2,C,110.3,42.1,0.0,Keep - optimally placed
+1998,Cookware-HOM-1998,1087.0,D,B,Medium,155.7,B,60.3,72.2,190.8,Relocate to Zone B - high priority
+1999,ActionFigures-TOY-1999,2410.0,C,C,Slow,95.2,C,110.3,40.6,0.0,Keep - optimally placed
+2000,Pants-APP-2000,1221.0,D,C,Fast,156.4,A,24.9,70.3,263.0,Relocate to Zone A - high priority

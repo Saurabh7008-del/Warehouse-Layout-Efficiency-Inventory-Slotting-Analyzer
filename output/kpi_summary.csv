@@ -1,0 +1,16 @@
+KPI,Value
+Average Picking Time (min),4.83
+Average Travel Distance per Order (m),365.77
+Lines Picked per Hour,12.43
+Order Fulfillment Cycle Time (min),18.59
+Warehouse Space Utilization (%),89.22
+Empty Slot Ratio (%),21.82
+"Inventory Turnover (annualized, approx.)",0.34
+Fast-Moving Product (%),33.0
+Slow-Moving Product (%),39.95
+Pick Accuracy (%),98.9
+Average Picks per Order,2.12
+High-Demand Products in Poor Locations (count),190.0
+Slotting Efficiency Score (0-100),66.01
+Average Distance from Dispatch (m),104.67
+Potential Travel Distance Reduction (%),52.16

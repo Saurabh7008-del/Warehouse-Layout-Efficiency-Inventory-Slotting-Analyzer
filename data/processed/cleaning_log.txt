@@ -1,0 +1,41 @@
+Injected controlled messiness (nulls, duplicates, casing) for a realistic cleaning demo.
+
+--- Missing Value Treatment ---
+fact_inventory: 180 missing values found
+  -> filled 'stock_quantity' with median (249.00)
+  -> filled 'inventory_value' with median (2059.86)
+fact_orders: 120 missing values found
+  -> filled 'order_cycle_time' with median (18.20)
+fact_picking_activity: 186 missing values found
+  -> filled 'pick_accuracy' with median (99.00)
+
+--- Duplicate Removal ---
+fact_orders: removed 25 duplicate row(s) on 'order_id'
+fact_picking_activity: removed 25 duplicate row(s) on 'pick_id'
+
+--- Data Type Correction ---
+Converted date/time columns and enforced integer types on count fields.
+
+--- Categorical Standardization ---
+Standardized category / sub_category text (trimmed whitespace, title case).
+
+--- Invalid Value Handling ---
+fact_inventory: dropped 0 rows with negative stock_quantity
+fact_picking_activity: clipped pick_accuracy to a valid 0-100 range
+
+--- Outlier Handling (IQR capping) ---
+fact_picking_activity.picking_time_minutes: capped 38 extreme outlier(s) at 3x IQR bounds
+fact_picking_activity.travel_distance_meters: capped 0 extreme outlier(s) at 3x IQR bounds
+fact_orders.order_cycle_time: capped 6 extreme outlier(s) at 3x IQR bounds
+
+--- Relationship Validation ---
+fact_inventory.product_id -> dim_product.product_id: 0 orphan rows [OK]
+fact_inventory.location_id -> dim_location.location_id: 0 orphan rows [OK]
+fact_orders.picker_id -> dim_picker.picker_id: 0 orphan rows [OK]
+fact_order_items.order_id -> fact_orders.order_id: 0 orphan rows [OK]
+fact_order_items.product_id -> dim_product.product_id: 0 orphan rows [OK]
+fact_picking_activity.order_id -> fact_orders.order_id: 0 orphan rows [OK]
+fact_picking_activity.product_id -> dim_product.product_id: 0 orphan rows [OK]
+fact_picking_activity.location_id -> dim_location.location_id: 0 orphan rows [OK]
+
+Overall referential integrity: PASSED

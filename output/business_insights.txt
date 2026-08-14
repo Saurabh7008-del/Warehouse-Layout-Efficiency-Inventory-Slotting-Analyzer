@@ -1,0 +1,55 @@
+
+WAREHOUSE LAYOUT EFFICIENCY & INVENTORY SLOTTING - BUSINESS INSIGHTS
+======================================================================
+Generated from the cleaned, analyzed dataset. All figures below are
+calculated directly from the project's generated data (no invented numbers).
+
+1. FINDING: Zone D has the highest average travel distance
+   METRIC: 399.4 m per pick vs. 56.6 m in Zone A (best)
+   BUSINESS IMPACT: Every pick from Zone D costs pickers significantly
+   more travel time, compounding across thousands of daily picks.
+   RECOMMENDED ACTION: Prioritize re-slotting fast-moving SKUs currently
+   sitting in Zone D into closer zones.
+
+2. FINDING: 180 fast-moving products are stored in distant zones (C/D)
+   METRIC: These products account for 41155 m of combined
+   estimated round-trip travel reduction if relocated.
+   BUSINESS IMPACT: High-frequency SKUs in poor locations are the single
+   biggest driver of avoidable picker travel.
+   RECOMMENDED ACTION: Relocate these to Zone A/B as the top slotting priority.
+
+3. FINDING: 118 slow-moving products currently occupy prime Zone A space
+   METRIC: This is prime, high-value storage being used inefficiently.
+   BUSINESS IMPACT: Prime slots held by slow movers block faster-moving
+   products from using that space, indirectly increasing overall travel.
+   RECOMMENDED ACTION: Swap these slow movers to Zone C, freeing Zone A
+   for genuinely fast-moving SKUs.
+
+4. FINDING: Overall potential travel distance reduction is 52.2%
+   METRIC: Based on relocating products to their ideal zone by velocity class.
+   BUSINESS IMPACT: A double-digit reduction in travel distance directly
+   translates into more picks per labor hour.
+   RECOMMENDED ACTION: Implement the 1063 high-priority
+   relocations identified in output/slotting_recommendations.csv first, as
+   they carry the largest individual travel-reduction impact.
+
+5. FINDING: The Morning shift has the highest average picking time
+   METRIC: 4.95 minutes per pick on that shift.
+   BUSINESS IMPACT: Uneven performance across shifts may point to staffing
+   mix, training gaps, or layout familiarity issues.
+   RECOMMENDED ACTION: Review staffing/experience mix on the Morning
+   shift and consider targeted training or experienced-picker pairing.
+
+6. FINDING: Warehouse space utilization averages 89.2%
+   METRIC: Empty slot ratio stands at 21.8%.
+   BUSINESS IMPACT: Underused storage capacity represents an opportunity to
+   consolidate and free up floor space or reduce facility footprint.
+   RECOMMENDED ACTION: Consolidate low-utilization locations and reassign
+   freed slots to high-velocity products identified above.
+
+7. FINDING: Pick accuracy averages 98.9%
+   METRIC: Accuracy is measured across 62,065 picking events.
+   BUSINESS IMPACT: Even small accuracy drops compound into returns,
+   re-picks, and customer dissatisfaction at scale.
+   RECOMMENDED ACTION: Monitor picks with high travel distance, which show
+   a measurable correlation with lower accuracy in this dataset.

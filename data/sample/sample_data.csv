@@ -1,0 +1,51 @@
+product_id,product_name,category,sub_category,unit_cost,unit_weight,demand_frequency,abc_class,velocity_class
+1,Accessories-ELE-0001,Electronics,Accessories,8.16,6.96,58,A,Fast
+2,Decor-HOM-0002,Home & Kitchen,Decor,6.28,1.55,34,B,Fast
+3,Tools-AUT-0003,Automotive,Tools,25.98,1.19,1,C,Slow
+4,FitnessGear-SPO-0004,Sports & Outdoors,Fitness Gear,7.64,3.74,61,A,Fast
+5,Skincare-HEA-0005,Health & Beauty,Skincare,4.09,0.43,2,C,Slow
+6,Camping-SPO-0006,Sports & Outdoors,Camping,20.62,0.17,22,B,Medium
+7,Organizers-OFF-0007,Office Supplies,Organizers,14.52,4.67,3,C,Medium
+8,BoardGames-TOY-0008,Toys & Games,Board Games,7.29,0.78,2,C,Slow
+9,Printers-OFF-0009,Office Supplies,Printers,6.96,3.59,33,B,Medium
+10,Organizers-OFF-0010,Office Supplies,Organizers,4.0,1.72,11,C,Fast
+11,Puzzles-TOY-0011,Toys & Games,Puzzles,20.6,0.58,18,B,Slow
+12,PersonalCare-HEA-0012,Health & Beauty,Personal Care,6.96,2.85,10,C,Slow
+13,Pants-APP-0013,Apparel,Pants,4.62,1.14,2,C,Slow
+14,Camping-SPO-0014,Sports & Outdoors,Camping,2.76,0.63,30,B,Medium
+15,Cycling-SPO-0015,Sports & Outdoors,Cycling,14.76,0.64,44,B,Fast
+16,PersonalCare-HEA-0016,Health & Beauty,Personal Care,6.0,0.35,2,C,Slow
+17,ActionFigures-TOY-0017,Toys & Games,Action Figures,1.5,2.37,8,C,Slow
+18,Organizers-OFF-0018,Office Supplies,Organizers,2.99,0.71,15,C,Slow
+19,Cookware-HOM-0019,Home & Kitchen,Cookware,7.9,1.6,18,B,Medium
+20,Electronics-AUT-0020,Automotive,Electronics,8.12,1.4,17,C,Medium
+21,Stationery-OFF-0021,Office Supplies,Stationery,7.82,0.71,25,B,Medium
+22,Jackets-APP-0022,Apparel,Jackets,6.8,0.42,175,A,Fast
+23,PersonalCare-HEA-0023,Health & Beauty,Personal Care,2.28,16.12,9,C,Medium
+24,OutdoorToys-TOY-0024,Toys & Games,Outdoor Toys,4.16,1.58,15,C,Fast
+25,CarCare-AUT-0025,Automotive,Car Care,32.58,8.51,26,B,Fast
+26,Decor-HOM-0026,Home & Kitchen,Decor,28.11,4.7,17,B,Medium
+27,FitnessGear-SPO-0027,Sports & Outdoors,Fitness Gear,17.78,1.23,9,C,Slow
+28,Shirts-APP-0028,Apparel,Shirts,16.27,1.94,19,B,Fast
+29,Jackets-APP-0029,Apparel,Jackets,24.65,1.89,21,B,Fast
+30,CarCare-AUT-0030,Automotive,Car Care,3.25,8.67,17,C,Medium
+31,PersonalCare-HEA-0031,Health & Beauty,Personal Care,10.31,3.48,4,C,Slow
+32,SmallAppliances-HOM-0032,Home & Kitchen,Small Appliances,3.25,0.8,13,C,Medium
+33,Printers-OFF-0033,Office Supplies,Printers,3.31,2.26,65,A,Medium
+34,Organizers-OFF-0034,Office Supplies,Organizers,14.41,3.4,58,A,Fast
+35,Cables-ELE-0035,Electronics,Cables,25.71,0.57,32,B,Fast
+36,Decor-HOM-0036,Home & Kitchen,Decor,8.22,2.57,25,B,Fast
+37,PaperProducts-OFF-0037,Office Supplies,Paper Products,51.88,5.53,3,C,Slow
+38,Jackets-APP-0038,Apparel,Jackets,12.33,0.76,11,C,Fast
+39,Skincare-HEA-0039,Health & Beauty,Skincare,4.59,0.86,3,C,Medium
+40,Printers-OFF-0040,Office Supplies,Printers,3.36,4.69,43,B,Fast
+41,PersonalCare-HEA-0041,Health & Beauty,Personal Care,27.61,1.2,6,C,Slow
+42,Tools-AUT-0042,Automotive,Tools,11.34,0.68,34,B,Medium
+43,Accessories-AUT-0043,Automotive,Accessories,19.61,3.65,43,B,Fast
+44,Printers-OFF-0044,Office Supplies,Printers,1.5,2.77,69,A,Fast
+45,Skincare-HEA-0045,Health & Beauty,Skincare,12.74,1.79,32,B,Fast
+46,Footwear-APP-0046,Apparel,Footwear,5.98,4.54,16,C,Medium
+47,Storage-HOM-0047,Home & Kitchen,Storage,2.48,4.84,18,B,Fast
+48,Accessories-ELE-0048,Electronics,Accessories,9.37,1.53,7,C,Slow
+49,Supplements-HEA-0049,Health & Beauty,Supplements,29.72,9.75,4,C,Slow
+50,Printers-OFF-0050,Office Supplies,Printers,96.18,6.86,3,C,Slow

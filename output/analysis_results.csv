@@ -1,0 +1,5 @@
+zone,avg_picking_time,avg_travel_distance,pick_accuracy,total_picks
+A,3.22,56.56,99.31,20659
+B,4.28,132.79,99.14,19934
+C,5.73,236.91,98.76,10329
+D,7.96,399.41,97.82,11143
