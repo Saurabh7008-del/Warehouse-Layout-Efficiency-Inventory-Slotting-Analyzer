@@ -47,10 +47,7 @@ the ground up.
 ## . Dataset
 
 The project generates a **200,000-record synthetic warehouse dataset**
-locally using the included Python data-generation pipeline. Large generated
-CSV files are excluded from GitHub to keep the repository lightweight — a
-small representative sample is provided in `data/sample/` so you can inspect
-the structure without running anything.
+locally using the included Python data-generation pipeline. 
 
 | Table | Records |
 |---|---:|
@@ -98,7 +95,6 @@ erDiagram
 - **Matplotlib / Seaborn** — chart generation
 - **MySQL** — relational storage and business SQL analytics
 - **Power BI** — interactive 3-page executive dashboard
-- **Git / GitHub** — version control and portfolio hosting
 
 ## 8. Project Architecture
 
