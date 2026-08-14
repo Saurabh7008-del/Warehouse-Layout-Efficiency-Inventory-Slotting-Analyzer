@@ -14,7 +14,7 @@ a 3-page Power BI dashboard.
 
 ---
 
-## 1. Project Overview
+## . Project Overview
 
 This project simulates a mid-size distribution operation across 5 warehouses
 and answers a question every warehouse operations team cares about: **is
@@ -25,7 +25,7 @@ It walks through the full analytics lifecycle: synthetic data generation →
 data cleaning → KPI analysis → rule-based inventory slotting → SQL analytics
 → Power BI dashboarding → business recommendations.
 
-## 2. Business Problem
+## . Business Problem
 
 Warehouses lose significant labor time when high-demand products are stored
 far from the dispatch area, when slow-moving products occupy prime storage
@@ -34,7 +34,7 @@ invisible without structured analysis of picking activity, inventory
 placement, and travel distance data. This project builds that analysis from
 the ground up.
 
-## 3. Objectives
+## . Objectives
 
 - Quantify warehouse efficiency using picking, travel, and space-utilization KPIs
 - Classify products by demand (ABC analysis) and movement velocity
@@ -44,20 +44,7 @@ the ground up.
 - Present findings through SQL analytics and an interactive Power BI dashboard
 - Translate findings into concrete, explainable business recommendations
 
-## 4. Key Questions
-
-1. Which warehouse zones are inefficient?
-2. Which products cause excessive picker travel?
-3. Which high-demand products are stored far from dispatch?
-4. Which locations have poor space utilization?
-5. Which products should be relocated?
-6. How much travel distance can potentially be reduced?
-7. Which products should occupy prime locations?
-8. Which zones have poor picking performance?
-9. Which pickers have high picking time?
-10. What are the biggest warehouse improvement opportunities?
-
-## 5. Dataset
+## . Dataset
 
 The project generates a **200,000-record synthetic warehouse dataset**
 locally using the included Python data-generation pipeline. Large generated
@@ -85,7 +72,7 @@ placed far from dispatch, a portion of slow-moving products occupying prime
 space) so the analysis has genuine, discoverable findings rather than
 manufactured conclusions.
 
-## 6. Data Model
+## . Data Model
 
 ```mermaid
 erDiagram
@@ -104,7 +91,7 @@ erDiagram
     fact_orders ||--o{ fact_picking_activity : generates
 ```
 
-## 7. Tools & Technologies
+## . Tools & Technologies
 
 - **Python** — data generation, cleaning, KPI analysis, charting
 - **Pandas / NumPy** — data manipulation and realistic synthetic distributions
@@ -149,7 +136,7 @@ category casing) into the raw data before cleaning it — so the pipeline's
 output (`data/processed/cleaning_log.txt`) shows real detection and treatment
 counts rather than an empty, unconvincing log.
 
-## 10. KPI Analysis
+## . KPI Analysis
 
 Fifteen KPIs are calculated in `python/analysis.py` and saved to
 `output/kpi_summary.csv`:
@@ -172,7 +159,7 @@ Fifteen KPIs are calculated in `python/analysis.py` and saved to
 | Average Distance from Dispatch | Mean travel distance across all storage locations |
 | Potential Travel Distance Reduction % | Estimated travel savings if products were optimally slotted |
 
-## 11. Inventory Slotting Methodology
+## . Inventory Slotting Methodology
 
 The slotting model is intentionally rule-based and transparent (no machine
 learning) so every recommendation can be explained in one sentence:
@@ -197,8 +184,7 @@ learning) so every recommendation can be explained in one sentence:
 Output: `output/slotting_recommendations.csv` — one row per product with
 current location, current zone, ABC/velocity class, slotting score,
 recommended zone, and estimated travel-distance reduction.
-
-## 12. Power BI Dashboard
+## . Power BI Dashboard
 
 See [`powerbi/README.md`](powerbi/README.md) for full build instructions and
 DAX measures. Screenshots go here once captured:
@@ -209,14 +195,8 @@ DAX measures. Screenshots go here once captured:
 
 ![Inventory Slotting](powerbi/screenshots/inventory_slotting.png)
 
-## 13. Key Insights
 
-Actual, data-derived insights are generated automatically by
-`python/analysis.py` and saved to `output/business_insights.txt`. Each
-insight includes a finding, the supporting metric, the business impact, and a
-recommended action — nothing in that file is hand-written or invented.
-
-## 14. Business Recommendations
+## . Business Recommendations
 
 Based on the generated insights, the highest-leverage actions are:
 
@@ -230,65 +210,17 @@ Based on the generated insights, the highest-leverage actions are:
 
 (Exact figures for your generated dataset run are in `output/business_insights.txt`.)
 
-## 15. How to Run
-
-```bash
-# 1. Clone the repository
-git clone <your-repo-url>
-cd warehouse-layout-efficiency-analyzer
-
-# 2. Install dependencies
-pip install -r requirements.txt
-
-# 3. Generate the 200,000-record dataset
-python python/generate_data.py
-
-# 4. Clean the data
-python python/data_cleaning.py
-
-# 5. Run the full KPI / slotting / chart analysis
-python python/analysis.py
-```
-
-All outputs land in `data/processed/` and `output/` (KPIs, slotting
-recommendations, charts, and business insights).
-
-## 16. MySQL Setup
-
-```bash
-# 1. Log into MySQL and create the schema
-mysql -u root -p < sql/schema.sql
-
-# 2. Load the generated CSVs (update file paths in load_data.sql
-#    to your local absolute path if needed)
-mysql --local-infile=1 -u root -p warehouse_analytics < sql/load_data.sql
-
-# 3. Run the business analysis queries
-mysql -u root -p warehouse_analytics < sql/analysis_queries.sql
-```
-
-If `LOAD DATA LOCAL INFILE` is blocked by your MySQL server, run:
-`SET GLOBAL local_infile = 1;` as a privileged user first.
-
-## 17. Power BI Setup
-
-1. Open Power BI Desktop.
-2. Connect to `data/processed/*.csv` (or the MySQL database after loading).
-3. Follow [`powerbi/README.md`](powerbi/README.md) for relationships, DAX
-   measures, and the exact layout for all 3 dashboard pages.
-4. Export screenshots into `powerbi/screenshots/`.
-
-## 18. Project Structure
+## . Project Structure
 
 ```text
 warehouse-layout-efficiency-analyzer/
 │
 ├── data/
-│   ├── raw/                # generated locally, gitignored
+│   ├── raw/                
 │   │   └── .gitkeep
-│   ├── processed/          # generated locally, gitignored
+│   ├── processed/          
 │   │   └── .gitkeep
-│   └── sample/              # small tracked samples for GitHub visitors
+│   └── sample/              
 │       ├── sample_data.csv
 │       └── <table>_sample.csv (one per table)
 │
@@ -317,10 +249,9 @@ warehouse-layout-efficiency-analyzer/
 ├── .gitignore
 ├── README.md
 ├── requirements.txt
-└── LICENSE
 ```
 
-## 19. Future Improvements
+## . Future Improvements
 
 - Add a simple picker-routing simulation to estimate actual walking paths
   rather than straight-line distance-from-dispatch
@@ -330,23 +261,7 @@ warehouse-layout-efficiency-analyzer/
 
 ---
 
-## GitHub Setup Guide
 
-To upload this project to your own GitHub account:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit"
-git branch -M main
-git remote add origin YOUR_GITHUB_REPOSITORY_URL
-git push -u origin main
-```
-
-Replace `YOUR_GITHUB_REPOSITORY_URL` with your own repository's URL (e.g.
-`https://github.com/your-username/warehouse-layout-efficiency-analyzer.git`).
-
-**Recommended repository name:** `warehouse-layout-efficiency-analyzer`
 
 **Recommended repository description:**
 > End-to-end warehouse analytics project using Python, MySQL and Power BI to analyze warehouse efficiency, inventory placement, picker performance and inventory slotting opportunities.
@@ -357,97 +272,6 @@ Replace `YOUR_GITHUB_REPOSITORY_URL` with your own repository's URL (e.g.
 `inventory-analysis`
 
 ---
-
-## Resume Bullet Points
-
-- Built an end-to-end warehouse analytics pipeline in Python (Pandas, NumPy)
-  processing a 200,000-record synthetic dataset across 9 relational tables,
-  including automated data cleaning and referential-integrity validation.
-- Designed a MySQL schema and 20 business-focused SQL queries (joins, CTEs,
-  window functions, subqueries) to analyze picker performance, warehouse
-  space utilization, and order fulfillment cycle time.
-- Developed a transparent, rule-based ABC/velocity inventory slotting model
-  and a 3-page Power BI dashboard translating warehouse KPIs into
-  actionable relocation recommendations for inventory analysts.
-
-## Interview Preparation
-
-**1. Why this project?**
-It's a realistic operations-analytics scenario — inventory slotting and
-warehouse efficiency are common problems in supply chain / logistics roles,
-and the project demonstrates the full analytics lifecycle end-to-end.
-
-**2. Why synthetic data?**
-Real warehouse operations data is proprietary and rarely public at this
-scale. Generating it lets me control realistic relationships (Pareto demand,
-zone-based travel) while keeping every number in the analysis fully
-explainable and reproducible.
-
-**3. Why 200,000 records?**
-It's large enough to be realistic and to require efficient Pandas/SQL
-techniques (not just Excel-scale data), but small enough to run quickly on a
-laptop without needing distributed tooling.
-
-**4. How did you clean the data?**
-I detected and treated missing values (median for numeric fields, "Unknown"
-for categorical), removed duplicates on primary keys, standardized
-categorical text, corrected data types (especially dates), capped outliers
-using an IQR-based rule, and validated every foreign-key relationship.
-
-**5. How did you calculate ABC classification?**
-Products are ranked by demand frequency, then split by cumulative share of
-total demand: the top ~70% of cumulative demand is A, the next ~20% is B, and
-the remaining ~10% is C — the standard Pareto-based ABC approach.
-
-**6. How does slotting work?**
-Each product's normalized demand/pick-frequency signal is compared to its
-normalized storage distance from dispatch. A high score means placement
-matches demand; a low score flags a mismatch. Each product's current zone is
-then compared to an "ideal" zone based on its velocity class to generate a
-plain-language recommendation.
-
-**7. How did you calculate travel reduction?**
-For every recorded pick, I compared the actual distance from the product's
-current zone to the average distance of its ideal zone (based on velocity
-class), doubled it for a round trip, and summed that against total actual
-travel distance to get a percentage reduction — see `output/kpi_summary.csv`
-for the exact calculated figure from this dataset.
-
-**8. Why MySQL?**
-It's a widely used, free, relational database that's a common requirement in
-analyst job postings, and it's a natural fit for the star-schema-style model
-this project uses.
-
-**9. Why Power BI?**
-It's one of the most requested BI tools in analyst job postings, and DAX
-measures let me demonstrate calculation logic (not just static charts) in an
-interview setting.
-
-**10. What business problem does this solve?**
-It identifies exactly which products are costing the warehouse the most
-picker travel time due to poor placement, and gives a prioritized, concrete
-relocation list — turning a vague "improve the warehouse" ask into specific,
-measurable actions.
-
----
-
-## Final Validation Checklist
-
-- [x] Exactly 200,000 total records generated and validated automatically
-- [x] No broken foreign keys (checked in `data_cleaning.py` relationship validation)
-- [x] Correct data types and date/time conversions applied
-- [x] All Python scripts run end-to-end with no undefined variables or missing functions
-- [x] SQL schema matches CSV column names and types; queries use valid MySQL syntax
-- [x] Power BI fields and DAX measures reference only columns that exist in the model
-- [x] README structure matches the actual repository
-- [x] `.gitignore` excludes large generated CSVs while keeping samples and charts tracked
-- [x] No secrets, API keys, or passwords anywhere in the repository
-- [x] Repository structure is clean, documented, and beginner-friendly
-
-
-## Project Evidence
-
-### Python Execution
 ![Data Generation Proof](documentation/proof/01_data_generation_proof.png)
 
 ![Data Cleaning Proof](documentation/proof/02_data_cleaning_proof.png)
